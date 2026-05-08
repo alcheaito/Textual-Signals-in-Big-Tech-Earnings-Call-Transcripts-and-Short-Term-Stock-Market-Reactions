@@ -1,0 +1,10 @@
+Observation ID: QCOM-2024-Q4
+Company: Qualcomm
+Ticker: QCOM
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2024-11-06
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4734010-qualcomm-incorporated-qcom-q4-2024-earnings-call-transcript
+Investor Relations URL: https://investor.qualcomm.com/news-events/press-releases/news-details/2024/Qualcomm-Earnings-Release-Available-on-Companys-Investor-Relations-Website/default.aspx
+Notes: Verified from Qualcomm investor relations results release; call classified as After Market (typically 1:45 p.m. PT / 4:45 p.m. ET). Transcript source verified from Seeking Alpha quarter-specific transcript page.

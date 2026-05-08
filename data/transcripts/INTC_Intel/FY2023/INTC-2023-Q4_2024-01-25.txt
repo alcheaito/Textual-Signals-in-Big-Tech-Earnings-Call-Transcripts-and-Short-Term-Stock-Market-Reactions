@@ -1,0 +1,10 @@
+Observation ID: INTC-2023-Q4
+Company: Intel
+Ticker: INTC
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2024-01-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4665168-intel-corporation-intc-q4-2023-earnings-call-transcript
+Investor Relations URL: https://www.intc.com/news-events/ir-calendar/default.aspx
+Notes: Dates/transcript links populated for batch update.

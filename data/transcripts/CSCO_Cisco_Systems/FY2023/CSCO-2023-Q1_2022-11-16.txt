@@ -1,0 +1,10 @@
+Observation ID: CSCO-2023-Q1
+Company: Cisco Systems
+Ticker: CSCO
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-11-16
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4558596-cisco-systems-inc-csco-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investor.cisco.com/investor-relations/financial-information/Financial-Results/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from Cisco IR results archive and quarter-specific transcript pages. Call classified as After Market (typically 4:30 p.m. ET). Seeking Alpha exact quarter transcript user-provided during QA.

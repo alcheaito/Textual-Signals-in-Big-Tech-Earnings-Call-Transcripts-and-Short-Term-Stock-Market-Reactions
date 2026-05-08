@@ -1,0 +1,10 @@
+Observation ID: TSLA-2023-Q2
+Company: Tesla
+Ticker: TSLA
+Fiscal Year: 2023
+Fiscal Quarter: Q2
+Call Date: 2023-07-19
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4618254-tesla-inc-tsla-q2-2023-earnings-call-transcript
+Investor Relations URL: https://ir.tesla.com/#quarterly-disclosure
+Notes: Fiscal quarter ended 2023-06-30. Verified from Tesla investor relations quarterly disclosure / update deck, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call time: typically 5:30 p.m. ET / after results posted around 3:00 p.m. Central Time.. Transcript check: Opened. Index: https://seekingalpha.com/symbol/TSLA/earnings/transcripts

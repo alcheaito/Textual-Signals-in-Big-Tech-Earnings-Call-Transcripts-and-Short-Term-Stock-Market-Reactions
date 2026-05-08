@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+NFLX-2022-Q4,Netflix,NFLX,2022,Q4,2023-01-19,After Market,https://seekingalpha.com/article/4571081-netflix-inc-nflx-q4-2022-earnings-call-transcript,https://ir.netflix.net/financials/quarterly-earnings/default.aspx,Date aligned to quarter-specific earnings transcript date; official Netflix quarterly earnings hub stored. Added start-window call on 2023-01-19.

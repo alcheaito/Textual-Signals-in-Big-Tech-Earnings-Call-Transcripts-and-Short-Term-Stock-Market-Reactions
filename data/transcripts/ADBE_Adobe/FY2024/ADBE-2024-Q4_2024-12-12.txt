@@ -1,0 +1,10 @@
+Observation ID: ADBE-2024-Q4
+Company: Adobe
+Ticker: ADBE
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2024-12-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4743764-adobe-inc-adbe-q4-2024-earnings-call-transcript
+Investor Relations URL: https://www.adobe.com/investor-relations.html
+Notes: Dates/transcript links populated for batch update.

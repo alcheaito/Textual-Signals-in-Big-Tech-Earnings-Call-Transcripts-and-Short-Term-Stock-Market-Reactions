@@ -1,0 +1,10 @@
+Observation ID: SHOP-2023-Q4
+Company: Shopify
+Ticker: SHOP
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2024-02-13
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4669821-shopify-inc-shop-q4-2023-earnings-call-transcript
+Investor Relations URL: https://investors.shopify.com/home/default.aspx
+Notes: Dates/transcript links populated for batch update.

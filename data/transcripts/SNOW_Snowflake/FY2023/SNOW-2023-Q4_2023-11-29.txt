@@ -1,0 +1,10 @@
+Observation ID: SNOW-2023-Q4
+Company: Snowflake
+Ticker: SNOW
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2023-11-29
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4655043-snowflake-inc-snow-q3-2024-earnings-call-transcript
+Investor Relations URL: https://investors.snowflake.com/
+Notes: Snowflake uses an offset fiscal calendar; workbook row labels are universal FY2023-FY2025 while transcript titles follow Snowflake FY2023-FY2026.

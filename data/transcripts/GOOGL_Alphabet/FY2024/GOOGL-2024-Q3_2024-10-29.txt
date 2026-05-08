@@ -1,0 +1,10 @@
+Observation ID: GOOGL-2024-Q3
+Company: Alphabet
+Ticker: GOOGL
+Fiscal Year: 2024
+Fiscal Quarter: Q3
+Call Date: 2024-10-29
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4730692-alphabet-inc-goog-q3-2024-earnings-call-transcript
+Investor Relations URL: https://abc.xyz/investor/
+Notes: Fiscal quarter ended 2024-09-30. Verified from Alphabet investor relations / quarterly earnings materials, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call time: typically 5:00 p.m. ET; some recent calls listed at 4:30/5:30 p.m. ET in Seeking Alpha transcript pages.. Transcript check: Opened. Index: https://seekingalpha.com/symbol/GOOGL/earnings/transcripts

@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+IBM-2023-Q1,IBM,IBM,2023,Q1,2023-04-19,After Market,https://seekingalpha.com/article/4595115-international-business-machines-corporation-ibm-q1-2023-earnings-call-transcript,https://www.ibm.com/investor/events/,Dates/transcript links populated for batch update.
+IBM-2023-Q2,IBM,IBM,2023,Q2,2023-07-19,After Market,https://seekingalpha.com/article/4618244-international-business-machines-corporation-ibm-q2-2023-earnings-call-transcript,https://www.ibm.com/investor/events/,Dates/transcript links populated for batch update.
+IBM-2023-Q3,IBM,IBM,2023,Q3,2023-10-25,After Market,https://seekingalpha.com/article/4643541-international-business-machines-corporation-ibm-q3-2023-earnings-call-transcript,https://www.ibm.com/investor/events/,Dates/transcript links populated for batch update.
+IBM-2023-Q4,IBM,IBM,2023,Q4,2024-01-24,After Market,https://seekingalpha.com/article/4664821-international-business-machines-corporation-ibm-q4-2023-earnings-call-transcript,https://www.ibm.com/investor/events/,Dates/transcript links populated for batch update.

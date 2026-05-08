@@ -1,0 +1,10 @@
+Observation ID: CSCO-2025-Q3
+Company: Cisco Systems
+Ticker: CSCO
+Fiscal Year: 2025
+Fiscal Quarter: Q3
+Call Date: 2025-05-14
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4786835-cisco-systems-inc-csco-q3-2025-earnings-call-transcript
+Investor Relations URL: https://investor.cisco.com/investor-relations/financial-information/Financial-Results/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from Cisco IR results archive and quarter-specific transcript pages. Call classified as After Market (typically 4:30 p.m. ET). Seeking Alpha exact quarter transcript.

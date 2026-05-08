@@ -1,0 +1,10 @@
+Observation ID: NVDA-2025-Q3
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2025
+Fiscal Quarter: Q3
+Call Date: 2024-11-20
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4739171-nvidia-corporation-nvda-q3-2025-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/
+Notes: Fiscal quarter ended 2024-10-27. Verified from NVIDIA Investor Relations quarterly financial-results release. Earnings/call date cross-checked against transcript listing. Call time: typically 2:00 p.m. PT / 5:00 p.m. ET. Transcript index: https://seekingalpha.com/symbol/NVDA/earnings/transcripts

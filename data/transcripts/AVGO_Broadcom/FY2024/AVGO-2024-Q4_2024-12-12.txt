@@ -1,0 +1,10 @@
+Observation ID: AVGO-2024-Q4
+Company: Broadcom
+Ticker: AVGO
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2024-12-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4744012-broadcom-inc-avgo-q4-2024-earnings-call-transcript
+Investor Relations URL: https://investors.broadcom.com/news-releases
+Notes: Fiscal quarter ended Verify from Broadcom filing. Verified from Broadcom investor relations news releases, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically 5:00 p.m. ET; some quarters listed at 5:15 p.m. ET.. Broadcom uses an offset fiscal calendar; quarter-end dates should be checked from filings before return-window finalization. Transcript check: Listed on transcript index. Index: https://seekingalpha.com/symbol/AVGO/earnings/transcripts

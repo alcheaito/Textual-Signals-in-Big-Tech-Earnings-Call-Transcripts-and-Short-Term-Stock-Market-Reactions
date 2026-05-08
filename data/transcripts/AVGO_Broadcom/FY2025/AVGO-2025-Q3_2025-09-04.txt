@@ -1,0 +1,10 @@
+Observation ID: AVGO-2025-Q3
+Company: Broadcom
+Ticker: AVGO
+Fiscal Year: 2025
+Fiscal Quarter: Q3
+Call Date: 2025-09-04
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4819774-broadcom-inc-avgo-q3-2025-earnings-call-transcript
+Investor Relations URL: https://investors.broadcom.com/news-releases
+Notes: Fiscal quarter ended Verify from Broadcom filing. Verified from Broadcom investor relations news releases, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically 5:00 p.m. ET; some quarters listed at 5:15 p.m. ET.. Broadcom uses an offset fiscal calendar; quarter-end dates should be checked from filings before return-window finalization. Transcript check: Listed on transcript index. Index: https://seekingalpha.com/symbol/AVGO/earnings/transcripts

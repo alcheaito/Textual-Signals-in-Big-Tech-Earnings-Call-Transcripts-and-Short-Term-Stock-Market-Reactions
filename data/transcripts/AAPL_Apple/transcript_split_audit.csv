@@ -1,0 +1,14 @@
+file_name,pages,status,prepared_chars,qa_chars
+AAPL-2023-Q1_2023-02-02_raw_transcript.pdf,23,split,25355,25267
+AAPL-2023-Q2_2023-05-04_raw_transcript.pdf,23,split,22263,29137
+AAPL-2023-Q3_2023-08-03_raw_transcript.pdf,23,split,22159,29731
+AAPL-2023-Q4_2023-11-02_raw_transcript.pdf,26,split,22837,32115
+AAPL-2024-Q1_2024-02-01_raw_transcript.pdf,23,split,22630,27314
+AAPL-2024-Q2_2024-05-02_raw_transcript.pdf,25,split,20952,31514
+AAPL-2024-Q3_2024-08-01_raw_transcript.pdf,25,split,20492,31135
+AAPL-2024-Q4_2024-10-31_raw_transcript.pdf,25,split,21529,30070
+AAPL-2025-Q1_2025-01-30_raw_transcript.pdf,25,split,21144,30179
+AAPL-2025-Q2_2025-05-01_raw_transcript.pdf,25,split,21473,30687
+AAPL-2025-Q3_2025-07-31_raw_transcript.pdf,23,split,23574,28342
+AAPL-2025-Q4_2025-10-30_raw_transcript.pdf,25,split,25129,27804
+AAPL-2026-Q1_2026-01-29_raw_transcript.pdf,26,split,22825,32583

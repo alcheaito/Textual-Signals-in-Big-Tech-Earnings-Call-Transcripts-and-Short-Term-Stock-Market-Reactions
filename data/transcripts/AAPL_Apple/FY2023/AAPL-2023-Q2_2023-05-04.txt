@@ -1,0 +1,10 @@
+Observation ID: AAPL-2023-Q2
+Company: Apple
+Ticker: AAPL
+Fiscal Year: 2023
+Fiscal Quarter: Q2
+Call Date: 2023-05-04
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4600254-apple-aapl-q2-2023-earnings-call-transcript
+Investor Relations URL: https://www.apple.com/newsroom/2023/05/apple-reports-second-quarter-results/
+Notes: Fiscal quarter ended 2023-04-01. Verified from Apple Newsroom press release; call at 2:00 p.m. PT. Transcript source: Seeking Alpha index lists this transcript; direct article returned 403 during verification. Index: https://seekingalpha.com/symbol/AAPL/earnings/transcripts

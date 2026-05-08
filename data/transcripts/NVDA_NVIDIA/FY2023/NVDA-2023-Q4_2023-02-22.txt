@@ -1,0 +1,10 @@
+Observation ID: NVDA-2023-Q4
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2023-02-22
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4580889-nvidia-corp-nvda-q4-2023-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2023/
+Notes: Fiscal quarter ended 2023-01-29. Verified from NVIDIA Investor Relations quarterly financial-results release. Earnings/call date cross-checked against transcript listing. Call time: typically 2:00 p.m. PT / 5:00 p.m. ET. Transcript index: https://seekingalpha.com/symbol/NVDA/earnings/transcripts

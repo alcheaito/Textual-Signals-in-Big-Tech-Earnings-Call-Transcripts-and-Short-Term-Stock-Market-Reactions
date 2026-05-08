@@ -1,0 +1,10 @@
+Observation ID: ASML-2023-Q3
+Company: ASML
+Ticker: ASML
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-10-18
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4641583-asml-holding-n-v-asml-q3-2023-earnings-call-transcript
+Investor Relations URL: https://www.asml.com/en/investors/financial-results
+Notes: Fiscal quarter ended 2023-09-30. Verified from ASML financial results page, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically around 9:00 a.m. ET.. Calendar-year fiscal quarters. Transcript check: Listed on Seeking Alpha index; direct open previously returned 403. Index: https://seekingalpha.com/symbol/ASML/earnings/transcripts

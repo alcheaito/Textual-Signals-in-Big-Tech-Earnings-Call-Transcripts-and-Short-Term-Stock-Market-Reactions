@@ -1,0 +1,10 @@
+Observation ID: CRWD-2023-Q2
+Company: CrowdStrike
+Ticker: CRWD
+Fiscal Year: 2023
+Fiscal Quarter: Q2
+Call Date: 2022-08-30
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4538044-crowdstrike-holdings-inc-crwd-q2-2023-earnings-call-transcript
+Investor Relations URL: https://ir.crowdstrike.com/news-releases/default.aspx
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

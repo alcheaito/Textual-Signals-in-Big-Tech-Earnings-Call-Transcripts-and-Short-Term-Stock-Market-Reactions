@@ -1,0 +1,10 @@
+Observation ID: ASML-2025-Q4
+Company: ASML
+Ticker: ASML
+Fiscal Year: 2025
+Fiscal Quarter: Q4
+Call Date: 2026-01-28
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4863403-asml-holding-n-v-asml-q4-2025-earnings-call-transcript
+Investor Relations URL: https://www.asml.com/en/investors/financial-results
+Notes: Fiscal quarter ended 2025-12-31. Verified from ASML financial results page, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically around 9:00 a.m. ET.. Calendar-year fiscal quarters. Transcript check: Listed on transcript index; duplicate index listing also appeared on Jan. 30, 2026. Index: https://seekingalpha.com/symbol/ASML/earnings/transcripts

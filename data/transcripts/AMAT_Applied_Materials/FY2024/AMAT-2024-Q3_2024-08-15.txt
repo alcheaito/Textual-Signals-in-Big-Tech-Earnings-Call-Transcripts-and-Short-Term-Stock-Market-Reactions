@@ -1,0 +1,10 @@
+Observation ID: AMAT-2024-Q3
+Company: Applied Materials
+Ticker: AMAT
+Fiscal Year: 2024
+Fiscal Quarter: Q3
+Call Date: 2024-08-15
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4713154-applied-materials-inc-amat-q3-2024-earnings-call-transcript
+Investor Relations URL: https://investor.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-third-quarter-2024-results
+Notes: Verified from Applied Materials investor relations news release / results announcement. Call classified as After Market (typically 1:30 p.m. PT / 4:30 p.m. ET).

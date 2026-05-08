@@ -1,0 +1,10 @@
+Observation ID: ORCL-2026-Q2
+Company: Oracle
+Ticker: ORCL
+Fiscal Year: 2026
+Fiscal Quarter: Q2
+Call Date: 2025-12-10
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4852300-oracle-corporation-orcl-q2-2026-earnings-call-transcript
+Investor Relations URL: https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-2026-Second-Quarter-Financial-Results/default.aspx
+Notes: Verified from Oracle investor relations fiscal results release. Call classified as After Market (typically 2:00 p.m. PT / 5:00 p.m. ET).

@@ -1,0 +1,10 @@
+Observation ID: DDOG-2024-Q2
+Company: Datadog
+Ticker: DDOG
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-08-08
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4712193-datadog-ddog-q2-2024-earnings-call-transcript?affid=858&oid=16&source=affiliate_program%3Astockanalysis.com&transaction=0d447b5fee79403790be5b6b6ed18980
+Investor Relations URL: https://investors.datadoghq.com/
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from Datadog transcript pages and investor-relations site. Call classified as Before Market (typically 8:00 a.m. ET). Best surfaced quarter-specific transcript URL.

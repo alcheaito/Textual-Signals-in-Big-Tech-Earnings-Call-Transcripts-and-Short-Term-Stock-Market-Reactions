@@ -1,0 +1,10 @@
+Observation ID: UBER-2024-Q2
+Company: Uber Technologies
+Ticker: UBER
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-08-06
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4710912-uber-technologies-uber-q2-2024-earnings-call-transcript
+Investor Relations URL: https://investor.uber.com/
+Notes: Dates/transcript links populated for batch update.

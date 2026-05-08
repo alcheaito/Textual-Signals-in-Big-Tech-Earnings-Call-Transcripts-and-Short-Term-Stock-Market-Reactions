@@ -1,0 +1,10 @@
+Observation ID: AAPL-2023-Q3
+Company: Apple
+Ticker: AAPL
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-08-03
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4623702-apple-inc-aapl-q3-2023-earnings-call-transcript
+Investor Relations URL: https://www.apple.com/newsroom/2023/08/apple-reports-third-quarter-results/
+Notes: Fiscal quarter ended 2023-07-01. Verified from Apple Newsroom press release; call at 2:00 p.m. PT. Transcript source: Seeking Alpha transcript page opened and matched index listing. Index: https://seekingalpha.com/symbol/AAPL/earnings/transcripts

@@ -1,0 +1,10 @@
+Observation ID: ORCL-2024-Q2
+Company: Oracle
+Ticker: ORCL
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2023-12-11
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4657342-oracle-corporation-orcl-q2-2024-earnings-call-transcript
+Investor Relations URL: https://investor.oracle.com/investor-news/news-details/2023/Oracle-Announces-Fiscal-2024-Second-Quarter-Financial-Results/default.aspx
+Notes: Verified from Oracle investor relations fiscal results release. Call classified as After Market (typically 2:00 p.m. PT / 5:00 p.m. ET).

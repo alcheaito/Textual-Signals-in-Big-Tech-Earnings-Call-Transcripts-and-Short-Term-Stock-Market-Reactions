@@ -1,0 +1,10 @@
+Observation ID: UBER-2023-Q4
+Company: Uber Technologies
+Ticker: UBER
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2024-02-07
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4668200-uber-technologies-inc-uber-q4-2023-earnings-call-transcript
+Investor Relations URL: https://investor.uber.com/
+Notes: Dates/transcript links populated for batch update.

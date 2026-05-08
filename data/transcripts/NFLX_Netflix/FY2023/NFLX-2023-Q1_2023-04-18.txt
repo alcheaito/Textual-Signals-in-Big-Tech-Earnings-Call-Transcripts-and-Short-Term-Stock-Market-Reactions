@@ -1,0 +1,10 @@
+Observation ID: NFLX-2023-Q1
+Company: Netflix
+Ticker: NFLX
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2023-04-18
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4594863-netflix-inc-nflx-q1-2023-earnings-call-transcript
+Investor Relations URL: https://ir.netflix.net/financials/quarterly-earnings/default.aspx
+Notes: Dates/transcript links populated for batch update.

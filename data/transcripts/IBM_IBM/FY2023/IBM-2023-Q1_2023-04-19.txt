@@ -1,0 +1,10 @@
+Observation ID: IBM-2023-Q1
+Company: IBM
+Ticker: IBM
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2023-04-19
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4595115-international-business-machines-corporation-ibm-q1-2023-earnings-call-transcript
+Investor Relations URL: https://www.ibm.com/investor/events/
+Notes: Dates/transcript links populated for batch update.

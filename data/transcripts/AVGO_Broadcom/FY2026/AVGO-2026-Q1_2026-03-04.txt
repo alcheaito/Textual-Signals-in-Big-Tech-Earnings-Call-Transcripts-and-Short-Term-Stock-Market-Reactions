@@ -1,0 +1,10 @@
+Observation ID: AVGO-2026-Q1
+Company: Broadcom
+Ticker: AVGO
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2026-03-04
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4878623-broadcom-inc-avgo-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investors.broadcom.com/news-releases
+Notes: Fiscal quarter ended Verify from Broadcom filing. Verified from Broadcom investor relations news releases and Seeking Alpha transcript listing. Broadcom uses an offset fiscal calendar.

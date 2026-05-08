@@ -1,0 +1,10 @@
+Observation ID: AMD-2024-Q1
+Company: AMD
+Ticker: AMD
+Fiscal Year: 2024
+Fiscal Quarter: Q1
+Call Date: 2024-04-30
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4687823-advanced-micro-devices-inc-amd-q1-2024-earnings-call-transcript
+Investor Relations URL: https://ir.amd.com/news-events/press-releases/detail/1192/amd-reports-first-quarter-2024-financial-results
+Notes: AMD IR results release verified; call after market at 5:00 p.m. ET. Fiscal quarter labels follow AMD fiscal reporting. Transcript source verified from Seeking Alpha quarter-specific transcript page.

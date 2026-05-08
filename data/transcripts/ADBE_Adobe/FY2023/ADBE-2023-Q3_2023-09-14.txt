@@ -1,0 +1,10 @@
+Observation ID: ADBE-2023-Q3
+Company: Adobe
+Ticker: ADBE
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-09-14
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4635313-adobe-inc-adbe-q3-2023-earnings-call-transcript
+Investor Relations URL: https://www.adobe.com/investor-relations.html
+Notes: Dates/transcript links populated for batch update.

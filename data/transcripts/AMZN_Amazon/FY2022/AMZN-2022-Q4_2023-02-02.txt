@@ -1,0 +1,10 @@
+Observation ID: AMZN-2022-Q4
+Company: Amazon
+Ticker: AMZN
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-02-02
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4574930-amazon-com-inc-amzn-q4-2022-earnings-call-transcript
+Investor Relations URL: https://ir.aboutamazon.com/news-release/news-release-details/2023/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx
+Notes: Added to complete the calendar-window sample through 2026-03-31.

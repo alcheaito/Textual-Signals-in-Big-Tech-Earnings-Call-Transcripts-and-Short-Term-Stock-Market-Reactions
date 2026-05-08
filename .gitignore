@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.vendor/
+
+# Excel temp locks
+~$*.xlsx
+
+# Local notebooks / editor noise
+.ipynb_checkpoints/
+
+# Large binary working files
+data/Big_Tech_Earnings_Call_Analysis_Template.xlsx
+docs/progress_log/Project Progress Log.docx
+
+# Admin paperwork
+docs/admin/
+
+# Raw and derived transcript text artifacts
+data/transcripts/**/*_raw_transcript.pdf
+data/transcripts/**/*_raw_transcript.txt
+data/transcripts/**/*_prepared_remarks.txt
+data/transcripts/**/*_qa.txt

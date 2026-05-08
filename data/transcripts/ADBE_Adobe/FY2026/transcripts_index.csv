@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+ADBE-2026-Q1,Adobe,ADBE,2026,Q1,2026-03-12,After Market,https://seekingalpha.com/article/4881937-adobe-inc-adbe-q1-2026-earnings-call-transcript,https://www.adobe.com/investor-relations.html,Date aligned to quarter-specific earnings transcript date; official Adobe IR hub stored. Added to complete the calendar-window sample.

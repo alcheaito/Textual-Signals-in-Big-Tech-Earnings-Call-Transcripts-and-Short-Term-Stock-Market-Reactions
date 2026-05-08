@@ -1,0 +1,10 @@
+Observation ID: PANW-2025-Q1
+Company: Palo Alto Networks
+Ticker: PANW
+Fiscal Year: 2025
+Fiscal Quarter: Q1
+Call Date: 2024-11-20
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4739169-palo-alto-networks-inc-panw-q1-2025-earnings-call-transcript
+Investor Relations URL: https://investors.paloaltonetworks.com/
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from Palo Alto Networks transcript pages and IR quarterly-results hub. Call classified as After Market (typically 4:30 p.m. ET). Seeking Alpha exact quarter transcript.

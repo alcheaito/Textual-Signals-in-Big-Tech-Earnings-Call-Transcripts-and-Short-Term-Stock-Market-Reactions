@@ -1,0 +1,10 @@
+Observation ID: NOW-2022-Q4
+Company: ServiceNow
+Ticker: NOW
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4572449-servicenow-inc-now-q4-2022-earnings-call-transcript
+Investor Relations URL: https://investors.servicenow.com/news-events/default.aspx
+Notes: Added to cover the January 25, 2023 earnings call inside the calendar sample.

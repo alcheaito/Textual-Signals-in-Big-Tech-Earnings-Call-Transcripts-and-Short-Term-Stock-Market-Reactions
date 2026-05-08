@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+SNOW-2026-Q4,Snowflake,SNOW,2026,Q4,2026-02-25,After Market,https://seekingalpha.com/article/4874896-snowflake-inc-snow-q4-2026-earnings-call-transcript,https://investors.snowflake.com/,Snowflake uses an offset fiscal calendar; workbook rows retain mixed legacy labels while transcript titles follow Snowflake fiscal years. Added final in-window earnings call on 2026-02-25.

@@ -1,0 +1,10 @@
+Observation ID: CSCO-2024-Q2
+Company: Cisco Systems
+Ticker: CSCO
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-02-14
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4670388-cisco-systems-inc-csco-q2-2024-earnings-call-transcript
+Investor Relations URL: https://investor.cisco.com/investor-relations/financial-information/Financial-Results/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from Cisco IR results archive and quarter-specific transcript pages. Call classified as After Market (typically 4:30 p.m. ET). Seeking Alpha exact quarter transcript.

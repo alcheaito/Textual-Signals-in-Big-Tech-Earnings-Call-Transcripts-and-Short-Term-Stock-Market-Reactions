@@ -1,0 +1,10 @@
+Observation ID: MSFT-2023-Q1
+Company: Microsoft
+Ticker: MSFT
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-10-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4549108-microsoft-corporation-msft-q1-2023-earnings-call-transcript
+Investor Relations URL: https://www.microsoft.com/en-us/Investor/earnings/FY-2023-Q1/press-release-webcast
+Notes: Fiscal quarter ended 2022-09-30. Verified from Microsoft Source / Investor Relations press release-webcast page. Earnings/call date cross-checked against transcript listing. Call time: 2:30 p.m. PT / 5:30 p.m. ET. Transcript index: https://seekingalpha.com/symbol/MSFT/earnings/transcripts

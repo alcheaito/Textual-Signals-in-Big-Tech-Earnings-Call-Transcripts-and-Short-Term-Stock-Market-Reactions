@@ -1,0 +1,10 @@
+Observation ID: TSM-2025-Q4
+Company: Taiwan Semiconductor Manufacturing
+Ticker: TSM
+Fiscal Year: 2025
+Fiscal Quarter: Q4
+Call Date: 2026-01-15
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4860033-taiwan-semiconductor-manufacturing-company-limited-tsm-q4-2025-earnings-call-transcript
+Investor Relations URL: https://investor.tsmc.com/english/quarterly-results
+Notes: Fiscal quarter ended 2025-12-31. Verified from TSMC investor relations quarterly results, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically around 2:00 a.m. ET / afternoon Taiwan time.. Calendar-year fiscal quarters. Transcript check: Listed on transcript index. Index: https://seekingalpha.com/symbol/TSM/earnings/transcripts

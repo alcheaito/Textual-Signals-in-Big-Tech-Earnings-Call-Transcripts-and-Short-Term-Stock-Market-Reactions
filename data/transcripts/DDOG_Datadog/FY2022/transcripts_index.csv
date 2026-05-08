@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+DDOG-2022-Q4,Datadog,DDOG,2022,Q4,2023-02-16,Before Market,https://seekingalpha.com/article/4579061-datadog-inc-ddog-q4-2022-earnings-call-transcript,https://investors.datadoghq.com/,Added start-window call on 2023-02-16. Datadog IR site and quarter-specific transcript timing aligned.

@@ -1,0 +1,10 @@
+Observation ID: NFLX-2022-Q4
+Company: Netflix
+Ticker: NFLX
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-19
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4571081-netflix-inc-nflx-q4-2022-earnings-call-transcript
+Investor Relations URL: https://ir.netflix.net/financials/quarterly-earnings/default.aspx
+Notes: Date aligned to quarter-specific earnings transcript date; official Netflix quarterly earnings hub stored. Added start-window call on 2023-01-19.

@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+ADBE-2023-Q1,Adobe,ADBE,2023,Q1,2023-03-15,After Market,https://seekingalpha.com/article/4587749-adobe-inc-adbe-q1-2023-earnings-call-transcript,https://www.adobe.com/investor-relations.html,Dates/transcript links populated for batch update.
+ADBE-2023-Q2,Adobe,ADBE,2023,Q2,2023-06-15,After Market,https://seekingalpha.com/article/4611857-adobe-inc-adbe-q2-2023-earnings-call-transcript,https://www.adobe.com/investor-relations.html,Dates/transcript links populated for batch update.
+ADBE-2023-Q3,Adobe,ADBE,2023,Q3,2023-09-14,After Market,https://seekingalpha.com/article/4635313-adobe-inc-adbe-q3-2023-earnings-call-transcript,https://www.adobe.com/investor-relations.html,Dates/transcript links populated for batch update.
+ADBE-2023-Q4,Adobe,ADBE,2023,Q4,2023-12-13,After Market,https://seekingalpha.com/article/4657810-adobe-inc-adbe-q4-2023-earnings-call-transcript,https://www.adobe.com/investor-relations.html,Dates/transcript links populated for batch update.

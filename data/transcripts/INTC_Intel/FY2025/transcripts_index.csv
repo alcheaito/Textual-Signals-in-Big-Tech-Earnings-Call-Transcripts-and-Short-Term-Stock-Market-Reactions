@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+INTC-2025-Q1,Intel,INTC,2025,Q1,2025-04-24,After Market,https://seekingalpha.com/article/4777999-intel-corporation-intc-q1-2025-earnings-call-transcript,https://www.intc.com/news-events/ir-calendar/default.aspx,Dates/transcript links populated for batch update.
+INTC-2025-Q2,Intel,INTC,2025,Q2,2025-07-24,After Market,https://seekingalpha.com/article/4804322-intel-corporation-intc-q2-2025-earnings-call-transcript,https://www.intc.com/news-events/ir-calendar/default.aspx,Dates/transcript links populated for batch update.
+INTC-2025-Q3,Intel,INTC,2025,Q3,2025-10-23,After Market,https://seekingalpha.com/article/4832837-intel-corporation-intc-q3-2025-earnings-call-transcript,https://www.intc.com/news-events/ir-calendar/default.aspx,Dates/transcript links populated for batch update.
+INTC-2025-Q4,Intel,INTC,2025,Q4,2026-01-22,After Market,https://seekingalpha.com/article/4862077-intel-corporation-intc-q4-2025-earnings-call-transcript,https://www.intc.com/news-events/ir-calendar/default.aspx,Dates/transcript links populated for batch update.

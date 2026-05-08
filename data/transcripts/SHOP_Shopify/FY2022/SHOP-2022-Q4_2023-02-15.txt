@@ -1,0 +1,10 @@
+Observation ID: SHOP-2022-Q4
+Company: Shopify
+Ticker: SHOP
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-02-15
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4578803-shopify-inc-shop-q4-2022-earnings-call-transcript
+Investor Relations URL: https://investors.shopify.com/home/default.aspx
+Notes: Date aligned to quarter-specific earnings transcript date; official Shopify IR hub stored. Added start-window call on 2023-02-15.

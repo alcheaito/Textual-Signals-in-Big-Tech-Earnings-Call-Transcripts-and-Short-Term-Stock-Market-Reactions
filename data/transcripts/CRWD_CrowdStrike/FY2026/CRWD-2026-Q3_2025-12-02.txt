@@ -1,0 +1,10 @@
+Observation ID: CRWD-2026-Q3
+Company: CrowdStrike
+Ticker: CRWD
+Fiscal Year: 2026
+Fiscal Quarter: Q3
+Call Date: 2025-12-02
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4849578-crowdstrike-holdings-inc-crwd-q3-2026-earnings-call-transcript
+Investor Relations URL: https://ir.crowdstrike.com/news-releases/default.aspx
+Notes: Added to complete the calendar-window sample through March 31, 2026. CrowdStrike uses an offset fiscal calendar; row labels follow the company fiscal year for the added extension.

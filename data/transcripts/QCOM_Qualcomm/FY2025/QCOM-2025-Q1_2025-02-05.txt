@@ -1,0 +1,10 @@
+Observation ID: QCOM-2025-Q1
+Company: Qualcomm
+Ticker: QCOM
+Fiscal Year: 2025
+Fiscal Quarter: Q1
+Call Date: 2025-02-05
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4755313-qualcomm-incorporated-qcom-q1-2025-earnings-call-transcript
+Investor Relations URL: https://investor.qualcomm.com/news-events/press-releases/news-details/2025/Qualcomm-Earnings-Release-Available-on-Companys-Investor-Relations-Website/default.aspx
+Notes: Verified from Qualcomm investor relations results release; call classified as After Market (typically 1:45 p.m. PT / 4:45 p.m. ET). Transcript source verified from Seeking Alpha quarter-specific transcript page.

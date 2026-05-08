@@ -1,0 +1,10 @@
+Observation ID: PANW-2026-Q2
+Company: Palo Alto Networks
+Ticker: PANW
+Fiscal Year: 2026
+Fiscal Quarter: Q2
+Call Date: 2026-02-17
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4871143-palo-alto-networks-inc-panw-q2-2026-earnings-call-transcript
+Investor Relations URL: https://investors.paloaltonetworks.com/
+Notes: Added to complete the calendar-window sample through March 31, 2026. Palo Alto Networks IR hub and quarter-specific transcript timing aligned.

@@ -1,0 +1,10 @@
+Observation ID: AMZN-2023-Q1
+Company: Amazon
+Ticker: AMZN
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2023-04-27
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4597544-amazon-com-inc-amzn-q1-2023-earnings-call-transcript
+Investor Relations URL: https://ir.aboutamazon.com/news-release/news-release-details/2023/Amazon-com-Announces-First-Quarter-Results/default.aspx
+Notes: Fiscal quarter ended 2023-03-31. Verified from Amazon Investor Relations quarterly results release / webcast notice. Earnings/call date cross-checked against transcript listing. Call time: 2:30 p.m. PT / 5:30 p.m. ET for most quarters; 2:00 p.m. PT / 5:00 p.m. ET for late-2025/2026 calls per Amazon notices.. Transcript index: https://seekingalpha.com/symbol/AMZN/earnings/transcripts

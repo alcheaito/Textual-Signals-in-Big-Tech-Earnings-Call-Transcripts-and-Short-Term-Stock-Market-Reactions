@@ -1,0 +1,10 @@
+Observation ID: AMD-2023-Q3
+Company: AMD
+Ticker: AMD
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-10-31
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4645677-advanced-micro-devices-inc-amd-q3-2023-earnings-call-transcript
+Investor Relations URL: https://ir.amd.com/news-events/press-releases/detail/1163/amd-reports-third-quarter-2023-financial-results
+Notes: AMD IR results release verified; call after market at 5:00 p.m. ET. Fiscal quarter labels follow AMD fiscal reporting. Transcript source verified from Seeking Alpha quarter-specific transcript page.

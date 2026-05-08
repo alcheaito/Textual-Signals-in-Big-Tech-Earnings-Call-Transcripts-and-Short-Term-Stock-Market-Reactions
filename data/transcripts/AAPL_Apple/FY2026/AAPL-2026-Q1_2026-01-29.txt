@@ -1,0 +1,10 @@
+Observation ID: AAPL-2026-Q1
+Company: Apple
+Ticker: AAPL
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2026-01-29
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4864181-apple-inc-aapl-q1-2026-earnings-call-transcript
+Investor Relations URL: https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/
+Notes: Added to complete the calendar-window sample through 2026-03-31.

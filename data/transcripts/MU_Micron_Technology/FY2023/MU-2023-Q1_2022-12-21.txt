@@ -1,0 +1,10 @@
+Observation ID: MU-2023-Q1
+Company: Micron Technology
+Ticker: MU
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-12-21
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4565850-micron-technology-inc-mu-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investors.micron.com/news-releases/news-release-details/micron-technology-inc-reports-results-first-quarter-fiscal-2023
+Notes: Verified as Micron FY 2023 Q1 with earnings date 2022-12-21. User confirmed corrected Seeking Alpha transcript URL after QA check.

@@ -1,0 +1,10 @@
+Observation ID: AMAT-2026-Q1
+Company: Applied Materials
+Ticker: AMAT
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2026-02-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4869799-applied-materials-inc-amat-q1-2026-earnings-call-transcript
+Investor Relations URL: https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-first-quarter-2026-results
+Notes: Verified from Applied Materials investor relations news release / results announcement. Call classified as After Market (typically 1:30 p.m. PT / 4:30 p.m. ET).

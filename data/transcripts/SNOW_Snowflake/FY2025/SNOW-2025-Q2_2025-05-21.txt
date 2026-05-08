@@ -1,0 +1,10 @@
+Observation ID: SNOW-2025-Q2
+Company: Snowflake
+Ticker: SNOW
+Fiscal Year: 2025
+Fiscal Quarter: Q2
+Call Date: 2025-05-21
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4789005-snowflake-inc-snow-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investors.snowflake.com/
+Notes: Snowflake uses an offset fiscal calendar; workbook row labels are universal FY2023-FY2025 while transcript titles follow Snowflake FY2023-FY2026.

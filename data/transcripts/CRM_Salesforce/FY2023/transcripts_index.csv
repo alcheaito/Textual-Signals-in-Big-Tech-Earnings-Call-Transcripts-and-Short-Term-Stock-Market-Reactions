@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+CRM-2023-Q4,Salesforce,CRM,2023,Q4,2023-03-01,After Market,https://seekingalpha.com/article/4583622-salesforce-inc-crm-q4-2023-earnings-call-transcript,https://investor.salesforce.com/news/news-details/default.aspx,Salesforce block normalized to actual fiscal labels; included because call date falls within the 2023-01-01 to 2026-03-31 calendar sample.

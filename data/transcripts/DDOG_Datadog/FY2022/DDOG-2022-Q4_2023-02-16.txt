@@ -1,0 +1,10 @@
+Observation ID: DDOG-2022-Q4
+Company: Datadog
+Ticker: DDOG
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-02-16
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4579061-datadog-inc-ddog-q4-2022-earnings-call-transcript
+Investor Relations URL: https://investors.datadoghq.com/
+Notes: Added start-window call on 2023-02-16. Datadog IR site and quarter-specific transcript timing aligned.

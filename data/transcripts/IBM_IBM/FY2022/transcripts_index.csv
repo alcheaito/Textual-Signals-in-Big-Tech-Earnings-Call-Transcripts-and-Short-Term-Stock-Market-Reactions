@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+IBM-2022-Q4,IBM,IBM,2022,Q4,2023-01-25,After Market,https://seekingalpha.com/article/4572417-international-business-machines-corporation-ibm-q4-2022-earnings-call-transcript,https://www.ibm.com/investor/events/,Date aligned to quarter-specific earnings transcript date; official IBM investor events page stored. Added start-window call on 2023-01-25.

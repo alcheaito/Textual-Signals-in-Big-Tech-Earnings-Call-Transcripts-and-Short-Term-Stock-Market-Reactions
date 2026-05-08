@@ -1,0 +1,10 @@
+Observation ID: TSLA-2022-Q4
+Company: Tesla
+Ticker: TSLA
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4572420-tesla-inc-tsla-q4-2022-earnings-call-transcript
+Investor Relations URL: https://ir.tesla.com/#quarterly-disclosure
+Notes: Fiscal quarter ended 2022-12-31. Verified from Tesla investor relations quarterly disclosure / update deck and Seeking Alpha transcript listing. Call time: typically 5:30 p.m. ET.

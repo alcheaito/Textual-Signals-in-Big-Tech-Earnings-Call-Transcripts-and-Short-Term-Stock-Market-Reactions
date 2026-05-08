@@ -1,0 +1,10 @@
+Observation ID: NVDA-2025-Q4
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2025
+Fiscal Quarter: Q4
+Call Date: 2025-02-26
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4762511-nvidia-corporation-nvda-q4-2025-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2025/
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

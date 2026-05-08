@@ -1,0 +1,2 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+INTC-2022-Q4,Intel,INTC,2022,Q4,2023-01-26,After Market,https://seekingalpha.com/article/4572827-intel-corporation-intc-q4-2022-earnings-call-transcript,https://www.intc.com/news-events/ir-calendar/default.aspx,Date aligned to quarter-specific earnings transcript date; official Intel IR calendar stored. Added to complete the calendar-window sample.

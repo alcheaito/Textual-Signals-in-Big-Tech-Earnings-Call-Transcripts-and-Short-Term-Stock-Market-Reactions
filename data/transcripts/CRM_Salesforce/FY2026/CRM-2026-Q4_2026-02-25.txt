@@ -1,0 +1,10 @@
+Observation ID: CRM-2026-Q4
+Company: Salesforce
+Ticker: CRM
+Fiscal Year: 2026
+Fiscal Quarter: Q4
+Call Date: 2026-02-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4874911-salesforce-inc-crm-q4-2026-earnings-call-transcript/
+Investor Relations URL: https://investor.salesforce.com/news/news-details/2026/Salesforce-Reports-Fourth-Quarter-and-Full-Year-Fiscal-2026-Results/default.aspx
+Notes: Salesforce block normalized to actual fiscal labels; included because call date falls within the 2023-01-01 to 2026-03-31 calendar sample.

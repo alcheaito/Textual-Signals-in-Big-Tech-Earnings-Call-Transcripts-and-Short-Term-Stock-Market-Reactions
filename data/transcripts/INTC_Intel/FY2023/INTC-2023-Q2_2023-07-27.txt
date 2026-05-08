@@ -1,0 +1,10 @@
+Observation ID: INTC-2023-Q2
+Company: Intel
+Ticker: INTC
+Fiscal Year: 2023
+Fiscal Quarter: Q2
+Call Date: 2023-07-27
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4620863-intel-corporation-intc-q2-2023-earnings-call-transcript
+Investor Relations URL: https://www.intc.com/news-events/ir-calendar/default.aspx
+Notes: Dates/transcript links populated for batch update.

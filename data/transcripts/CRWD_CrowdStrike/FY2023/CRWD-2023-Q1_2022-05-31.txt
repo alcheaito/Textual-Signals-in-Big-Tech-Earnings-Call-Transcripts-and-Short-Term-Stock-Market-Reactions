@@ -1,0 +1,10 @@
+Observation ID: CRWD-2023-Q1
+Company: CrowdStrike
+Ticker: CRWD
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-05-31
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4516147-crowdstrike-holdings-inc-crwd-ceo-george-kurtz-on-q1-2023-results-earnings-call-transcript
+Investor Relations URL: https://ir.crowdstrike.com/news-releases/default.aspx
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

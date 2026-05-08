@@ -1,0 +1,14 @@
+file_name,pages,status,prepared_chars,qa_chars
+AMZN-2022-Q4_2023-02-02_raw_transcript.pdf,19,split,14395,31845
+AMZN-2023-Q1_2023-04-27_raw_transcript.pdf,21,split,17505,30589
+AMZN-2023-Q2_2023-08-03_raw_transcript.pdf,20,split,25873,21413
+AMZN-2023-Q3_2023-10-26_raw_transcript.pdf,22,split,27003,28448
+AMZN-2023-Q4_2024-02-01_raw_transcript.pdf,24,split,26766,31076
+AMZN-2024-Q1_2024-04-30_raw_transcript.pdf,23,split,28143,28164
+AMZN-2024-Q2_2024-08-01_raw_transcript.pdf,21,split,25589,26009
+AMZN-2024-Q3_2024-10-31_raw_transcript.pdf,23,split,25406,26014
+AMZN-2024-Q4_2025-02-06_raw_transcript.pdf,22,split,28287,25510
+AMZN-2025-Q1_2025-05-01_raw_transcript.pdf,22,split,27020,26643
+AMZN-2025-Q2_2025-07-31_raw_transcript.pdf,23,split,26802,29588
+AMZN-2025-Q3_2025-10-30_raw_transcript.pdf,22,split,27442,24503
+AMZN-2025-Q4_2026-02-05_raw_transcript.pdf,24,split,29796,28689

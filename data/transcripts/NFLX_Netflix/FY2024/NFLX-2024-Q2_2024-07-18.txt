@@ -1,0 +1,10 @@
+Observation ID: NFLX-2024-Q2
+Company: Netflix
+Ticker: NFLX
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-07-18
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4704996-netflix-inc-nflx-q2-2024-earnings-call-transcript
+Investor Relations URL: https://ir.netflix.net/financials/quarterly-earnings/default.aspx
+Notes: Dates/transcript links populated for batch update.

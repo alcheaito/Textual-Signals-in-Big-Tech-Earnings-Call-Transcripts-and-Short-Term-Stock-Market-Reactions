@@ -1,0 +1,10 @@
+Observation ID: UBER-2025-Q4
+Company: Uber Technologies
+Ticker: UBER
+Fiscal Year: 2025
+Fiscal Quarter: Q4
+Call Date: 2026-02-04
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4865791-uber-technologies-inc-uber-q4-2025-earnings-call-transcript
+Investor Relations URL: https://investor.uber.com/
+Notes: Dates/transcript links populated for batch update.

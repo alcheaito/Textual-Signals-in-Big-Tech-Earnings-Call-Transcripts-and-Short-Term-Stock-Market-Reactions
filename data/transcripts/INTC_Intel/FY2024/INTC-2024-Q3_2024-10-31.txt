@@ -1,0 +1,10 @@
+Observation ID: INTC-2024-Q3
+Company: Intel
+Ticker: INTC
+Fiscal Year: 2024
+Fiscal Quarter: Q3
+Call Date: 2024-10-31
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4731858-intel-corporation-intc-q3-2024-earnings-call-transcript
+Investor Relations URL: https://www.intc.com/news-events/ir-calendar/default.aspx
+Notes: Dates/transcript links populated for batch update.

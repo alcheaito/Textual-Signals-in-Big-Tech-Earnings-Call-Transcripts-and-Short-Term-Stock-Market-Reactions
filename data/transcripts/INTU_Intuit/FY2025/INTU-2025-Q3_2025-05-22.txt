@@ -1,0 +1,10 @@
+Observation ID: INTU-2025-Q3
+Company: Intuit
+Ticker: INTU
+Fiscal Year: 2025
+Fiscal Quarter: Q3
+Call Date: 2025-05-22
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4789320-intuit-inc-intu-q3-2025-earnings-call-transcript
+Investor Relations URL: https://investors.intuit.com/news-events/press-releases/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from transcript pages and Intuit IR press-release archive. Call classified as After Market (typically 4:30 p.m. ET). Seeking Alpha exact quarter transcript.

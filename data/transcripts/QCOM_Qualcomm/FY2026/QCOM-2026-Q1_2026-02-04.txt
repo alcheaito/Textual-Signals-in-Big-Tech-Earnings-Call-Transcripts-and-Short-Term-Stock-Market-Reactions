@@ -1,0 +1,10 @@
+Observation ID: QCOM-2026-Q1
+Company: Qualcomm
+Ticker: QCOM
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2026-02-04
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4866121-qualcomm-incorporated-qcom-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investor.qualcomm.com/news-events/press-releases/news-details/2026/Qualcomm-Earnings-Release-Available-on-Companys-Investor-Relations-Website/default.aspx
+Notes: Verified from Qualcomm investor relations earnings release page; call classified as After Market (typically 1:45 p.m. PT / 4:45 p.m. ET). Transcript source verified from Seeking Alpha quarter-specific transcript page.

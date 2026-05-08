@@ -1,0 +1,10 @@
+Observation ID: NVDA-2024-Q4
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2024-02-21
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4672224-nvidia-corporation-nvda-q4-2024-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2024/
+Notes: Fiscal quarter ended 2024-01-28. Verified from NVIDIA Investor Relations quarterly financial-results release. Earnings/call date cross-checked against transcript listing. Call time: typically 2:00 p.m. PT / 5:00 p.m. ET. Transcript index: https://seekingalpha.com/symbol/NVDA/earnings/transcripts

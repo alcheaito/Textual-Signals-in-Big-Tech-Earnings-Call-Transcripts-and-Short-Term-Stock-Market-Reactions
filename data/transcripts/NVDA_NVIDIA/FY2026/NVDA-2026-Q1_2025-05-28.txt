@@ -1,0 +1,10 @@
+Observation ID: NVDA-2026-Q1
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2025-05-28
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4790673-nvidia-corporation-nvda-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/
+Notes: Added to complete the calendar-window sample through 2026-03-31.

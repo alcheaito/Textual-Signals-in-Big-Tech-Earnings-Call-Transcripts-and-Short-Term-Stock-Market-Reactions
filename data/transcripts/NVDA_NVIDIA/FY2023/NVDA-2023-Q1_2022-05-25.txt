@@ -1,0 +1,10 @@
+Observation ID: NVDA-2023-Q1
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-05-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4514532-nvidia-corporation-nvda-ceo-jensen-huang-on-q1-2023-results-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2022/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2023/
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+UBER-2024-Q1,Uber Technologies,UBER,2024,Q1,2024-05-08,Before Market,https://seekingalpha.com/article/4690696-uber-technologies-inc-uber-q1-2024-earnings-call-transcript,https://investor.uber.com/,Dates/transcript links populated for batch update.
+UBER-2024-Q2,Uber Technologies,UBER,2024,Q2,2024-08-06,Before Market,https://seekingalpha.com/article/4710912-uber-technologies-uber-q2-2024-earnings-call-transcript,https://investor.uber.com/,Dates/transcript links populated for batch update.
+UBER-2024-Q3,Uber Technologies,UBER,2024,Q3,2024-10-31,Before Market,https://seekingalpha.com/article/4731507-uber-technologies-inc-uber-q3-2024-earnings-call-transcript,https://investor.uber.com/,Dates/transcript links populated for batch update.
+UBER-2024-Q4,Uber Technologies,UBER,2024,Q4,2025-02-05,Before Market,https://seekingalpha.com/article/4755114-uber-technologies-inc-uber-q4-2024-earnings-call-transcript,https://investor.uber.com/,Dates/transcript links populated for batch update.

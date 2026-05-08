@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+PLTR-2023-Q1,Palantir,PLTR,2023,Q1,2023-05-08,After Market,https://seekingalpha.com/article/4601691-palantir-technologies-inc-pltr-q1-2023-earnings-call-transcript,https://investors.palantir.com/,Dates/transcript links populated for batch update.
+PLTR-2023-Q2,Palantir,PLTR,2023,Q2,2023-08-07,After Market,https://seekingalpha.com/article/4625146-palantir-technologies-inc-pltr-q2-2023-earnings-call-transcript,https://investors.palantir.com/,Dates/transcript links populated for batch update.
+PLTR-2023-Q3,Palantir,PLTR,2023,Q3,2023-11-02,Before Market,https://seekingalpha.com/article/4646470-palantir-technologies-inc-pltr-q3-2023-earnings-call-transcript,https://investors.palantir.com/,Dates/transcript links populated for batch update.
+PLTR-2023-Q4,Palantir,PLTR,2023,Q4,2024-02-05,After Market,https://seekingalpha.com/article/4667654-palantir-technologies-inc-pltr-q4-2023-earnings-call-transcript,https://investors.palantir.com/,Dates/transcript links populated for batch update.

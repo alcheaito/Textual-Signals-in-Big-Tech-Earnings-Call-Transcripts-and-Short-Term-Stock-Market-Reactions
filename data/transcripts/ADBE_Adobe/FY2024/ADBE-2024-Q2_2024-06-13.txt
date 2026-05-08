@@ -1,0 +1,10 @@
+Observation ID: ADBE-2024-Q2
+Company: Adobe
+Ticker: ADBE
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-06-13
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4699193-adobe-inc-adbe-q2-2024-earnings-call-transcript
+Investor Relations URL: https://www.adobe.com/investor-relations.html
+Notes: Dates/transcript links populated for batch update.

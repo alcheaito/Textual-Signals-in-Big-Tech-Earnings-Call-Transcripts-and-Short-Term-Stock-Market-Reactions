@@ -1,0 +1,10 @@
+Observation ID: IBM-2022-Q4
+Company: IBM
+Ticker: IBM
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4572417-international-business-machines-corporation-ibm-q4-2022-earnings-call-transcript
+Investor Relations URL: https://www.ibm.com/investor/events/
+Notes: Date aligned to quarter-specific earnings transcript date; official IBM investor events page stored. Added start-window call on 2023-01-25.

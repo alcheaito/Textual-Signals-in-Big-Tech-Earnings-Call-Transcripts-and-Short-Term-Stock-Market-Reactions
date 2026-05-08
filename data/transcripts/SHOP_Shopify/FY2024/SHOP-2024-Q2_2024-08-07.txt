@@ -1,0 +1,10 @@
+Observation ID: SHOP-2024-Q2
+Company: Shopify
+Ticker: SHOP
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-08-07
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4711574-shopify-inc-shop-q2-2024-earnings-call-transcript
+Investor Relations URL: https://investors.shopify.com/home/default.aspx
+Notes: Dates/transcript links populated for batch update.

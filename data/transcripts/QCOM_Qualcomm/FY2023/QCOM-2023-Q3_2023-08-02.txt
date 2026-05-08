@@ -1,0 +1,10 @@
+Observation ID: QCOM-2023-Q3
+Company: Qualcomm
+Ticker: QCOM
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-08-02
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4623041-qualcomm-incorporated-qcom-q3-2023-earnings-call-transcript
+Investor Relations URL: https://investor.qualcomm.com/news-events/press-releases/news-details/2023/Qualcomm-Earnings-Release-Available-on-Companys-Investor-Relations-Website-08-02-2023/default.aspx
+Notes: Verified from Qualcomm investor relations results release; call classified as After Market (typically 1:45 p.m. PT / 4:45 p.m. ET). Transcript source verified from Seeking Alpha quarter-specific transcript page.

@@ -1,0 +1,10 @@
+Observation ID: PANW-2023-Q1
+Company: Palo Alto Networks
+Ticker: PANW
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-11-18
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4558933-palo-alto-networks-inc-panw-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investors.paloaltonetworks.com/
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

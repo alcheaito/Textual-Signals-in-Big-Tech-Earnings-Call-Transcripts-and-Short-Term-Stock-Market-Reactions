@@ -1,0 +1,10 @@
+Observation ID: NOW-2024-Q4
+Company: ServiceNow
+Ticker: NOW
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2025-01-29
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4753179-servicenow-inc-now-q4-2024-earnings-call-transcript
+Investor Relations URL: https://investors.servicenow.com/news-events/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from quarter-specific transcript pages; IR root included as company source hub. Call classified as After Market (typically 5:00 p.m. ET). Seeking Alpha exact quarter transcript.

@@ -1,0 +1,10 @@
+Observation ID: NVDA-2023-Q3
+Company: NVIDIA
+Ticker: NVDA
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2022-11-16
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4558613-nvidia-corporation-nvda-q3-2023-earnings-call-transcript
+Investor Relations URL: https://investor.nvidia.com/news/press-release-details/2022/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2023/
+Notes: QA-corrected to exact Seeking Alpha transcript URL.

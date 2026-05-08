@@ -1,0 +1,10 @@
+Observation ID: AAPL-2025-Q4
+Company: Apple
+Ticker: AAPL
+Fiscal Year: 2025
+Fiscal Quarter: Q4
+Call Date: 2025-10-30
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4835951-apple-inc-aapl-q4-2025-earnings-call-transcript
+Investor Relations URL: https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/
+Notes: Fiscal quarter ended 2025-09-27. Verified from Apple Newsroom press release; call at 2:00 p.m. PT. Transcript source: Seeking Alpha transcript page opened and matched index listing. Index: https://seekingalpha.com/symbol/AAPL/earnings/transcripts

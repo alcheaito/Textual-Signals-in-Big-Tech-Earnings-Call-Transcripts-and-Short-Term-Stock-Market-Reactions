@@ -1,0 +1,10 @@
+Observation ID: ORCL-2023-Q1
+Company: Oracle
+Ticker: ORCL
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2022-09-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4540536-oracle-corporation-orcl-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investor.oracle.com/investor-news/news-details/2022/Oracle-Announces-Fiscal-2023-First-Quarter-Financial-Results/default.aspx
+Notes: Verified from Oracle investor relations fiscal results release. Call classified as After Market (typically 2:00 p.m. PT / 5:00 p.m. ET). Quarter-specific Seeking Alpha transcript URL user-confirmed during QA.

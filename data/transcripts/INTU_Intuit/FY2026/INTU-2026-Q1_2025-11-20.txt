@@ -1,0 +1,10 @@
+Observation ID: INTU-2026-Q1
+Company: Intuit
+Ticker: INTU
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2025-11-20
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4846352-intuit-inc-intu-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investors.intuit.com/news-events/press-releases/default.aspx
+Notes: Added to complete the calendar-window sample through March 31, 2026.

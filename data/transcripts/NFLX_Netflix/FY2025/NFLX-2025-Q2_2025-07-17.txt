@@ -1,0 +1,10 @@
+Observation ID: NFLX-2025-Q2
+Company: Netflix
+Ticker: NFLX
+Fiscal Year: 2025
+Fiscal Quarter: Q2
+Call Date: 2025-07-17
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4802112-netflix-inc-nflx-q2-2025-earnings-call-transcript
+Investor Relations URL: https://ir.netflix.net/financials/quarterly-earnings/default.aspx
+Notes: Dates/transcript links populated for batch update.

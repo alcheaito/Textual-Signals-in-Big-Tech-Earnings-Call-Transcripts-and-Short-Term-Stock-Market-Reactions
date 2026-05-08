@@ -1,0 +1,10 @@
+Observation ID: CSCO-2026-Q1
+Company: Cisco Systems
+Ticker: CSCO
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2025-11-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4842780-cisco-systems-inc-csco-q1-2026-earnings-call-transcript
+Investor Relations URL: https://investor.cisco.com/investor-relations/financial-information/Financial-Results/default.aspx
+Notes: Added to complete the calendar-window sample through March 31, 2026. Cisco IR results archive and quarter-specific transcript timing aligned.

@@ -1,0 +1,10 @@
+Observation ID: CRM-2024-Q1
+Company: Salesforce
+Ticker: CRM
+Fiscal Year: 2024
+Fiscal Quarter: Q1
+Call Date: 2023-05-31
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4608650-salesforce-inc-crm-q1-2024-earnings-call-transcript
+Investor Relations URL: https://investor.salesforce.com/news/news-details/2023/Salesforce-Announces-Strong-First-Quarter-Fiscal-2024-Results/default.aspx
+Notes: Salesforce block normalized to actual fiscal labels; included because call date falls within the 2023-01-01 to 2026-03-31 calendar sample.

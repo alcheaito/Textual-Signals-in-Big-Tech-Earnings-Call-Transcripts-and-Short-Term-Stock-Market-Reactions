@@ -1,0 +1,10 @@
+Observation ID: MSFT-2025-Q1
+Company: Microsoft
+Ticker: MSFT
+Fiscal Year: 2025
+Fiscal Quarter: Q1
+Call Date: 2024-10-30
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4731223-microsoft-corporation-msft-q1-2025-earnings-call-transcript
+Investor Relations URL: https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q1/press-release-webcast
+Notes: Fiscal quarter ended 2024-09-30. Verified from Microsoft Source / Investor Relations press release-webcast page. Earnings/call date cross-checked against transcript listing. Call time: 2:30 p.m. PT / 5:30 p.m. ET. Transcript index: https://seekingalpha.com/symbol/MSFT/earnings/transcripts

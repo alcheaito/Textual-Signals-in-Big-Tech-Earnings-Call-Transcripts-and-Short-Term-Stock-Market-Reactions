@@ -1,0 +1,10 @@
+Observation ID: MSFT-2026-Q1
+Company: Microsoft
+Ticker: MSFT
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2025-10-29
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4835092-microsoft-corporation-msft-q1-2026-earnings-call-transcript
+Investor Relations URL: https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q1/press-release-webcast
+Notes: Added to complete the calendar-window sample through 2026-03-31.

@@ -1,0 +1,14 @@
+file_name,pages,status,prepared_chars,qa_chars
+NFLX-2022-Q4_2023-01-19_raw_transcript.pdf,24,split,1349,51962
+NFLX-2023-Q1_2023-04-18_raw_transcript.pdf,24,split,1265,48968
+NFLX-2023-Q2_2023-07-19_raw_transcript.pdf,17,split,1208,36598
+NFLX-2023-Q3_2023-10-18_raw_transcript.pdf,21,split,1289,48028
+NFLX-2023-Q4_2024-01-23_raw_transcript.pdf,20,split,32379,13452
+NFLX-2024-Q1_2024-04-18_raw_transcript.pdf,22,split,872,49476
+NFLX-2024-Q2_2024-07-18_raw_transcript.pdf,21,split,1188,47175
+NFLX-2024-Q3_2024-10-17_raw_transcript.pdf,19,split,1191,42032
+NFLX-2024-Q4_2025-01-21_raw_transcript.pdf,17,split,928,35960
+NFLX-2025-Q1_2025-04-17_raw_transcript.pdf,18,split,1181,40301
+NFLX-2025-Q2_2025-07-17_raw_transcript.pdf,19,split,938,43144
+NFLX-2025-Q3_2025-10-21_raw_transcript.pdf,20,split,1324,43548
+NFLX-2025-Q4_2026-01-20_raw_transcript.pdf,20,split,1031,44833

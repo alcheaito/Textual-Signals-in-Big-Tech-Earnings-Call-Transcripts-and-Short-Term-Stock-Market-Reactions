@@ -1,0 +1,10 @@
+Observation ID: ADBE-2026-Q1
+Company: Adobe
+Ticker: ADBE
+Fiscal Year: 2026
+Fiscal Quarter: Q1
+Call Date: 2026-03-12
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4881937-adobe-inc-adbe-q1-2026-earnings-call-transcript
+Investor Relations URL: https://www.adobe.com/investor-relations.html
+Notes: Date aligned to quarter-specific earnings transcript date; official Adobe IR hub stored. Added to complete the calendar-window sample.

@@ -1,0 +1,10 @@
+Observation ID: TSM-2023-Q4
+Company: Taiwan Semiconductor Manufacturing
+Ticker: TSM
+Fiscal Year: 2023
+Fiscal Quarter: Q4
+Call Date: 2024-01-18
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4663479-taiwan-semiconductor-manufacturing-company-limited-tsm-q4-2023-earnings-call-transcript
+Investor Relations URL: https://investor.tsmc.com/english/quarterly-results
+Notes: Fiscal quarter ended 2023-12-31. Verified from TSMC investor relations quarterly results, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call timing: typically around 2:00 a.m. ET / afternoon Taiwan time.. Calendar-year fiscal quarters. Transcript check: Listed on transcript index and opened previously. Index: https://seekingalpha.com/symbol/TSM/earnings/transcripts

@@ -1,0 +1,10 @@
+Observation ID: ASML-2022-Q4
+Company: ASML
+Ticker: ASML
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-25
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4573879-asml-holdings-n-v-asml-q4-2022-earnings-call-transcript
+Investor Relations URL: https://www.asml.com/en/investors/financial-results
+Notes: Fiscal quarter ended 2022-12-31. Verified from ASML financial results page and Seeking Alpha transcript listing. Call timing is typically around 9:00 a.m. ET.

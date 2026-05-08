@@ -1,0 +1,10 @@
+Observation ID: SHOP-2025-Q1
+Company: Shopify
+Ticker: SHOP
+Fiscal Year: 2025
+Fiscal Quarter: Q1
+Call Date: 2025-05-08
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4783735-shopify-inc-shop-q1-2025-earnings-call-transcript
+Investor Relations URL: https://investors.shopify.com/home/default.aspx
+Notes: Dates/transcript links populated for batch update.

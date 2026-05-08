@@ -1,0 +1,10 @@
+Observation ID: TSLA-2024-Q1
+Company: Tesla
+Ticker: TSLA
+Fiscal Year: 2024
+Fiscal Quarter: Q1
+Call Date: 2024-04-23
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4685518-tesla-inc-tsla-q1-2024-earnings-call-transcript
+Investor Relations URL: https://ir.tesla.com/#quarterly-disclosure
+Notes: Fiscal quarter ended 2024-03-31. Verified from Tesla investor relations quarterly disclosure / update deck, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call time: typically 5:30 p.m. ET / after results posted around 3:00 p.m. Central Time.. Transcript check: Opened. Index: https://seekingalpha.com/symbol/TSLA/earnings/transcripts

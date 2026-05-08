@@ -1,0 +1,10 @@
+Observation ID: META-2023-Q3
+Company: Meta Platforms
+Ticker: META
+Fiscal Year: 2023
+Fiscal Quarter: Q3
+Call Date: 2023-10-25
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4643564-meta-platforms-inc-meta-q3-2023-earnings-call-transcript
+Investor Relations URL: https://investor.atmeta.com/financials/
+Notes: Fiscal quarter ended 2023-09-30. Verified from Meta investor relations financial results, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call time: typically 5:00 p.m. ET; recent calls listed around 4:30 p.m. ET in Seeking Alpha transcript pages.. Transcript check: Search result verified. Index: https://seekingalpha.com/symbol/META/earnings/transcripts

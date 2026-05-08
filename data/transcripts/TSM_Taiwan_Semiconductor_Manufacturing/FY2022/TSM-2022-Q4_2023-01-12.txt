@@ -1,0 +1,10 @@
+Observation ID: TSM-2022-Q4
+Company: Taiwan Semiconductor Manufacturing
+Ticker: TSM
+Fiscal Year: 2022
+Fiscal Quarter: Q4
+Call Date: 2023-01-12
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4569491-taiwan-semiconductor-manufacturing-company-limited-tsm-q4-2022-earnings-call-transcript
+Investor Relations URL: https://investor.tsmc.com/english/quarterly-results
+Notes: Fiscal quarter ended 2022-12-31. Verified from TSMC quarterly results page and Seeking Alpha transcript listing. Call timing is typically around 2:00 a.m. ET.

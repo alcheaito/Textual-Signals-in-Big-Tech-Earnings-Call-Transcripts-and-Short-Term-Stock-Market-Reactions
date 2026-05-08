@@ -1,0 +1,5 @@
+observation_id,company,ticker,fiscal_year,fiscal_quarter,call_date,earnings_time,transcript_url,investor_relations_url,notes
+SHOP-2024-Q1,Shopify,SHOP,2024,Q1,2024-05-08,Before Market,https://seekingalpha.com/article/4690791-shopify-inc-shop-q1-2024-earnings-call-transcript,https://investors.shopify.com/home/default.aspx,Dates/transcript links populated for batch update.
+SHOP-2024-Q2,Shopify,SHOP,2024,Q2,2024-08-07,Before Market,https://seekingalpha.com/article/4711574-shopify-inc-shop-q2-2024-earnings-call-transcript,https://investors.shopify.com/home/default.aspx,Dates/transcript links populated for batch update.
+SHOP-2024-Q3,Shopify,SHOP,2024,Q3,2024-11-12,Before Market,https://seekingalpha.com/article/4736445-shopify-inc-shop-q3-2024-earnings-call-transcript,https://investors.shopify.com/home/default.aspx,Dates/transcript links populated for batch update.
+SHOP-2024-Q4,Shopify,SHOP,2024,Q4,2025-02-11,Before Market,https://seekingalpha.com/article/4757039-shopify-inc-shop-q4-2024-earnings-call-transcript,https://investors.shopify.com/home/default.aspx,Dates/transcript links populated for batch update.

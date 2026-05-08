@@ -1,0 +1,10 @@
+Observation ID: CRWD-2024-Q4
+Company: CrowdStrike
+Ticker: CRWD
+Fiscal Year: 2024
+Fiscal Quarter: Q4
+Call Date: 2024-03-05
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4676170-crowdstrike-holdings-inc-crwd-q4-2024-earnings-call-transcript
+Investor Relations URL: https://ir.crowdstrike.com/news-releases/default.aspx
+Notes: Verified for workbook FY 2023-FY 2025 panel. Quarter dates verified from CrowdStrike IR press releases and transcript pages. Call classified as After Market (typically 5:00 p.m. ET). Seeking Alpha exact quarter transcript.

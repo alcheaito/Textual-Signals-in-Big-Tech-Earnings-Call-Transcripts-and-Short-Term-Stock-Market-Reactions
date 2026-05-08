@@ -1,0 +1,10 @@
+Observation ID: META-2024-Q2
+Company: Meta Platforms
+Ticker: META
+Fiscal Year: 2024
+Fiscal Quarter: Q2
+Call Date: 2024-07-31
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4708812-meta-platforms-inc-meta-q2-2024-earnings-call-transcript
+Investor Relations URL: https://investor.atmeta.com/financials/
+Notes: Fiscal quarter ended 2024-06-30. Verified from Meta investor relations financial results, cross-checked with Seeking Alpha transcript listing. Earnings/call date cross-checked against transcript listing. Call time: typically 5:00 p.m. ET; recent calls listed around 4:30 p.m. ET in Seeking Alpha transcript pages.. Transcript check: Search result verified; direct click from index had internal error. Index: https://seekingalpha.com/symbol/META/earnings/transcripts

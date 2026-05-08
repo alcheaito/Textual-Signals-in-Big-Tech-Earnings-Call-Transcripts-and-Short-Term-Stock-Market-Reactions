@@ -1,0 +1,10 @@
+Observation ID: UBER-2023-Q1
+Company: Uber Technologies
+Ticker: UBER
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2023-05-02
+Earnings Time: Before Market
+Transcript URL: https://seekingalpha.com/article/4598858-uber-technologies-inc-uber-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investor.uber.com/
+Notes: Dates/transcript links populated for batch update.

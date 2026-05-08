@@ -1,0 +1,10 @@
+Observation ID: PLTR-2023-Q1
+Company: Palantir
+Ticker: PLTR
+Fiscal Year: 2023
+Fiscal Quarter: Q1
+Call Date: 2023-05-08
+Earnings Time: After Market
+Transcript URL: https://seekingalpha.com/article/4601691-palantir-technologies-inc-pltr-q1-2023-earnings-call-transcript
+Investor Relations URL: https://investors.palantir.com/
+Notes: Dates/transcript links populated for batch update.
