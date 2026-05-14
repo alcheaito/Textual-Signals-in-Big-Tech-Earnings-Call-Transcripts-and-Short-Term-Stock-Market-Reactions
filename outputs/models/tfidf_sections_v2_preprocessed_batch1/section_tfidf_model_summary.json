@@ -1,0 +1,76 @@
+[
+  {
+    "spec_name": "numeric_with_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "text_fields": [],
+    "preprocessing_version": "wordnet_pos_lemmatization_v1",
+    "classification": {
+      "accuracy": 0.6052631578947368,
+      "roc_auc": 0.6793516560958421,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.18283566650661254,
+      "rmse": 0.0799945947357668,
+      "mae": 0.058892519696129644
+    }
+  },
+  {
+    "spec_name": "numeric_plus_prepared_tfidf",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "text_fields": [
+      "prepared_text"
+    ],
+    "preprocessing_version": "wordnet_pos_lemmatization_v1",
+    "classification": {
+      "accuracy": 0.6578947368421053,
+      "roc_auc": 0.7117688513037349,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.18280066407733442,
+      "rmse": 0.07999630796225435,
+      "mae": 0.057191697002421535
+    }
+  }
+]

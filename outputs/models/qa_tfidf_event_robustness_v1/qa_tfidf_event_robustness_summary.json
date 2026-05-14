@@ -1,0 +1,25 @@
+{
+  "splits": [
+    {
+      "spec_name": "numeric_plus_qa_tfidf",
+      "mean_accuracy": 0.5957446808510638,
+      "mean_roc_auc": 0.6477477785372523,
+      "min_roc_auc": 0.5169172932330828,
+      "max_roc_auc": 0.7436363636363638,
+      "num_splits": 4
+    },
+    {
+      "spec_name": "numeric_plus_qa_tfidf_plus_event_features",
+      "mean_accuracy": 0.5797872340425532,
+      "mean_roc_auc": 0.6479784688995215,
+      "min_roc_auc": 0.5093984962406015,
+      "max_roc_auc": 0.7472727272727272,
+      "num_splits": 4
+    }
+  ],
+  "event_advantage": {
+    "mean_roc_auc_lift": 0.000230690362269248,
+    "splits_with_positive_lift": 2,
+    "total_splits": 4
+  }
+}

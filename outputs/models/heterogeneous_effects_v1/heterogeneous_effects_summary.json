@@ -1,0 +1,80 @@
+[
+  {
+    "subgroup": "all_test_rows",
+    "row_count": 76,
+    "baseline_accuracy": 0.6052631578947368,
+    "text_accuracy": 0.6578947368421053,
+    "accuracy_lift": 0.052631578947368474,
+    "baseline_roc_auc": 0.6793516560958421,
+    "text_roc_auc": 0.7216349541930938,
+    "roc_auc_lift": 0.04228329809725162,
+    "baseline_r2": 0.18283566650661254,
+    "text_r2": 0.18490186652006757,
+    "r2_lift": 0.002066200013455033
+  },
+  {
+    "subgroup": "after_market",
+    "row_count": 65,
+    "baseline_accuracy": 0.5538461538461539,
+    "text_accuracy": 0.6153846153846154,
+    "accuracy_lift": 0.06153846153846154,
+    "baseline_roc_auc": 0.5909961685823755,
+    "text_roc_auc": 0.6484674329501916,
+    "roc_auc_lift": 0.05747126436781613,
+    "baseline_r2": -0.032765915095185116,
+    "text_r2": -0.030711007035569837,
+    "r2_lift": 0.002054908059615279
+  },
+  {
+    "subgroup": "before_market",
+    "row_count": 11,
+    "baseline_accuracy": 0.9090909090909091,
+    "text_accuracy": 0.9090909090909091,
+    "accuracy_lift": 0.0,
+    "baseline_roc_auc": 1.0,
+    "text_roc_auc": 1.0,
+    "roc_auc_lift": 0.0,
+    "baseline_r2": 0.8860641861812161,
+    "text_r2": 0.8884358080669041,
+    "r2_lift": 0.002371621885688069
+  },
+  {
+    "subgroup": "dual_beat",
+    "row_count": 67,
+    "baseline_accuracy": 0.582089552238806,
+    "text_accuracy": 0.6268656716417911,
+    "accuracy_lift": 0.04477611940298509,
+    "baseline_roc_auc": 0.6558558558558558,
+    "text_roc_auc": 0.7000000000000001,
+    "roc_auc_lift": 0.04414414414414425,
+    "baseline_r2": 0.2908860117691672,
+    "text_r2": 0.2728132101244798,
+    "r2_lift": -0.018072801644687386
+  },
+  {
+    "subgroup": "any_miss",
+    "row_count": 9,
+    "baseline_accuracy": 0.7777777777777778,
+    "text_accuracy": 0.8888888888888888,
+    "accuracy_lift": 0.11111111111111105,
+    "baseline_roc_auc": 0.8333333333333333,
+    "text_roc_auc": 0.888888888888889,
+    "roc_auc_lift": 0.05555555555555569,
+    "baseline_r2": -0.10501452683732415,
+    "text_r2": -0.04931555566639245,
+    "r2_lift": 0.0556989711709317
+  },
+  {
+    "subgroup": "mixed_surprise",
+    "row_count": 8,
+    "baseline_accuracy": 0.875,
+    "text_accuracy": 1.0,
+    "accuracy_lift": 0.125,
+    "baseline_roc_auc": 1.0,
+    "text_roc_auc": 1.0,
+    "roc_auc_lift": 0.0,
+    "baseline_r2": -0.3425670149244304,
+    "text_r2": -0.20962548835755968,
+    "r2_lift": 0.13294152656687075
+  }
+]

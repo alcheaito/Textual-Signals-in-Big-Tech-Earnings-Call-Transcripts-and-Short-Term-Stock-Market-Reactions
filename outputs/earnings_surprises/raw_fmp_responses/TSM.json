@@ -1,0 +1,1064 @@
+[
+  {
+    "symbol": "TSM",
+    "date": "2026-07-16",
+    "epsActual": null,
+    "epsEstimated": 3.76,
+    "revenueActual": null,
+    "revenueEstimated": 39889460000,
+    "lastUpdated": "2026-05-08"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2026-04-15",
+    "epsActual": 3.49,
+    "epsEstimated": 3.31,
+    "revenueActual": 35978710000,
+    "revenueEstimated": 35351050000,
+    "lastUpdated": "2026-05-08"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2026-01-15",
+    "epsActual": 3.09,
+    "epsEstimated": 2.9,
+    "revenueActual": 33138200000,
+    "revenueEstimated": 33007930000,
+    "lastUpdated": "2026-04-15"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2025-11-14",
+    "epsActual": 2.85,
+    "epsEstimated": 2.63,
+    "revenueActual": 32358723000,
+    "revenueEstimated": 32071991416,
+    "lastUpdated": "2026-02-14"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2025-08-14",
+    "epsActual": 2.61,
+    "epsEstimated": 2.38,
+    "revenueActual": 31752992797,
+    "revenueEstimated": 30211540187,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2025-05-15",
+    "epsActual": 2.14,
+    "epsEstimated": 2.07,
+    "revenueActual": 25804133182,
+    "revenueEstimated": 25460310390,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2025-01-16",
+    "epsActual": 2.19,
+    "epsEstimated": 2.2,
+    "revenueActual": 26375347289,
+    "revenueEstimated": 26237678340,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2024-11-14",
+    "epsActual": 1.95,
+    "epsEstimated": 1.79,
+    "revenueActual": 23602754000,
+    "revenueEstimated": 23309747674,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2024-08-14",
+    "epsActual": 1.47,
+    "epsEstimated": 1.41,
+    "revenueActual": 20661083075,
+    "revenueEstimated": 20329024833,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2024-05-15",
+    "epsActual": 1.34,
+    "epsEstimated": 1.3,
+    "revenueActual": 18322301025,
+    "revenueEstimated": 18316990720,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2024-01-18",
+    "epsActual": 1.46,
+    "epsEstimated": 1.38,
+    "revenueActual": 19801175542,
+    "revenueEstimated": 19675485326,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2023-11-14",
+    "epsActual": 1.26,
+    "epsEstimated": 1.16,
+    "revenueActual": 16893936224,
+    "revenueEstimated": 16963428108,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2023-08-14",
+    "epsActual": 1.13,
+    "epsEstimated": 1.07,
+    "revenueActual": 15470328297,
+    "revenueEstimated": 15441203226,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2023-07-13",
+    "epsActual": 1.13,
+    "epsEstimated": 1.07,
+    "revenueActual": 15470328297,
+    "revenueEstimated": 15441203226,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2023-04-20",
+    "epsActual": 1.31,
+    "epsEstimated": 1.2,
+    "revenueActual": 20739405093,
+    "revenueEstimated": 16998107579,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2023-01-12",
+    "epsActual": 1.91,
+    "epsEstimated": 1.76,
+    "revenueActual": 19329222782,
+    "revenueEstimated": 20573741760,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2022-10-13",
+    "epsActual": 1.79,
+    "epsEstimated": 1.69,
+    "revenueActual": 17990307530,
+    "revenueEstimated": 19440661726,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2022-07-14",
+    "epsActual": 1.55,
+    "epsEstimated": 1.51,
+    "revenueActual": 17152216246,
+    "revenueEstimated": 17680034583,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2022-04-14",
+    "epsActual": 1.39,
+    "epsEstimated": 1.33,
+    "revenueActual": 15823640567,
+    "revenueEstimated": 16734891751,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2021-11-12",
+    "epsActual": 1.08,
+    "epsEstimated": 1.05,
+    "revenueActual": 14793924249,
+    "revenueEstimated": 15124335300,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2021-10-14",
+    "epsActual": 1.08,
+    "epsEstimated": 1.04,
+    "revenueActual": 13328873737,
+    "revenueEstimated": 15124335300,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2021-07-15",
+    "epsActual": 0.93,
+    "epsEstimated": 0.93,
+    "revenueActual": 12735341921,
+    "revenueEstimated": 13438159337,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2021-04-15",
+    "epsActual": 0.96,
+    "epsEstimated": 0.94,
+    "revenueActual": 12859434208,
+    "revenueEstimated": 12522278546,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2021-01-14",
+    "epsActual": 0.97,
+    "epsEstimated": 0.95,
+    "revenueActual": 12337305332,
+    "revenueEstimated": 12636905494,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2020-10-15",
+    "epsActual": 0.9,
+    "epsEstimated": 0.77,
+    "revenueActual": 10545503454,
+    "revenueEstimated": 10601164656,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2020-07-16",
+    "epsActual": 0.78,
+    "epsEstimated": 0.77,
+    "revenueActual": 10288588108,
+    "revenueEstimated": 10412074708,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2020-04-16",
+    "epsActual": 0.75,
+    "epsEstimated": 0.73,
+    "revenueActual": 10368710066,
+    "revenueEstimated": 10056954989,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2020-01-16",
+    "epsActual": 0.62,
+    "epsEstimated": 0.63,
+    "revenueActual": 9460676975,
+    "revenueEstimated": 10597090493,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2019-07-18",
+    "epsActual": 0.41,
+    "epsEstimated": 0.41,
+    "revenueActual": 7772989013,
+    "revenueEstimated": 7756999011,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2019-05-20",
+    "epsActual": 0.3837,
+    "epsEstimated": null,
+    "revenueActual": 7088533698,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2019-04-18",
+    "epsActual": 0.38,
+    "epsEstimated": 0.38,
+    "revenueActual": 9751539275,
+    "revenueEstimated": 6900289702,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2018-10-18",
+    "epsActual": 0.56,
+    "epsEstimated": 0.56,
+    "revenueActual": 8516122085,
+    "revenueEstimated": 8423660240,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2018-07-19",
+    "epsActual": 0.47,
+    "epsEstimated": 0.47,
+    "revenueActual": 7634950257,
+    "revenueEstimated": 7613260830,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2018-04-19",
+    "epsActual": 0.646,
+    "epsEstimated": null,
+    "revenueActual": 9197654776,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2018-04-19",
+    "epsActual": 0.59,
+    "epsEstimated": 0.6,
+    "revenueActual": 8508468806,
+    "revenueEstimated": 8562505819,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2017-10-19",
+    "epsActual": 0.57,
+    "epsEstimated": 0.57,
+    "revenueActual": 8307135292,
+    "revenueEstimated": 8333186742,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2017-08-14",
+    "epsActual": 0.43,
+    "epsEstimated": 0.42,
+    "revenueActual": 7026387233,
+    "revenueEstimated": 6876624770,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2017-04-14",
+    "epsActual": 0.54,
+    "epsEstimated": 0.54,
+    "revenueActual": 7708584951,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2017-04-13",
+    "epsActual": 0.54,
+    "epsEstimated": 0.54,
+    "revenueActual": 8101166527,
+    "revenueEstimated": 7686752570,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2016-09-30",
+    "epsActual": 0.594,
+    "epsEstimated": null,
+    "revenueActual": 8289916927,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2016-07-15",
+    "epsActual": 0.43,
+    "epsEstimated": 0.41,
+    "revenueActual": 6872671805,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2016-04-14",
+    "epsActual": 0.38,
+    "epsEstimated": 0.38,
+    "revenueActual": 6296078375,
+    "revenueEstimated": 6329887055,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2016-04-11",
+    "epsActual": 0.4043,
+    "epsEstimated": null,
+    "revenueActual": 6175190006,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2016-01-14",
+    "epsActual": 0.43,
+    "epsEstimated": 0.4,
+    "revenueActual": 6458645250,
+    "revenueEstimated": 5614747584,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2015-07-16",
+    "epsActual": 0.5,
+    "epsEstimated": 0.47,
+    "revenueActual": 6675626393,
+    "revenueEstimated": 5962698135,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2015-04-16",
+    "epsActual": 0.48,
+    "epsEstimated": 0.48,
+    "revenueActual": 7177361896,
+    "revenueEstimated": 7170701458,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2015-04-13",
+    "epsActual": 0.4419,
+    "epsEstimated": null,
+    "revenueActual": 7244982858,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2015-01-15",
+    "epsActual": 0.5,
+    "epsEstimated": 0.49,
+    "revenueActual": 6859130153,
+    "revenueEstimated": 6874314808,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2014-10-16",
+    "epsActual": 0.49,
+    "epsEstimated": 0.48,
+    "revenueActual": 6114232872,
+    "revenueEstimated": 6760444949,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2014-04-17",
+    "epsActual": 0.31,
+    "epsEstimated": 0.3,
+    "revenueActual": 4891917767,
+    "revenueEstimated": 4744186404,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2014-04-14",
+    "epsActual": 0.268,
+    "epsEstimated": null,
+    "revenueActual": 4986476876,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2014-01-16",
+    "epsActual": 0.29,
+    "epsEstimated": 0.27,
+    "revenueActual": 5547408038,
+    "revenueEstimated": 4483439181,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2013-10-17",
+    "epsActual": 0.34,
+    "epsEstimated": 0.33,
+    "revenueActual": 5210041827,
+    "revenueEstimated": 5381143456,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2013-07-18",
+    "epsActual": 0.33,
+    "epsEstimated": 0.32,
+    "revenueActual": 4463873014,
+    "revenueEstimated": 5048838880,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2013-04-18",
+    "epsActual": 0.26,
+    "epsEstimated": 0.25,
+    "revenueActual": 4366154729,
+    "revenueEstimated": 4282875336,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2012-10-25",
+    "epsActual": 0.32,
+    "epsEstimated": 0.31,
+    "revenueActual": 4822082288,
+    "revenueEstimated": 4675364186,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2012-07-19",
+    "epsActual": 0.27,
+    "epsEstimated": 0.27,
+    "revenueActual": 4277774467,
+    "revenueEstimated": 4267877939,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2012-04-26",
+    "epsActual": 0.22,
+    "epsEstimated": 0.19,
+    "revenueActual": 3576193955,
+    "revenueEstimated": 3028818081,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2012-04-13",
+    "epsActual": 0.2024,
+    "epsEstimated": null,
+    "revenueActual": 3478468569,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2011-10-27",
+    "epsActual": 0.2,
+    "epsEstimated": 0.2,
+    "revenueActual": 3489947272,
+    "revenueEstimated": 3543402047,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2011-09-02",
+    "epsActual": 0.2405,
+    "epsEstimated": null,
+    "revenueActual": 3831840789,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2011-04-29",
+    "epsActual": 0.24,
+    "epsEstimated": 0.24,
+    "revenueActual": 3585012631,
+    "revenueEstimated": 3663694494,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2011-04-15",
+    "epsActual": 0.2687,
+    "epsEstimated": null,
+    "revenueActual": 3766092176,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2010-10-28",
+    "epsActual": 0.28,
+    "epsEstimated": 0.24,
+    "revenueActual": 3588208934,
+    "revenueEstimated": 3049103629,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2010-07-30",
+    "epsActual": 0.24,
+    "epsEstimated": 0.23,
+    "revenueActual": 3254129220,
+    "revenueEstimated": 3138782479,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2010-04-28",
+    "epsActual": 0.2,
+    "epsEstimated": 0.19,
+    "revenueActual": 2899670750,
+    "revenueEstimated": 2775338405,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2010-04-15",
+    "epsActual": 0.1963,
+    "epsEstimated": null,
+    "revenueActual": 2867129188,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2009-10-29",
+    "epsActual": 0.18,
+    "epsEstimated": 0.18,
+    "revenueActual": 2791232220,
+    "revenueEstimated": 2760054479,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2009-07-30",
+    "epsActual": 0.14,
+    "epsEstimated": 0.13,
+    "revenueActual": 2254115288,
+    "revenueEstimated": 2099149214,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2009-04-30",
+    "epsActual": 0.00899,
+    "epsEstimated": null,
+    "revenueActual": 1180500765,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2009-04-17",
+    "epsActual": 0.07594,
+    "epsEstimated": null,
+    "revenueActual": 2028548588,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2008-10-30",
+    "epsActual": 0.19,
+    "epsEstimated": 0.2,
+    "revenueActual": 2879506806,
+    "revenueEstimated": 2939838698,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2008-07-31",
+    "epsActual": 0.18,
+    "epsEstimated": 0.18,
+    "revenueActual": 2808581305,
+    "revenueEstimated": 2789119814,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2008-04-29",
+    "epsActual": 0.17,
+    "epsEstimated": 0.16,
+    "revenueActual": 2870348904,
+    "revenueEstimated": 2586310778,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2008-04-15",
+    "epsActual": 0.204,
+    "epsEstimated": null,
+    "revenueActual": 2972238052,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2007-10-25",
+    "epsActual": 0.17,
+    "epsEstimated": 0.18,
+    "revenueActual": 2678321494,
+    "revenueEstimated": 2848033511,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2007-07-26",
+    "epsActual": 0.15,
+    "epsEstimated": 0.14,
+    "revenueActual": 2218006919,
+    "revenueEstimated": 2114895595,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2007-04-26",
+    "epsActual": 0.11,
+    "epsEstimated": 0.11,
+    "revenueActual": 1974449711,
+    "revenueEstimated": 1964811291,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2007-04-20",
+    "epsActual": 0.1634,
+    "epsEstimated": null,
+    "revenueActual": 346368235,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2006-10-26",
+    "epsActual": 0.19,
+    "epsEstimated": 0.19,
+    "revenueActual": 2498634877,
+    "revenueEstimated": 2443887586,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2006-07-27",
+    "epsActual": 0.2,
+    "epsEstimated": 0.19,
+    "revenueActual": 2522855355,
+    "revenueEstimated": 2313156254,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2006-04-27",
+    "epsActual": 0.19,
+    "epsEstimated": 0.17,
+    "revenueActual": 2342946311,
+    "revenueEstimated": 2080052130,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2006-04-20",
+    "epsActual": 0.2024,
+    "epsEstimated": null,
+    "revenueActual": 2561452978,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2005-10-27",
+    "epsActual": 0.14,
+    "epsEstimated": 0.14,
+    "revenueActual": 2128339379,
+    "revenueEstimated": 1953192770,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2005-07-26",
+    "epsActual": 0.11,
+    "epsEstimated": 0.11,
+    "revenueActual": 1783719864,
+    "revenueEstimated": 1775763362,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2005-04-26",
+    "epsActual": 0.1,
+    "epsEstimated": 0.1,
+    "revenueActual": 1701979813,
+    "revenueEstimated": 1694387912,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2005-01-27",
+    "epsActual": 0.14,
+    "epsEstimated": 0.12,
+    "revenueActual": 2010085549,
+    "revenueEstimated": 1667599419,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2004-10-26",
+    "epsActual": 0.16,
+    "epsEstimated": 0.14,
+    "revenueActual": 2074906150,
+    "revenueEstimated": 1770557782,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2004-08-31",
+    "epsActual": 0.1276,
+    "epsEstimated": null,
+    "revenueActual": 1885540101,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2004-04-21",
+    "epsActual": 0.11,
+    "epsEstimated": 0.1,
+    "revenueActual": 1805575756,
+    "revenueEstimated": 1627995350,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2004-01-29",
+    "epsActual": 0.1,
+    "epsEstimated": 0.09,
+    "revenueActual": 1949499642,
+    "revenueEstimated": 1736063363,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2003-10-28",
+    "epsActual": 0.09,
+    "epsEstimated": 0.08,
+    "revenueActual": 1697632228,
+    "revenueEstimated": 1488149624,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2003-08-29",
+    "epsActual": 0.04615,
+    "epsEstimated": null,
+    "revenueActual": 1409886728,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2003-04-29",
+    "epsActual": 0.02,
+    "epsEstimated": 0.01244,
+    "revenueActual": 1235750864,
+    "revenueEstimated": 1361816351,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2003-01-28",
+    "epsActual": 0.03192,
+    "epsEstimated": 0.0395,
+    "revenueActual": 1262019813,
+    "revenueEstimated": 1706848113,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2002-10-22",
+    "epsActual": 0.03246,
+    "epsEstimated": 0.09465,
+    "revenueActual": 1283179952,
+    "revenueEstimated": 2024711108,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2002-07-25",
+    "epsActual": 0.05,
+    "epsEstimated": 0.06,
+    "revenueActual": 1227482752,
+    "revenueEstimated": 1434686873,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2002-05-09",
+    "epsActual": 0.04,
+    "epsEstimated": 0.03619,
+    "revenueActual": 1286322844,
+    "revenueEstimated": 1288679498,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2002-01-28",
+    "epsActual": 0.03,
+    "epsEstimated": 0.03,
+    "revenueActual": 1211289031,
+    "revenueEstimated": 1213508203,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2001-10-26",
+    "epsActual": 0.02094,
+    "epsEstimated": 0.01745,
+    "revenueActual": 944508526,
+    "revenueEstimated": 946238935,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2001-06-30",
+    "epsActual": 0.02083,
+    "epsEstimated": null,
+    "revenueActual": 939603476,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2001-03-31",
+    "epsActual": 0.02193,
+    "epsEstimated": null,
+    "revenueActual": 991091763,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2001-03-30",
+    "epsActual": 0.14,
+    "epsEstimated": 0.13,
+    "revenueActual": 1306296453,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2000-10-19",
+    "epsActual": 0.13,
+    "epsEstimated": 0.12,
+    "revenueActual": 1306296547,
+    "revenueEstimated": 1199632317,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2000-07-31",
+    "epsActual": 0.1,
+    "epsEstimated": 0.08,
+    "revenueActual": 1307177893,
+    "revenueEstimated": 982179571,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2000-04-27",
+    "epsActual": 0.08,
+    "epsEstimated": 0.07,
+    "revenueActual": 1304307930,
+    "revenueEstimated": 1120026449,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "2000-01-27",
+    "epsActual": 0.06,
+    "epsEstimated": 0.06,
+    "revenueActual": 574590318,
+    "revenueEstimated": 575643025,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1999-10-25",
+    "epsActual": 0.05,
+    "epsEstimated": 0.05,
+    "revenueActual": 574295666,
+    "revenueEstimated": 575347821,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1999-09-10",
+    "epsActual": 0.05,
+    "epsEstimated": 0.04587,
+    "revenueActual": 575040690,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1999-04-21",
+    "epsActual": 0.04,
+    "epsEstimated": 0.02285,
+    "revenueActual": 576203232,
+    "revenueEstimated": 634984781,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1999-01-27",
+    "epsActual": 0.03,
+    "epsEstimated": 0.0195,
+    "revenueActual": 316152310,
+    "revenueEstimated": 261303517,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1998-09-30",
+    "epsActual": 0.03241,
+    "epsEstimated": null,
+    "revenueActual": 422162711,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1998-06-30",
+    "epsActual": 0.03239,
+    "epsEstimated": null,
+    "revenueActual": 421978507,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1998-04-27",
+    "epsActual": 0.04,
+    "epsEstimated": 0.03923,
+    "revenueActual": 403642083,
+    "revenueEstimated": 404381600,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1998-03-11",
+    "epsActual": 0.04,
+    "epsEstimated": 0.0323,
+    "revenueActual": 348235793,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1997-09-30",
+    "epsActual": 0.03639,
+    "epsEstimated": null,
+    "revenueActual": 345591723,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1997-06-30",
+    "epsActual": 0.03637,
+    "epsEstimated": null,
+    "revenueActual": 345523121,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  },
+  {
+    "symbol": "TSM",
+    "date": "1997-03-31",
+    "epsActual": 0.03643,
+    "epsEstimated": null,
+    "revenueActual": 345607191,
+    "revenueEstimated": null,
+    "lastUpdated": "2026-01-28"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "spec_name": "numeric_plus_qa_tfidf_plus_guidance_highconf",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "classification": {
+      "accuracy": 0.6578947368421053,
+      "roc_auc": 0.7300916138125441
+    },
+    "regression": {
+      "r2": 0.20593786218406873,
+      "rmse": 0.0788557170899823,
+      "mae": 0.05506786006663416
+    }
+  },
+  {
+    "spec_name": "numeric_plus_qa_tfidf_plus_guidance_highconf_plus_topic_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "classification": {
+      "accuracy": 0.631578947368421,
+      "roc_auc": 0.7315010570824524
+    },
+    "regression": {
+      "r2": 0.1791903042661117,
+      "rmse": 0.08017282374674359,
+      "mae": 0.0568413147981269
+    }
+  }
+]

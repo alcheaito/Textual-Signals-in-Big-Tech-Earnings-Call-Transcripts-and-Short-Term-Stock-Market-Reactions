@@ -1,0 +1,118 @@
+{
+  "row_count": 380,
+  "train_row_count": 304,
+  "test_row_count": 76,
+  "train_end_date": "2025-07-30",
+  "test_start_date": "2025-07-31",
+  "best_classifier_config": {
+    "model_type": "svm",
+    "C": 1.0
+  },
+  "best_regression_alpha": 4.0,
+  "classifier_tuning": {
+    "candidates": [
+      {
+        "config": {
+          "model_type": "logistic",
+          "C": 0.1
+        },
+        "validation_roc_auc": 0.49542334096109836,
+        "validation_accuracy": 0.5409836065573771
+      },
+      {
+        "config": {
+          "model_type": "logistic",
+          "C": 0.5
+        },
+        "validation_roc_auc": 0.5022883295194508,
+        "validation_accuracy": 0.5573770491803278
+      },
+      {
+        "config": {
+          "model_type": "logistic",
+          "C": 1.0
+        },
+        "validation_roc_auc": 0.5034324942791762,
+        "validation_accuracy": 0.5245901639344263
+      },
+      {
+        "config": {
+          "model_type": "logistic",
+          "C": 2.0
+        },
+        "validation_roc_auc": 0.505720823798627,
+        "validation_accuracy": 0.4918032786885246
+      },
+      {
+        "config": {
+          "model_type": "svm",
+          "C": 0.1
+        },
+        "validation_roc_auc": 0.5091533180778032,
+        "validation_accuracy": 0.5245901639344263
+      },
+      {
+        "config": {
+          "model_type": "svm",
+          "C": 0.5
+        },
+        "validation_roc_auc": 0.5068649885583525,
+        "validation_accuracy": 0.4918032786885246
+      },
+      {
+        "config": {
+          "model_type": "svm",
+          "C": 1.0
+        },
+        "validation_roc_auc": 0.5137299771167048,
+        "validation_accuracy": 0.5081967213114754
+      },
+      {
+        "config": {
+          "model_type": "svm",
+          "C": 2.0
+        },
+        "validation_roc_auc": 0.5102974828375286,
+        "validation_accuracy": 0.5573770491803278
+      }
+    ],
+    "subtrain_rows": 243,
+    "validation_rows": 61
+  },
+  "regression_tuning": {
+    "candidates": [
+      {
+        "alpha": 0.5,
+        "validation_r2": -0.29791338326275674,
+        "validation_mae": 0.06832265445219544
+      },
+      {
+        "alpha": 1.0,
+        "validation_r2": -0.2560272658045182,
+        "validation_mae": 0.06699887490930172
+      },
+      {
+        "alpha": 2.0,
+        "validation_r2": -0.23252647245040614,
+        "validation_mae": 0.06643510158065428
+      },
+      {
+        "alpha": 4.0,
+        "validation_r2": -0.21820109542777333,
+        "validation_mae": 0.06629404221770947
+      }
+    ],
+    "subtrain_rows": 243,
+    "validation_rows": 61
+  },
+  "classification": {
+    "accuracy": 0.618421052631579,
+    "roc_auc": 0.686398872445384,
+    "positive_rate_test": 0.4342105263157895
+  },
+  "regression": {
+    "r2": 0.21436367405920587,
+    "rmse": 0.0784362314020053,
+    "mae": 0.05643027435327266
+  }
+}

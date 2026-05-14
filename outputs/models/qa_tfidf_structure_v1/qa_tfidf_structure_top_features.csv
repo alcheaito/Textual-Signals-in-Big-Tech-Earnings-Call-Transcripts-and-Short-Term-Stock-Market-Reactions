@@ -1,0 +1,2062 @@
+spec_name,feature,logistic_coef,ridge_coef
+numeric_with_surprise,Pre Return 1D,0.957175950726815,0.04967984888284018
+numeric_with_surprise,Pre Return 3D,-0.2382359722303561,-0.014980104474281053
+numeric_with_surprise,Pre Return 5D,-0.172209325658485,-0.00574369800340615
+numeric_with_surprise,EPS Surprise %,-0.14211568365046287,-0.002231479386019163
+numeric_with_surprise,Revenue Surprise %,0.30245970502560576,0.00712704595389385
+numeric_with_surprise,prepared_compound,-0.06492069975642815,-0.007561459062371957
+numeric_with_surprise,qa_compound,0.11762707775480044,0.0024537551075040575
+numeric_with_surprise,qa_minus_prepared_compound,0.1492233727885828,0.009407472571776597
+numeric_with_surprise,prepared_compound_delta,0.2188529288632385,0.014502504957468711
+numeric_with_surprise,qa_compound_delta,0.026938795984014777,0.003011470484704158
+numeric_with_surprise,qa_minus_prepared_compound_delta,-0.14574833041088808,-0.0087131234103167
+numeric_with_surprise,qa_share_of_words,-0.17544226897509851,-0.013626649504469098
+numeric_with_surprise,log_total_word_count,0.1439414644493249,0.002380348856713042
+numeric_with_surprise,has_prior_call,-0.3469141160399175,-0.011037591301624882
+numeric_plus_qa_tfidf,Pre Return 1D,0.9297564863791442,0.04309116648367794
+numeric_plus_qa_tfidf,Pre Return 3D,-0.2479639319662551,-0.012319896358928854
+numeric_plus_qa_tfidf,Pre Return 5D,-0.13045833095407014,-0.0023105024247437253
+numeric_plus_qa_tfidf,EPS Surprise %,-0.17834181386291795,-0.005003472184424755
+numeric_plus_qa_tfidf,Revenue Surprise %,0.3681414367178391,0.009605973822998607
+numeric_plus_qa_tfidf,prepared_compound,-0.06633814636057721,-0.0072723395775324265
+numeric_plus_qa_tfidf,qa_compound,0.163373184914891,0.007245583853806839
+numeric_plus_qa_tfidf,qa_minus_prepared_compound,0.18309117246616843,0.012511310670437517
+numeric_plus_qa_tfidf,prepared_compound_delta,0.2291104001646811,0.014887325669123925
+numeric_plus_qa_tfidf,qa_compound_delta,0.017682356908938313,0.0021931289401579714
+numeric_plus_qa_tfidf,qa_minus_prepared_compound_delta,-0.16068552082024623,-0.009636524703772003
+numeric_plus_qa_tfidf,qa_share_of_words,-0.21550701120493196,-0.01752591316365826
+numeric_plus_qa_tfidf,log_total_word_count,0.13073933265876053,0.007166444198254021
+numeric_plus_qa_tfidf,has_prior_call,-0.3806097533675304,-0.013106351985841787
+numeric_plus_qa_tfidf,qa_tfidf::aaron,-0.08976841400874344,0.006509968871668287
+numeric_plus_qa_tfidf,qa_tfidf::ability,-0.027927810668605925,0.006256873383388598
+numeric_plus_qa_tfidf,qa_tfidf::absolutely,-0.020606221376002033,0.0017137255219409962
+numeric_plus_qa_tfidf,qa_tfidf::accelerate,-0.06238609378530959,-0.011011784375914244
+numeric_plus_qa_tfidf,qa_tfidf::acceleration,-0.014564751956574855,0.018492941180017028
+numeric_plus_qa_tfidf,qa_tfidf::accelerator,-0.1522025743057648,-0.009187086620277682
+numeric_plus_qa_tfidf,qa_tfidf::access,0.008702956980205834,0.04359694981726339
+numeric_plus_qa_tfidf,qa_tfidf::account,-0.013309502016832305,-0.005237195493383473
+numeric_plus_qa_tfidf,qa_tfidf::achieve,0.08718287661200319,0.00951136994420781
+numeric_plus_qa_tfidf,qa_tfidf::acquisition,0.15019972895628403,0.011876586155767234
+numeric_plus_qa_tfidf,qa_tfidf::action,-0.06307925831042734,0.0018522071233693005
+numeric_plus_qa_tfidf,qa_tfidf::activity,-0.0096897923703846,0.007278178442671882
+numeric_plus_qa_tfidf,qa_tfidf::addition,0.18906569119062042,0.03508627496647155
+numeric_plus_qa_tfidf,qa_tfidf::additional,0.2628078191760484,0.02270265551736844
+numeric_plus_qa_tfidf,qa_tfidf::address,-0.11545635884093289,-0.028759026218685216
+numeric_plus_qa_tfidf,qa_tfidf::adopt,0.056073088889191575,0.020254291571792763
+numeric_plus_qa_tfidf,qa_tfidf::adoption,-0.10498790154850275,0.013191901248994503
+numeric_plus_qa_tfidf,qa_tfidf::advance,0.14782448132292264,0.0026239155731944018
+numeric_plus_qa_tfidf,qa_tfidf::advance micro,-0.08246928637491724,-0.007193376387775207
+numeric_plus_qa_tfidf,qa_tfidf::advanced,-0.13838620800003204,-0.0172707949661071
+numeric_plus_qa_tfidf,qa_tfidf::advantage,0.252567441784793,-0.01497610263415731
+numeric_plus_qa_tfidf,qa_tfidf::advertiser,0.10799714990666329,0.0038071077791382
+numeric_plus_qa_tfidf,qa_tfidf::advertising,0.10471204329761269,-0.0046850070237496174
+numeric_plus_qa_tfidf,qa_tfidf::agent,-0.2188927577753822,-0.018844966384634013
+numeric_plus_qa_tfidf,qa_tfidf::agentic,-0.34831538719687455,-0.048658331838384944
+numeric_plus_qa_tfidf,qa_tfidf::ago,0.05383017521191487,0.011489320741699798
+numeric_plus_qa_tfidf,qa_tfidf::ahead,0.22799057541733084,0.002437367609182193
+numeric_plus_qa_tfidf,qa_tfidf::alex,0.317586413894482,0.07238678445690684
+numeric_plus_qa_tfidf,qa_tfidf::alex zukin,0.07453644072158151,0.011113095013204859
+numeric_plus_qa_tfidf,qa_tfidf::allow,0.0900280672919609,0.01567920773964464
+numeric_plus_qa_tfidf,qa_tfidf::alpha come,-0.04994626251824298,-0.012592479016425642
+numeric_plus_qa_tfidf,qa_tfidf::alpha comment,-0.0036659483114258417,-0.00577883073660041
+numeric_plus_qa_tfidf,qa_tfidf::alpha remove,0.09354184927768021,0.02081979620627112
+numeric_plus_qa_tfidf,qa_tfidf::alpha think,-0.09140565491058536,0.005524549438158225
+numeric_plus_qa_tfidf,qa_tfidf::alpha yes,0.14470787737431332,-0.013566662178275107
+numeric_plus_qa_tfidf,qa_tfidf::alto,-0.11338983503924915,-0.019537209942307534
+numeric_plus_qa_tfidf,qa_tfidf::alto network,-0.09210433197981072,-0.016283001981009845
+numeric_plus_qa_tfidf,qa_tfidf::amazing,0.07098409026220158,-0.0008891754973238881
+numeric_plus_qa_tfidf,qa_tfidf::america,-0.07052935155581172,-0.005441413530771148
+numeric_plus_qa_tfidf,qa_tfidf::amit,0.20018078813446438,0.014665906397024666
+numeric_plus_qa_tfidf,qa_tfidf::analyst,0.16482691328399732,0.035223914550599894
+numeric_plus_qa_tfidf,qa_tfidf::andrew,0.16643813912714775,0.0021958485091212285
+numeric_plus_qa_tfidf,qa_tfidf::announce,-0.06360720129490863,-0.005197190810876197
+numeric_plus_qa_tfidf,qa_tfidf::announcement,0.0637439693141263,-0.02437682923077374
+numeric_plus_qa_tfidf,qa_tfidf::anticipate,0.06066477844023503,-0.002281083554725074
+numeric_plus_qa_tfidf,qa_tfidf::app,0.03502219285015424,-0.008364089471539458
+numeric_plus_qa_tfidf,qa_tfidf::application,0.12675745344935987,0.01496371294356825
+numeric_plus_qa_tfidf,qa_tfidf::appreciate,0.20224337448810598,0.011329158011065012
+numeric_plus_qa_tfidf,qa_tfidf::approach,0.19517338976292553,0.02073374663596883
+numeric_plus_qa_tfidf,qa_tfidf::apps,-0.08763449415846641,-0.012130789619880442
+numeric_plus_qa_tfidf,qa_tfidf::architecture,0.27056036096068203,0.04907413405453417
+numeric_plus_qa_tfidf,qa_tfidf::arcuri,-0.06570661653254965,-0.008127950815388963
+numeric_plus_qa_tfidf,qa_tfidf::area,0.1750365060096209,0.008868002354406067
+numeric_plus_qa_tfidf,qa_tfidf::arm,0.03709578652647782,0.019954248781505254
+numeric_plus_qa_tfidf,qa_tfidf::arr,-0.19240807909936142,-0.010188407583841012
+numeric_plus_qa_tfidf,qa_tfidf::arvind,0.06872816241909027,0.004182114023373124
+numeric_plus_qa_tfidf,qa_tfidf::arya,-0.12935811584024726,-0.016833358293630356
+numeric_plus_qa_tfidf,qa_tfidf::asp,-0.010339789131470009,0.018870682041769664
+numeric_plus_qa_tfidf,qa_tfidf::asset,0.07213378106244098,-0.00807196087931487
+numeric_plus_qa_tfidf,qa_tfidf::assist,0.13607346976107923,-0.012583044041196638
+numeric_plus_qa_tfidf,qa_tfidf::associate,-0.07572997414932574,-0.014298907677107868
+numeric_plus_qa_tfidf,qa_tfidf::assume,-0.05249194514073216,0.011262299512415162
+numeric_plus_qa_tfidf,qa_tfidf::assumption,-0.28952947916435035,-0.03918936331767335
+numeric_plus_qa_tfidf,qa_tfidf::audience,0.058806628740784996,0.010401884551065596
+numeric_plus_qa_tfidf,qa_tfidf::automation,0.09433344044102719,0.026771798979114084
+numeric_plus_qa_tfidf,qa_tfidf::autonomous,0.30275668156495655,0.04104606668905859
+numeric_plus_qa_tfidf,qa_tfidf::available,-0.10766712175101523,0.00242508895342006
+numeric_plus_qa_tfidf,qa_tfidf::average,-0.05330945933477087,-0.017673655954327218
+numeric_plus_qa_tfidf,qa_tfidf::away,-0.10878557523918499,-0.032045037300294496
+numeric_plus_qa_tfidf,qa_tfidf::aws,-0.09509633689253001,0.0018963975055945037
+numeric_plus_qa_tfidf,qa_tfidf::azure,0.027552405771732052,0.028969889855463348
+numeric_plus_qa_tfidf,qa_tfidf::backlog,-0.030678484717044752,0.006801953484476046
+numeric_plus_qa_tfidf,qa_tfidf::bad,-0.1523030806713867,-0.006669433619226137
+numeric_plus_qa_tfidf,qa_tfidf::balance,0.04419106821857661,0.02003470981876033
+numeric_plus_qa_tfidf,qa_tfidf::bank,-0.02225754253746332,0.00495887568474944
+numeric_plus_qa_tfidf,qa_tfidf::bank america,0.009485038656477358,0.0148999140827892
+numeric_plus_qa_tfidf,qa_tfidf::barclays,0.008104545713287618,-0.009214738866743746
+numeric_plus_qa_tfidf,qa_tfidf::basically,-0.033545301585098,-0.0039013627148799315
+numeric_plus_qa_tfidf,qa_tfidf::basis,-0.14846094813486307,-0.028768615478842338
+numeric_plus_qa_tfidf,qa_tfidf::basis point,-0.056831651291356776,-0.023141931873417454
+numeric_plus_qa_tfidf,qa_tfidf::begin,0.10037846448695696,0.016802588900824374
+numeric_plus_qa_tfidf,qa_tfidf::beginning,0.053315046471437456,0.0002402163661271925
+numeric_plus_qa_tfidf,qa_tfidf::behavior,0.26795377849858504,0.0109145838679453
+numeric_plus_qa_tfidf,qa_tfidf::believe,0.002697710261506956,-0.0029667753572615975
+numeric_plus_qa_tfidf,qa_tfidf::ben,-0.09963544227320638,0.0021027245349212772
+numeric_plus_qa_tfidf,qa_tfidf::benefit,-0.22629163219599827,-0.02222950847917495
+numeric_plus_qa_tfidf,qa_tfidf::bernstein,-0.01273487177011046,0.0036648880432559004
+numeric_plus_qa_tfidf,qa_tfidf::best,0.1906658796326068,0.0010509555279721867
+numeric_plus_qa_tfidf,qa_tfidf::billing,-0.1312679901106771,-0.017644930506143453
+numeric_plus_qa_tfidf,qa_tfidf::billion,0.173904313704433,0.015595411154691888
+numeric_plus_qa_tfidf,qa_tfidf::billion billion,0.18737387921914841,0.002584929185015238
+numeric_plus_qa_tfidf,qa_tfidf::board,0.27917513317439374,0.031542457137428315
+numeric_plus_qa_tfidf,qa_tfidf::book,-0.2090133944737107,-0.025316006766450204
+numeric_plus_qa_tfidf,qa_tfidf::booking,-0.05372613911127004,-0.01969099631631891
+numeric_plus_qa_tfidf,qa_tfidf::brad,0.1379881023664868,0.005693957461634594
+numeric_plus_qa_tfidf,qa_tfidf::brad zelnick,-0.012702132480281339,-0.004546537095859751
+numeric_plus_qa_tfidf,qa_tfidf::brand,0.09655349883901237,0.016729815042078704
+numeric_plus_qa_tfidf,qa_tfidf::break,0.11831658515281278,-0.0028895055814626715
+numeric_plus_qa_tfidf,qa_tfidf::brent,-0.26074097000162255,-0.004360496158427876
+numeric_plus_qa_tfidf,qa_tfidf::brent thill,-0.20705724791751967,-0.005623559758104132
+numeric_plus_qa_tfidf,qa_tfidf::brice,-0.15820705031308455,-0.005259036808721261
+numeric_plus_qa_tfidf,qa_tfidf::brice hill,-0.1312524310039841,-0.00518197231576165
+numeric_plus_qa_tfidf,qa_tfidf::bring,-0.02746875655046672,0.010556878886764851
+numeric_plus_qa_tfidf,qa_tfidf::broad,0.06172537715374772,0.016287274320909203
+numeric_plus_qa_tfidf,qa_tfidf::broadly,-0.10102787565732864,-0.018720827757753914
+numeric_plus_qa_tfidf,qa_tfidf::budget,0.15878607798337738,0.00947435497355304
+numeric_plus_qa_tfidf,qa_tfidf::building,0.1244347123908955,0.0047313240315310385
+numeric_plus_qa_tfidf,qa_tfidf::bunch,0.4265580646214513,0.039218808012084154
+numeric_plus_qa_tfidf,qa_tfidf::burt,0.10976524532138741,0.008797352632665954
+numeric_plus_qa_tfidf,qa_tfidf::business machine,0.1259283925789477,0.013181530692257597
+numeric_plus_qa_tfidf,qa_tfidf::business model,-0.14232654335443032,-0.037809893297933925
+numeric_plus_qa_tfidf,qa_tfidf::business think,0.08803576944151016,0.013358733347757529
+numeric_plus_qa_tfidf,qa_tfidf::buy,0.18442735547127515,0.0033871700297431373
+numeric_plus_qa_tfidf,qa_tfidf::calendar,0.12537481642583426,0.014030710019544472
+numeric_plus_qa_tfidf,qa_tfidf::capability,-0.28490866661146785,-0.04230640650334056
+numeric_plus_qa_tfidf,qa_tfidf::capacity,0.019628423695843385,-0.010368008167758517
+numeric_plus_qa_tfidf,qa_tfidf::capex,0.2661071887486121,0.04062640451527343
+numeric_plus_qa_tfidf,qa_tfidf::capital,0.03895715611121367,-0.01366949046671482
+numeric_plus_qa_tfidf,qa_tfidf::capture,-0.2725391378965712,-0.027666407724885753
+numeric_plus_qa_tfidf,qa_tfidf::car,0.20892328300137397,0.018709788593349628
+numeric_plus_qa_tfidf,qa_tfidf::care,-0.010053269492458466,-0.004713934492677585
+numeric_plus_qa_tfidf,qa_tfidf::carrie,-0.11283081865842878,0.006047002597157252
+numeric_plus_qa_tfidf,qa_tfidf::case,0.01055215552354272,0.000448405269764666
+numeric_plus_qa_tfidf,qa_tfidf::cash,-0.10118539047024583,-0.025427402806688905
+numeric_plus_qa_tfidf,qa_tfidf::cash flow,-0.0464508120830958,-0.033851833738746756
+numeric_plus_qa_tfidf,qa_tfidf::category,0.04041981504175968,0.002995463901914977
+numeric_plus_qa_tfidf,qa_tfidf::center,0.0210793969071926,0.0032301036738055806
+numeric_plus_qa_tfidf,qa_tfidf::ceo,0.005778621194913771,-0.00688988786040272
+numeric_plus_qa_tfidf,qa_tfidf::certain,0.13812390943054875,0.0037598598515656157
+numeric_plus_qa_tfidf,qa_tfidf::certainly,0.16373601068887042,0.013978248051501425
+numeric_plus_qa_tfidf,qa_tfidf::cetera,0.05846051322626117,-0.01219087113538233
+numeric_plus_qa_tfidf,qa_tfidf::chain,0.036824128383095144,0.007244936129399701
+numeric_plus_qa_tfidf,qa_tfidf::challenge,0.17031759449084005,0.018377070646804463
+numeric_plus_qa_tfidf,qa_tfidf::channel,-0.21310642161122773,-0.012756188735578676
+numeric_plus_qa_tfidf,qa_tfidf::china,0.014634645323814135,0.019416878030700403
+numeric_plus_qa_tfidf,qa_tfidf::chip,0.025900005686384175,0.01082218768982604
+numeric_plus_qa_tfidf,qa_tfidf::choice,0.20109651358542227,0.020002612970876753
+numeric_plus_qa_tfidf,qa_tfidf::chris,-0.2925249899148145,-0.014115494760374991
+numeric_plus_qa_tfidf,qa_tfidf::chuck,0.2213477431999452,0.010036504156033205
+numeric_plus_qa_tfidf,qa_tfidf::chuck robbins,0.22707111645626213,0.008868155174223041
+numeric_plus_qa_tfidf,qa_tfidf::clarify,-0.09895371269791815,-0.034041592921390244
+numeric_plus_qa_tfidf,qa_tfidf::clear,0.02481970323693065,0.01972637273135358
+numeric_plus_qa_tfidf,qa_tfidf::clearly,-0.07296736688924924,-0.01709184582284247
+numeric_plus_qa_tfidf,qa_tfidf::click,-0.22151903734659203,-0.004294769538535539
+numeric_plus_qa_tfidf,qa_tfidf::client,0.17814640443861762,0.016422835150174824
+numeric_plus_qa_tfidf,qa_tfidf::close,0.01289555137466874,0.008001334720804294
+numeric_plus_qa_tfidf,qa_tfidf::cloud,0.07234338869597198,-0.010745151331788917
+numeric_plus_qa_tfidf,qa_tfidf::code,0.15093440514720646,-0.006137753903946473
+numeric_plus_qa_tfidf,qa_tfidf::color,-0.01937407805082158,-0.0017730598179342186
+numeric_plus_qa_tfidf,qa_tfidf::com,-0.06049702258483064,-0.026999943046921677
+numeric_plus_qa_tfidf,qa_tfidf::com seek,-0.04414452775870669,-0.0018775509076373164
+numeric_plus_qa_tfidf,qa_tfidf::combination,-0.1623908161908837,-0.00846710818752455
+numeric_plus_qa_tfidf,qa_tfidf::combine,0.016809010969930337,-0.006469625378812882
+numeric_plus_qa_tfidf,qa_tfidf::come line,0.16649818762653923,0.0005404128446600349
+numeric_plus_qa_tfidf,qa_tfidf::comment remove,-0.06868104413034844,-0.016156781622198014
+numeric_plus_qa_tfidf,qa_tfidf::commentary,-0.045480713189038936,-0.0036574882677047325
+numeric_plus_qa_tfidf,qa_tfidf::commerce,-0.0788765770733138,-0.010767999503736
+numeric_plus_qa_tfidf,qa_tfidf::commercial,0.08188219353190367,0.036140760960975196
+numeric_plus_qa_tfidf,qa_tfidf::commit,-0.24560552268087552,-0.047788148743236405
+numeric_plus_qa_tfidf,qa_tfidf::commitment,0.016808176044296616,0.011216340074741161
+numeric_plus_qa_tfidf,qa_tfidf::compare,0.10410406066268797,0.0001985110178058639
+numeric_plus_qa_tfidf,qa_tfidf::competition,-0.09916442644128035,-0.004407681382415737
+numeric_plus_qa_tfidf,qa_tfidf::competitive,0.1492890926349008,0.015650616319469745
+numeric_plus_qa_tfidf,qa_tfidf::competitor,0.33102110337376994,0.02165149841757978
+numeric_plus_qa_tfidf,qa_tfidf::completely,0.10060129561146029,0.021392059727345467
+numeric_plus_qa_tfidf,qa_tfidf::component,0.13125265382357715,0.027235711578607328
+numeric_plus_qa_tfidf,qa_tfidf::compute,-0.14117215658352333,-0.016236775993140776
+numeric_plus_qa_tfidf,qa_tfidf::computer,0.28939411553970573,0.023066294985379345
+numeric_plus_qa_tfidf,qa_tfidf::concern,0.09228022763575754,0.0013069219034062291
+numeric_plus_qa_tfidf,qa_tfidf::confidence,-0.02228286543899816,-0.0249869119986488
+numeric_plus_qa_tfidf,qa_tfidf::confident,-0.008477659707256318,-0.03410586689863524
+numeric_plus_qa_tfidf,qa_tfidf::congrats,0.701466797684411,0.08113908571425349
+numeric_plus_qa_tfidf,qa_tfidf::congratulation,0.30551723730918084,0.05429604320551405
+numeric_plus_qa_tfidf,qa_tfidf::connect,-0.16897806474812002,0.028086355391765582
+numeric_plus_qa_tfidf,qa_tfidf::consider,-0.24223379520270683,-0.03633115136340183
+numeric_plus_qa_tfidf,qa_tfidf::consistent,-0.13244957935475304,-0.01160483395531028
+numeric_plus_qa_tfidf,qa_tfidf::consult,0.16054389307827796,0.012836747892196469
+numeric_plus_qa_tfidf,qa_tfidf::consumer,-0.24177591705853807,-0.025723380837568713
+numeric_plus_qa_tfidf,qa_tfidf::consumption,-0.3485087123383715,-0.015053672196999551
+numeric_plus_qa_tfidf,qa_tfidf::content,-0.20197726909441063,-0.00850833915357409
+numeric_plus_qa_tfidf,qa_tfidf::context,0.19145588294355223,0.025845735178435417
+numeric_plus_qa_tfidf,qa_tfidf::continue grow,-0.0811674716781348,-0.0006299656179675237
+numeric_plus_qa_tfidf,qa_tfidf::continue invest,0.2215060603907107,0.025252359756371728
+numeric_plus_qa_tfidf,qa_tfidf::continued,0.03656213840210006,0.015620125389269098
+numeric_plus_qa_tfidf,qa_tfidf::contract,-0.29551960826055035,-0.06742805577460531
+numeric_plus_qa_tfidf,qa_tfidf::contribute,0.08716633225641901,0.026029199483662953
+numeric_plus_qa_tfidf,qa_tfidf::contribution,-0.05085654950281256,0.011895001162561815
+numeric_plus_qa_tfidf,qa_tfidf::control,-0.14543896724638083,-0.014416201012277408
+numeric_plus_qa_tfidf,qa_tfidf::conversation,0.09842001504081391,0.023322427034977673
+numeric_plus_qa_tfidf,qa_tfidf::conversion,-0.05307192612270694,0.0034233963050869917
+numeric_plus_qa_tfidf,qa_tfidf::copilot,-0.2987903704070515,-0.029383916982769907
+numeric_plus_qa_tfidf,qa_tfidf::core,-0.009230492871987822,-0.003181532077393607
+numeric_plus_qa_tfidf,qa_tfidf::corporation,-0.15842902625252517,-0.030893576740800045
+numeric_plus_qa_tfidf,qa_tfidf::corporation seek,-0.12971552423289592,-0.024375605802235304
+numeric_plus_qa_tfidf,qa_tfidf::correct,0.022274979315163496,0.00015113624819813507
+numeric_plus_qa_tfidf,qa_tfidf::count,0.12996146781098641,-0.002578259388005026
+numeric_plus_qa_tfidf,qa_tfidf::country,0.2687928770324565,-0.0022253688332444644
+numeric_plus_qa_tfidf,qa_tfidf::couple,-0.01983966970844978,0.00562930131058642
+numeric_plus_qa_tfidf,qa_tfidf::course,-0.16217384388995978,-0.03038087468714941
+numeric_plus_qa_tfidf,qa_tfidf::cover,-0.038289611281830366,-0.002344466530114321
+numeric_plus_qa_tfidf,qa_tfidf::cpu,-0.11490969729342533,-0.01337237777542154
+numeric_plus_qa_tfidf,qa_tfidf::create,0.005880769766977799,0.024818559794193683
+numeric_plus_qa_tfidf,qa_tfidf::creative,-0.27659225955721445,-0.01084039288964467
+numeric_plus_qa_tfidf,qa_tfidf::creator,-0.25424385625884827,-0.025375312546805105
+numeric_plus_qa_tfidf,qa_tfidf::credit,-0.07795515256300459,-0.009492378795134064
+numeric_plus_qa_tfidf,qa_tfidf::cristiano,-0.291250724573869,0.0013645077643469235
+numeric_plus_qa_tfidf,qa_tfidf::critical,-0.023753697601801335,-0.011739400936384191
+numeric_plus_qa_tfidf,qa_tfidf::cross,0.3114290319284926,0.017979869725576872
+numeric_plus_qa_tfidf,qa_tfidf::curious,0.08237002102367957,0.01587444429369567
+numeric_plus_qa_tfidf,qa_tfidf::currency,0.07965248029452685,0.0034609969623078775
+numeric_plus_qa_tfidf,qa_tfidf::current,0.04296788529859637,0.009205507989486267
+numeric_plus_qa_tfidf,qa_tfidf::currently,0.03429501280123906,-0.0028986114167895557
+numeric_plus_qa_tfidf,qa_tfidf::curve,-0.5063460985874054,-0.05014555670144377
+numeric_plus_qa_tfidf,qa_tfidf::custom,-0.12704584286920811,-0.01479942730948342
+numeric_plus_qa_tfidf,qa_tfidf::customer base,-0.05397922767247421,-0.000930796300562197
+numeric_plus_qa_tfidf,qa_tfidf::customer think,-0.09634266898209552,-0.0015726463267557206
+numeric_plus_qa_tfidf,qa_tfidf::customer use,-0.018713355612209506,-0.005862898979664817
+numeric_plus_qa_tfidf,qa_tfidf::customer want,0.0880792436168713,-0.004492597598129796
+numeric_plus_qa_tfidf,qa_tfidf::cut,-0.009977633272810614,-0.007612276387091536
+numeric_plus_qa_tfidf,qa_tfidf::cycle,0.03414424619431676,0.007081610755089544
+numeric_plus_qa_tfidf,qa_tfidf::dan,-0.22006535625070303,-0.024359967937301816
+numeric_plus_qa_tfidf,qa_tfidf::dassen,-0.0296883016098512,0.004246463058883569
+numeric_plus_qa_tfidf,qa_tfidf::data center,0.01824371068627507,-0.0021024874300090875
+numeric_plus_qa_tfidf,qa_tfidf::data cloud,-0.0038602171524163985,-0.019940334228914884
+numeric_plus_qa_tfidf,qa_tfidf::database,0.13041105490111823,0.011765475194511458
+numeric_plus_qa_tfidf,qa_tfidf::dave,-0.18566113725894925,0.013507627114407785
+numeric_plus_qa_tfidf,qa_tfidf::david,-0.2658045182080215,-0.015901140566497975
+numeric_plus_qa_tfidf,qa_tfidf::deal,-0.0730733054276297,-0.006510361103994988
+numeric_plus_qa_tfidf,qa_tfidf::decade,-0.05967294716487919,0.00033981934988240505
+numeric_plus_qa_tfidf,qa_tfidf::december,-0.3365920265569203,-0.02541811136190604
+numeric_plus_qa_tfidf,qa_tfidf::decision,-0.15751677372028905,-0.022157585729639245
+numeric_plus_qa_tfidf,qa_tfidf::decline,0.06239587967929478,0.02060307589524529
+numeric_plus_qa_tfidf,qa_tfidf::deep,0.19981611401310634,0.02758012118447381
+numeric_plus_qa_tfidf,qa_tfidf::definitely,0.05614147604754515,0.00018024843099718395
+numeric_plus_qa_tfidf,qa_tfidf::deliver,0.09960035968533681,0.009814302598115679
+numeric_plus_qa_tfidf,qa_tfidf::delivery,0.1895565730240692,0.019841779484849217
+numeric_plus_qa_tfidf,qa_tfidf::demand,-0.1565226578048822,-0.025244654253988724
+numeric_plus_qa_tfidf,qa_tfidf::depend,-0.04981534849038928,0.003342608999907265
+numeric_plus_qa_tfidf,qa_tfidf::deploy,0.017800555848856425,0.011888903518909427
+numeric_plus_qa_tfidf,qa_tfidf::deployment,0.046624317064916765,-0.0019872257356348282
+numeric_plus_qa_tfidf,qa_tfidf::design,-0.11784469742683266,-0.005480012603286925
+numeric_plus_qa_tfidf,qa_tfidf::deutsche,0.01647905282575335,-0.007787054570099008
+numeric_plus_qa_tfidf,qa_tfidf::deutsche bank,0.01647905282575335,-0.007787054570099008
+numeric_plus_qa_tfidf,qa_tfidf::develop,-0.17517667383719315,-0.02801791973642525
+numeric_plus_qa_tfidf,qa_tfidf::developer,-0.00037066176469751933,-0.00025392247037309194
+numeric_plus_qa_tfidf,qa_tfidf::development,0.10500679300229915,0.003542957701938369
+numeric_plus_qa_tfidf,qa_tfidf::device,-0.15429397992545954,0.004439843628733477
+numeric_plus_qa_tfidf,qa_tfidf::device seek,-0.08788926897747419,-0.007950672039415359
+numeric_plus_qa_tfidf,qa_tfidf::didn,0.1357263371970513,0.027185560013417376
+numeric_plus_qa_tfidf,qa_tfidf::difference,0.16221337033020214,0.0295686087279661
+numeric_plus_qa_tfidf,qa_tfidf::difficult,0.07875827638823744,-0.006891194912379263
+numeric_plus_qa_tfidf,qa_tfidf::digit,-0.04530284528465899,0.009717653842364173
+numeric_plus_qa_tfidf,qa_tfidf::digital,0.18819713666108345,0.009905771303365618
+numeric_plus_qa_tfidf,qa_tfidf::direct,-0.18763789468234646,-0.022819596649165337
+numeric_plus_qa_tfidf,qa_tfidf::directly,0.004862846484520545,0.027849430633760743
+numeric_plus_qa_tfidf,qa_tfidf::discipline,0.17281260399522086,0.022418738893346325
+numeric_plus_qa_tfidf,qa_tfidf::disconnect,0.06253236034712549,0.006380600244323527
+numeric_plus_qa_tfidf,qa_tfidf::discuss,-0.03092512037870805,-0.007025219945478459
+numeric_plus_qa_tfidf,qa_tfidf::discussion,-0.01602199080853531,0.0010348392507428812
+numeric_plus_qa_tfidf,qa_tfidf::doesn,-0.09583533561722457,-0.019709952205794277
+numeric_plus_qa_tfidf,qa_tfidf::dollar,0.20733950257533124,0.04055390745228034
+numeric_plus_qa_tfidf,qa_tfidf::don know,0.2170690208206787,0.025463631133455924
+numeric_plus_qa_tfidf,qa_tfidf::don think,-0.04727796741734864,0.025890536290977293
+numeric_plus_qa_tfidf,qa_tfidf::don want,0.12964851249266499,0.008937001848568034
+numeric_plus_qa_tfidf,qa_tfidf::double,-0.13091509008943528,-0.026858975331047565
+numeric_plus_qa_tfidf,qa_tfidf::double digit,-0.08367413451192544,-0.012609954369416353
+numeric_plus_qa_tfidf,qa_tfidf::doug,0.11839903423887688,0.019229337077028345
+numeric_plus_qa_tfidf,qa_tfidf::dram,-0.15707587067568113,-0.0022940465046085074
+numeric_plus_qa_tfidf,qa_tfidf::driver,0.15945372704149804,0.031444776704829376
+numeric_plus_qa_tfidf,qa_tfidf::dynamic,0.0004949046361147746,0.008132979302545387
+numeric_plus_qa_tfidf,qa_tfidf::earlier,-0.14007435105008106,0.003327865134189764
+numeric_plus_qa_tfidf,qa_tfidf::easy,0.2657757969323949,0.035670041526441675
+numeric_plus_qa_tfidf,qa_tfidf::economy,-0.28001221227556,-0.03872230642948894
+numeric_plus_qa_tfidf,qa_tfidf::ecosystem,-0.3350801242149141,-0.04754363625882317
+numeric_plus_qa_tfidf,qa_tfidf::edge,-0.09272618916058992,-0.005769854973393494
+numeric_plus_qa_tfidf,qa_tfidf::effect,-0.14551653730325945,-0.012681224448127084
+numeric_plus_qa_tfidf,qa_tfidf::effectively,-0.09699550240269014,0.00693926764983968
+numeric_plus_qa_tfidf,qa_tfidf::efficiency,0.04434734464347101,0.03182720397713387
+numeric_plus_qa_tfidf,qa_tfidf::efficient,-0.08916611940695997,0.004321539805128479
+numeric_plus_qa_tfidf,qa_tfidf::effort,-0.11563600739391,-0.032039150843342946
+numeric_plus_qa_tfidf,qa_tfidf::element,0.009246862517733054,-0.009412602942054041
+numeric_plus_qa_tfidf,qa_tfidf::embed,0.18060936777228606,0.021379927253500935
+numeric_plus_qa_tfidf,qa_tfidf::emerge,0.2153865133602601,0.021259354229883343
+numeric_plus_qa_tfidf,qa_tfidf::employee,0.2636707242079518,0.020200274379985422
+numeric_plus_qa_tfidf,qa_tfidf::enable,-0.04990512714945471,-8.215710332911697e-05
+numeric_plus_qa_tfidf,qa_tfidf::end market,0.02904939117314061,0.02038215908614198
+numeric_plus_qa_tfidf,qa_tfidf::energy,-0.014775394647527178,0.007461105202459966
+numeric_plus_qa_tfidf,qa_tfidf::engage,0.0775909871458451,0.014144785416596702
+numeric_plus_qa_tfidf,qa_tfidf::engagement,-0.10003657326761098,0.0049180257847341495
+numeric_plus_qa_tfidf,qa_tfidf::engine,0.10479607659826305,0.007527543151823237
+numeric_plus_qa_tfidf,qa_tfidf::engineering,0.30996363923911363,0.03441092341361974
+numeric_plus_qa_tfidf,qa_tfidf::ensure,-0.007501233319517894,-0.01626234706973404
+numeric_plus_qa_tfidf,qa_tfidf::enter,0.2040279334738364,-0.0021251318980036724
+numeric_plus_qa_tfidf,qa_tfidf::enterprise,-0.15086786556912393,-0.044516887263825765
+numeric_plus_qa_tfidf,qa_tfidf::entire,0.025671497564653315,-0.0014593608828722948
+numeric_plus_qa_tfidf,qa_tfidf::environment,0.23043714128327042,0.02726844000332357
+numeric_plus_qa_tfidf,qa_tfidf::equipment,-0.09242523049904378,-0.022440199804155778
+numeric_plus_qa_tfidf,qa_tfidf::eric,0.030097677312131827,0.011566927379959076
+numeric_plus_qa_tfidf,qa_tfidf::especially,0.300818964884252,0.04319252834976162
+numeric_plus_qa_tfidf,qa_tfidf::essentially,0.05671803146396686,0.008653327307899692
+numeric_plus_qa_tfidf,qa_tfidf::ethernet,0.20392057218967946,0.014519815672496784
+numeric_plus_qa_tfidf,qa_tfidf::europe,-0.05495523132446555,0.0035588078320524705
+numeric_plus_qa_tfidf,qa_tfidf::euv,0.0045214432401760735,0.006547963401853553
+numeric_plus_qa_tfidf,qa_tfidf::event,-0.04949336347552977,0.01563836058338549
+numeric_plus_qa_tfidf,qa_tfidf::evercore,0.19485735107458796,0.01507177922390786
+numeric_plus_qa_tfidf,qa_tfidf::everybody,-0.06920866420934668,0.002240762908651592
+numeric_plus_qa_tfidf,qa_tfidf::evolve,0.02977398857570772,0.027841317391208584
+numeric_plus_qa_tfidf,qa_tfidf::exactly,-0.014310215350207555,0.006844444665004417
+numeric_plus_qa_tfidf,qa_tfidf::example,-0.12041463845840257,-0.022959742326670078
+numeric_plus_qa_tfidf,qa_tfidf::excellent,0.11037123612519938,-0.005520439452507766
+numeric_plus_qa_tfidf,qa_tfidf::excite,-0.01238484973011178,0.0006855834380107685
+numeric_plus_qa_tfidf,qa_tfidf::excited,-0.09338819626900063,0.013395076973568143
+numeric_plus_qa_tfidf,qa_tfidf::excitement,0.2650198688871602,0.0396080656170213
+numeric_plus_qa_tfidf,qa_tfidf::exciting,-0.118246433011269,-0.009547328139190252
+numeric_plus_qa_tfidf,qa_tfidf::execute,0.0007951735159705946,0.002055223671222819
+numeric_plus_qa_tfidf,qa_tfidf::execution,0.25299972587231406,0.01737436554905793
+numeric_plus_qa_tfidf,qa_tfidf::exist,-0.09181883556326026,-0.03146567742628608
+numeric_plus_qa_tfidf,qa_tfidf::exit,-0.36123597738505964,-0.04264456614968805
+numeric_plus_qa_tfidf,qa_tfidf::expand,-0.07129661128828789,0.00444089737016739
+numeric_plus_qa_tfidf,qa_tfidf::expansion,0.24843472323417037,0.025523132919935698
+numeric_plus_qa_tfidf,qa_tfidf::expectation,-0.10028508838163454,-0.01488880798723714
+numeric_plus_qa_tfidf,qa_tfidf::expense,-0.24278324553307162,-0.029352769440801573
+numeric_plus_qa_tfidf,qa_tfidf::experience,-0.08494980948214227,-0.013525825042501822
+numeric_plus_qa_tfidf,qa_tfidf::express,-0.22276265085140698,-0.015382364088879066
+numeric_plus_qa_tfidf,qa_tfidf::extend,-0.01939325846905029,3.549780391162787e-05
+numeric_plus_qa_tfidf,qa_tfidf::extent,-0.034958115983686554,0.03298860095667937
+numeric_plus_qa_tfidf,qa_tfidf::extremely,0.021190179407486482,-0.00024978540554155485
+numeric_plus_qa_tfidf,qa_tfidf::fact,0.05233464543982396,0.014456754807594629
+numeric_plus_qa_tfidf,qa_tfidf::factor,-0.08466961499668034,-0.0336659473384904
+numeric_plus_qa_tfidf,qa_tfidf::factory,-0.05537629574928163,-0.014335044440906908
+numeric_plus_qa_tfidf,qa_tfidf::fair,0.04647979821532696,0.013375246467324672
+numeric_plus_qa_tfidf,qa_tfidf::fairly,0.12454553170341418,-0.006569148697482835
+numeric_plus_qa_tfidf,qa_tfidf::far,0.10359856670088516,0.012086102350651131
+numeric_plus_qa_tfidf,qa_tfidf::fargo,-0.006482372583977781,-0.017102506007688364
+numeric_plus_qa_tfidf,qa_tfidf::fast,-0.011585500998982527,-0.012260693874334122
+numeric_plus_qa_tfidf,qa_tfidf::faster,0.27502347727364795,0.02774530029285693
+numeric_plus_qa_tfidf,qa_tfidf::feature,-0.18392495611389556,0.0015647498060209308
+numeric_plus_qa_tfidf,qa_tfidf::federal,0.14612713341455,0.015030986552595103
+numeric_plus_qa_tfidf,qa_tfidf::feedback,-0.04570796173951692,0.0025731878643640523
+numeric_plus_qa_tfidf,qa_tfidf::feel,0.09219433916210139,0.010045100411433736
+numeric_plus_qa_tfidf,qa_tfidf::feel like,0.12771174230425314,0.0011293100557128093
+numeric_plus_qa_tfidf,qa_tfidf::figure,0.12640222446068378,0.018529414336995363
+numeric_plus_qa_tfidf,qa_tfidf::film,0.028772537415670346,0.0030755230061615415
+numeric_plus_qa_tfidf,qa_tfidf::final,0.032609032949701876,0.0010016217902172008
+numeric_plus_qa_tfidf,qa_tfidf::financial,-0.041311875308411274,-0.012248522277725514
+numeric_plus_qa_tfidf,qa_tfidf::firewall,-0.01613668996580865,-0.00031971149927818984
+numeric_plus_qa_tfidf,qa_tfidf::fit,0.05541884178282356,0.008635949852144264
+numeric_plus_qa_tfidf,qa_tfidf::flat,-0.10262024234375024,-0.006452957138478616
+numeric_plus_qa_tfidf,qa_tfidf::flex,-0.29198850023412876,-0.05181503150425516
+numeric_plus_qa_tfidf,qa_tfidf::flexibility,0.03714123598291844,-0.0074603606184932905
+numeric_plus_qa_tfidf,qa_tfidf::flow,0.07509969920631197,0.005705402914782168
+numeric_plus_qa_tfidf,qa_tfidf::folk,-0.0020419754611638893,0.00604209990922227
+numeric_plus_qa_tfidf,qa_tfidf::follow,-0.18854904785302043,-0.019796936988161505
+numeric_plus_qa_tfidf,qa_tfidf::forecast,-0.16596210967742658,-0.026921069384022094
+numeric_plus_qa_tfidf,qa_tfidf::form,0.18375355984380926,0.041740215925866415
+numeric_plus_qa_tfidf,qa_tfidf::foundation,0.2144486662270248,0.01114835330221152
+numeric_plus_qa_tfidf,qa_tfidf::foundry,-0.29784451435679293,-0.03462773308813484
+numeric_plus_qa_tfidf,qa_tfidf::fourth,-0.3775501581823412,-0.03764428119363777
+numeric_plus_qa_tfidf,qa_tfidf::frame,-0.18361243667429158,-0.029354665204809352
+numeric_plus_qa_tfidf,qa_tfidf::framework,-0.1001558438705296,-0.003325330694641473
+numeric_plus_qa_tfidf,qa_tfidf::frankly,0.08236796350261741,-0.011996314017264356
+numeric_plus_qa_tfidf,qa_tfidf::free,0.04900317010335516,-0.01060822739285437
+numeric_plus_qa_tfidf,qa_tfidf::free cash,0.017326685017644394,-0.020120046166819613
+numeric_plus_qa_tfidf,qa_tfidf::frequency,0.27698238348144627,0.03450391671313616
+numeric_plus_qa_tfidf,qa_tfidf::fully,-0.07537437633298223,-0.011274031917150873
+numeric_plus_qa_tfidf,qa_tfidf::function,-0.04202964202626337,-0.0014306059203320154
+numeric_plus_qa_tfidf,qa_tfidf::fundamental,-0.19004229850028342,-0.018100045259506477
+numeric_plus_qa_tfidf,qa_tfidf::future,0.03586503954094094,-0.005631451328922831
+numeric_plus_qa_tfidf,qa_tfidf::gain,-0.012847611841768983,-0.013392149138263431
+numeric_plus_qa_tfidf,qa_tfidf::game,0.08648504914025425,0.011882326888511924
+numeric_plus_qa_tfidf,qa_tfidf::gary,-0.21618015899052562,-0.009388232703780803
+numeric_plus_qa_tfidf,qa_tfidf::gate,-0.2766160371593362,-0.01905873557519445
+numeric_plus_qa_tfidf,qa_tfidf::gen,0.04872276197098348,-0.03186024521518474
+numeric_plus_qa_tfidf,qa_tfidf::genai,0.1695939089833599,0.022119167499834214
+numeric_plus_qa_tfidf,qa_tfidf::general,0.18830284834684877,0.03422105481640159
+numeric_plus_qa_tfidf,qa_tfidf::generally,-0.01858633855347066,-0.007819217184041542
+numeric_plus_qa_tfidf,qa_tfidf::generate,0.027403254289956484,0.02120311250728993
+numeric_plus_qa_tfidf,qa_tfidf::generation,0.036718627689376004,-0.0015181697291180584
+numeric_plus_qa_tfidf,qa_tfidf::generative,0.0007698522755285567,0.0006657869967170481
+numeric_plus_qa_tfidf,qa_tfidf::gina,0.30012894764703807,0.004560927821225466
+numeric_plus_qa_tfidf,qa_tfidf::gina mastantuono,0.25240281617552063,0.004964495191794786
+numeric_plus_qa_tfidf,qa_tfidf::global,-0.25459853401612276,-0.031097936397116555
+numeric_plus_qa_tfidf,qa_tfidf::goal,-0.270559537080737,-0.005607223183811863
+numeric_plus_qa_tfidf,qa_tfidf::goldman,-0.08747633139474827,-0.001519240813221077
+numeric_plus_qa_tfidf,qa_tfidf::goldman sachs,-0.08929249481615127,0.0010511014277917294
+numeric_plus_qa_tfidf,qa_tfidf::goodarzi,0.09757659304663488,-0.004727944155249489
+numeric_plus_qa_tfidf,qa_tfidf::goog,-0.17057384705518086,-0.026662383478357945
+numeric_plus_qa_tfidf,qa_tfidf::goog seek,-0.17057384705518086,-0.026662383478357945
+numeric_plus_qa_tfidf,qa_tfidf::government,0.3291163251307941,0.05775508614312784
+numeric_plus_qa_tfidf,qa_tfidf::gpu,-0.0754526862115794,-0.005779708084426428
+numeric_plus_qa_tfidf,qa_tfidf::gpus,-0.25103827367523,-0.035976157701143686
+numeric_plus_qa_tfidf,qa_tfidf::greg,0.007459429221035287,-0.0001785470445804066
+numeric_plus_qa_tfidf,qa_tfidf::grocery,0.14372386601125384,0.003714531635090404
+numeric_plus_qa_tfidf,qa_tfidf::gross,-0.22019417360088328,-0.014576319186841886
+numeric_plus_qa_tfidf,qa_tfidf::gross margin,-0.29083742296762344,-0.026375401160026107
+numeric_plus_qa_tfidf,qa_tfidf::group,-0.08703984914756267,-0.010295545539444449
+numeric_plus_qa_tfidf,qa_tfidf::growth rate,-0.2154484113213695,-0.01917350500135762
+numeric_plus_qa_tfidf,qa_tfidf::guidance,-0.24311222552829803,-0.0330082120901876
+numeric_plus_qa_tfidf,qa_tfidf::guide,-0.28617823806027476,-0.019116832882724727
+numeric_plus_qa_tfidf,qa_tfidf::guy,-0.0036876961558635368,0.008216942332639424
+numeric_plus_qa_tfidf,qa_tfidf::half,0.044013419650407504,-0.014266436476394298
+numeric_plus_qa_tfidf,qa_tfidf::hand,-0.014991819315730563,-0.008095949225917507
+numeric_plus_qa_tfidf,qa_tfidf::happy,0.18728840687836487,0.0229003990357664
+numeric_plus_qa_tfidf,qa_tfidf::hard,0.20406873368644388,0.015727310696385898
+numeric_plus_qa_tfidf,qa_tfidf::hardware,0.07544679641280973,0.017324470330121747
+numeric_plus_qa_tfidf,qa_tfidf::harlan,-0.1577008293858401,-0.01709584935206891
+numeric_plus_qa_tfidf,qa_tfidf::harley,-0.08544534381243918,-0.007129136145038899
+numeric_plus_qa_tfidf,qa_tfidf::hat,0.05187385879248461,0.012742960167239338
+numeric_plus_qa_tfidf,qa_tfidf::haven,0.006307695469863186,-0.02654874718091916
+numeric_plus_qa_tfidf,qa_tfidf::hbm,-0.05229932960457307,0.0019698570311704714
+numeric_plus_qa_tfidf,qa_tfidf::head,0.24277401821724848,0.03080865890766299
+numeric_plus_qa_tfidf,qa_tfidf::headcount,0.3156563762185894,0.03334499480986726
+numeric_plus_qa_tfidf,qa_tfidf::headwind,-0.12970861938158437,-0.007414800631345166
+numeric_plus_qa_tfidf,qa_tfidf::health,0.054116725297433534,0.009377035804908118
+numeric_plus_qa_tfidf,qa_tfidf::healthy,0.2949585729418836,0.026803979154797857
+numeric_plus_qa_tfidf,qa_tfidf::hear,0.0648878686423263,0.022983134181001078
+numeric_plus_qa_tfidf,qa_tfidf::helpful,-0.020915666370491002,-0.008185559391748304
+numeric_plus_qa_tfidf,qa_tfidf::hey,0.12145298765168511,-0.0018935252948430695
+numeric_plus_qa_tfidf,qa_tfidf::high level,0.08043932212922963,-0.012743477720498476
+numeric_plus_qa_tfidf,qa_tfidf::highlight,0.11380757883730108,0.0001890613906811832
+numeric_plus_qa_tfidf,qa_tfidf::highly,0.13114936700679558,0.00876225238806881
+numeric_plus_qa_tfidf,qa_tfidf::hill,-0.09064764391967217,0.0013622206849657988
+numeric_plus_qa_tfidf,qa_tfidf::hire,0.17489548862001872,0.01974762565180391
+numeric_plus_qa_tfidf,qa_tfidf::historically,0.047601162901581624,-0.0017629443914418848
+numeric_plus_qa_tfidf,qa_tfidf::history,0.1580308870780535,0.02289902996506561
+numeric_plus_qa_tfidf,qa_tfidf::hit,0.06521394624389765,0.007976487087091344
+numeric_plus_qa_tfidf,qa_tfidf::hold,-0.0613054601584258,0.01829676953122413
+numeric_plus_qa_tfidf,qa_tfidf::hold seek,-0.13616860477859313,0.0066624107466618935
+numeric_plus_qa_tfidf,qa_tfidf::holding,0.19737170398216844,0.010113324915016722
+numeric_plus_qa_tfidf,qa_tfidf::holding seek,0.19737170398216844,0.010113324915016722
+numeric_plus_qa_tfidf,qa_tfidf::hop,0.09509459198883473,0.022679763482256848
+numeric_plus_qa_tfidf,qa_tfidf::hope,0.06988483023158736,-0.004735826429778067
+numeric_plus_qa_tfidf,qa_tfidf::hopefully,-0.22419615439553817,-0.0093348769859345
+numeric_plus_qa_tfidf,qa_tfidf::hour,0.20138469128326827,-0.001100400908202728
+numeric_plus_qa_tfidf,qa_tfidf::huge,-0.12305016722637276,-0.01657188232085372
+numeric_plus_qa_tfidf,qa_tfidf::human,-0.07103275413490562,-0.0036027052914631
+numeric_plus_qa_tfidf,qa_tfidf::hyperscalers,0.03621007185620124,-0.032121005136435704
+numeric_plus_qa_tfidf,qa_tfidf::icaps,-0.140265935324623,-0.0020996718088938967
+numeric_plus_qa_tfidf,qa_tfidf::idea,0.0551688142975066,0.0005119341886599742
+numeric_plus_qa_tfidf,qa_tfidf::image,-0.10552869292823554,0.0038733202125642275
+numeric_plus_qa_tfidf,qa_tfidf::imagine,-0.0921979085707434,0.007861983250990162
+numeric_plus_qa_tfidf,qa_tfidf::importantly,-0.03356988275779117,0.011496553698330103
+numeric_plus_qa_tfidf,qa_tfidf::improve,0.12497584533515983,0.00980658112644645
+numeric_plus_qa_tfidf,qa_tfidf::improvement,-0.15068188711430308,-0.012690498279529049
+numeric_plus_qa_tfidf,qa_tfidf::include,0.019995130140949263,0.0003513271420397497
+numeric_plus_qa_tfidf,qa_tfidf::incorporate,-0.28940572468869313,0.0018574534234441062
+numeric_plus_qa_tfidf,qa_tfidf::incorporate seek,-0.29692686458957174,0.0011065614289280758
+numeric_plus_qa_tfidf,qa_tfidf::incredible,-0.08894536194461321,-0.012265810349901445
+numeric_plus_qa_tfidf,qa_tfidf::incredibly,-0.03602607760286496,0.00994378489075405
+numeric_plus_qa_tfidf,qa_tfidf::incremental,0.05018362010513149,0.018895636599036144
+numeric_plus_qa_tfidf,qa_tfidf::indiscernible,0.1454031936553365,0.04257662918781776
+numeric_plus_qa_tfidf,qa_tfidf::industry,0.18875481850789716,0.006982805704813539
+numeric_plus_qa_tfidf,qa_tfidf::inference,0.1199627240774842,0.00046113374665771777
+numeric_plus_qa_tfidf,qa_tfidf::inflection,-0.031593245444001467,0.019376170286517117
+numeric_plus_qa_tfidf,qa_tfidf::information,-0.1027633185993516,-0.009787529766130818
+numeric_plus_qa_tfidf,qa_tfidf::infrastructure,0.19166977481675165,0.0012945039577236857
+numeric_plus_qa_tfidf,qa_tfidf::initiative,-0.02310113904610037,0.003522328835886154
+numeric_plus_qa_tfidf,qa_tfidf::innovation,0.11661223686828352,0.00942752990076408
+numeric_plus_qa_tfidf,qa_tfidf::inside,-0.1999319630877161,-0.02284750612112372
+numeric_plus_qa_tfidf,qa_tfidf::installed,0.024655979040466458,-0.005977332106245872
+numeric_plus_qa_tfidf,qa_tfidf::insurance,0.05496801146812269,0.007840312959318647
+numeric_plus_qa_tfidf,qa_tfidf::integrate,0.19109199607539942,0.008376603130329884
+numeric_plus_qa_tfidf,qa_tfidf::integration,0.32366452202938323,0.042897341901700026
+numeric_plus_qa_tfidf,qa_tfidf::intelligence,0.12435179174840492,0.011808463045907817
+numeric_plus_qa_tfidf,qa_tfidf::intensity,-0.07833177588650925,-0.0016809229343792023
+numeric_plus_qa_tfidf,qa_tfidf::interesting,0.08417696507346625,0.0041461479603067015
+numeric_plus_qa_tfidf,qa_tfidf::internal,-0.0649095081803431,-0.0023213822303919302
+numeric_plus_qa_tfidf,qa_tfidf::internally,0.0013543425841750312,-0.011640586496221121
+numeric_plus_qa_tfidf,qa_tfidf::international,0.1474619528933293,0.006787745824601076
+numeric_plus_qa_tfidf,qa_tfidf::international business,0.027735119823271696,0.00878564841269676
+numeric_plus_qa_tfidf,qa_tfidf::introduce,-0.03929762642920421,0.002633040882554069
+numeric_plus_qa_tfidf,qa_tfidf::inventory,-0.24510580786655015,-0.00426845141845614
+numeric_plus_qa_tfidf,qa_tfidf::invest,0.1217883154775964,0.013338495103517034
+numeric_plus_qa_tfidf,qa_tfidf::investment,-0.27376613610916883,-0.0340895670665027
+numeric_plus_qa_tfidf,qa_tfidf::investor,-0.19008201412152467,-0.017733623909597696
+numeric_plus_qa_tfidf,qa_tfidf::iphone,0.008190008404196536,0.004533658972935308
+numeric_plus_qa_tfidf,qa_tfidf::issue,0.29398584320141063,0.03002724412137488
+numeric_plus_qa_tfidf,qa_tfidf::item,0.0726842861829587,0.008689769279197828
+numeric_plus_qa_tfidf,qa_tfidf::jeff,0.04882363523967335,-0.0012250597507595705
+numeric_plus_qa_tfidf,qa_tfidf::jessica,-0.18143199316199515,-0.02198055766002694
+numeric_plus_qa_tfidf,qa_tfidf::jim,0.19855410201260393,0.013438674310278976
+numeric_plus_qa_tfidf,qa_tfidf::job,0.13101878652371998,0.008350142003045057
+numeric_plus_qa_tfidf,qa_tfidf::joe,-0.3512256622587589,-0.017627519142477222
+numeric_plus_qa_tfidf,qa_tfidf::john,-0.13778248718104308,-0.0034399174121541977
+numeric_plus_qa_tfidf,qa_tfidf::john pitzer,-0.21398295445569826,-0.028386652337484757
+numeric_plus_qa_tfidf,qa_tfidf::join,0.03732208851233577,0.008913090009199681
+numeric_plus_qa_tfidf,qa_tfidf::jonathan,-0.16748444636351248,-0.023162281411908507
+numeric_plus_qa_tfidf,qa_tfidf::journey,-0.03371652841546519,0.0007565748714456002
+numeric_plus_qa_tfidf,qa_tfidf::jpmorgan,-0.1558744655831414,-0.016183396337164466
+numeric_plus_qa_tfidf,qa_tfidf::june,0.11996677666858833,-0.007195326077097003
+numeric_plus_qa_tfidf,qa_tfidf::just add,-0.09147586018045852,-0.000248575994718475
+numeric_plus_qa_tfidf,qa_tfidf::just curious,0.048425106550768454,0.011268640601096922
+numeric_plus_qa_tfidf,qa_tfidf::just like,0.06449671494309216,0.03012068903095693
+numeric_plus_qa_tfidf,qa_tfidf::just say,0.13684982560389075,0.006503395862647466
+numeric_plus_qa_tfidf,qa_tfidf::just talk,-0.16234286917660312,-0.013948679946951073
+numeric_plus_qa_tfidf,qa_tfidf::just think,0.06400239552995554,0.016319465802507174
+numeric_plus_qa_tfidf,qa_tfidf::just want,-0.1565666451859454,-0.025163530109378645
+numeric_plus_qa_tfidf,qa_tfidf::just wonder,-0.002760783462845505,-0.008912007600947883
+numeric_plus_qa_tfidf,qa_tfidf::justin,0.07600657340339319,0.013871016724895267
+numeric_plus_qa_tfidf,qa_tfidf::karl,0.0649086017479245,-0.029018079475611625
+numeric_plus_qa_tfidf,qa_tfidf::karma,0.13547642533946874,-0.0007659395119639202
+numeric_plus_qa_tfidf,qa_tfidf::kash,-0.25591621245866447,-0.02744238819107406
+numeric_plus_qa_tfidf,qa_tfidf::kash rangan,-0.1480539776970051,-0.01876400187974383
+numeric_plus_qa_tfidf,qa_tfidf::keith,-0.19196508430914777,-0.007700371562703562
+numeric_plus_qa_tfidf,qa_tfidf::keith weiss,-0.2250295496241147,-0.01962668364487159
+numeric_plus_qa_tfidf,qa_tfidf::key,0.14255202195384511,0.010430869087584635
+numeric_plus_qa_tfidf,qa_tfidf::kirk,0.36423655601339333,0.018874056783023296
+numeric_plus_qa_tfidf,qa_tfidf::kirk materne,0.29298595438660524,0.01647178553832748
+numeric_plus_qa_tfidf,qa_tfidf::krish,-0.1366551934803335,-0.003765825874955752
+numeric_plus_qa_tfidf,qa_tfidf::krish sankar,-0.09514169885948157,-0.0018096151734301607
+numeric_plus_qa_tfidf,qa_tfidf::lake,-0.13346595888221308,-0.024548436641261908
+numeric_plus_qa_tfidf,qa_tfidf::land,-0.0374474460864923,0.0035957064881182673
+numeric_plus_qa_tfidf,qa_tfidf::language,0.07642512911546043,0.02177351501518581
+numeric_plus_qa_tfidf,qa_tfidf::language model,0.07795784895583484,0.02064149271875297
+numeric_plus_qa_tfidf,qa_tfidf::large customer,-0.34989117289027377,-0.04096740861612715
+numeric_plus_qa_tfidf,qa_tfidf::large language,0.21123903868350413,0.03281692270051587
+numeric_plus_qa_tfidf,qa_tfidf::largely,0.11733835524281606,0.02188628516843012
+numeric_plus_qa_tfidf,qa_tfidf::larry,0.2441193807097689,0.0077477730705357364
+numeric_plus_qa_tfidf,qa_tfidf::late,0.17316049722645346,0.02640744029448297
+numeric_plus_qa_tfidf,qa_tfidf::later,0.04838819418017725,0.017388327037452612
+numeric_plus_qa_tfidf,qa_tfidf::launch,0.03823796127216347,0.012603169936394033
+numeric_plus_qa_tfidf,qa_tfidf::layer,-0.2112294274877894,-0.005646192717238173
+numeric_plus_qa_tfidf,qa_tfidf::lead,0.2348731641723291,0.03344830390577805
+numeric_plus_qa_tfidf,qa_tfidf::lead edge,-0.0880172170526677,-0.0004645071174193121
+numeric_plus_qa_tfidf,qa_tfidf::lead time,0.11382413945326834,0.0031164579827709328
+numeric_plus_qa_tfidf,qa_tfidf::leader,0.08542413123125514,0.01920120995907453
+numeric_plus_qa_tfidf,qa_tfidf::leadership,0.12183951327980219,-0.0027106440398796676
+numeric_plus_qa_tfidf,qa_tfidf::lean,0.2682598995550586,0.04370966874215175
+numeric_plus_qa_tfidf,qa_tfidf::learn,0.12337678266499191,0.008968453661662707
+numeric_plus_qa_tfidf,qa_tfidf::learning,0.0995644257173245,0.003178767366124753
+numeric_plus_qa_tfidf,qa_tfidf::leave,0.061546730894929465,0.0007683017264923609
+numeric_plus_qa_tfidf,qa_tfidf::legacy,0.10535015965322275,-0.008695403137965735
+numeric_plus_qa_tfidf,qa_tfidf::lenschow,0.3048948616960493,0.012828763849516436
+numeric_plus_qa_tfidf,qa_tfidf::let say,-0.12503140689487624,-0.002082890617071824
+numeric_plus_qa_tfidf,qa_tfidf::let start,0.1480849052717005,-0.003909013588328331
+numeric_plus_qa_tfidf,qa_tfidf::leverage,0.13927691969379907,0.0077597252206107435
+numeric_plus_qa_tfidf,qa_tfidf::life,0.19257945294125361,0.009400818507545134
+numeric_plus_qa_tfidf,qa_tfidf::like say,0.11415580261035264,-0.00026894405883063575
+numeric_plus_qa_tfidf,qa_tfidf::likely,0.14774472237196765,0.005922389290640906
+numeric_plus_qa_tfidf,qa_tfidf::limit,0.34058030356502433,0.033692220427096756
+numeric_plus_qa_tfidf,qa_tfidf::line open,-0.0980170325450226,-0.014322491223729068
+numeric_plus_qa_tfidf,qa_tfidf::listen,0.05782456710657637,0.014774030043688526
+numeric_plus_qa_tfidf,qa_tfidf::live,0.19203913007368964,0.0010577785157772624
+numeric_plus_qa_tfidf,qa_tfidf::llm,-0.3433257403791858,-0.03159855497172875
+numeric_plus_qa_tfidf,qa_tfidf::logic,-0.2580078345242699,-0.03026077103710241
+numeric_plus_qa_tfidf,qa_tfidf::long term,-0.21372106825643905,-0.030140392358347194
+numeric_plus_qa_tfidf,qa_tfidf::long time,0.20514456641707116,0.03395873677829605
+numeric_plus_qa_tfidf,qa_tfidf::love,-0.1407831044991641,-0.013729484084732698
+numeric_plus_qa_tfidf,qa_tfidf::low,-0.06620120952251253,-0.004537471141483735
+numeric_plus_qa_tfidf,qa_tfidf::machine,0.0583407869857572,0.0008596327438247245
+numeric_plus_qa_tfidf,qa_tfidf::machine corporation,0.1259283925789477,0.013181530692257597
+numeric_plus_qa_tfidf,qa_tfidf::macro,-0.06364491331465288,-0.003443352627453833
+numeric_plus_qa_tfidf,qa_tfidf::maintain,-0.08044453780869662,-0.0019590825345068685
+numeric_plus_qa_tfidf,qa_tfidf::major,-0.023973516470810405,-0.005828213364542845
+numeric_plus_qa_tfidf,qa_tfidf::majority,-0.08473371657757872,0.004717702138116418
+numeric_plus_qa_tfidf,qa_tfidf::make sense,-0.14392294082348997,-0.028976333299149254
+numeric_plus_qa_tfidf,qa_tfidf::make sure,0.08081364655875267,0.012789713517243655
+numeric_plus_qa_tfidf,qa_tfidf::manage,0.07966417414960056,0.002177629462664104
+numeric_plus_qa_tfidf,qa_tfidf::management,0.09175114261092586,-0.011673227156938448
+numeric_plus_qa_tfidf,qa_tfidf::manufacture,0.16013277970657613,0.002650378543420789
+numeric_plus_qa_tfidf,qa_tfidf::manufacturing,0.07599107556111316,-0.002666776895890154
+numeric_plus_qa_tfidf,qa_tfidf::map,0.02933740188113407,0.04267480401130905
+numeric_plus_qa_tfidf,qa_tfidf::march,-0.13645669945845043,0.003398171023905421
+numeric_plus_qa_tfidf,qa_tfidf::margin,-0.3432839523724051,-0.04861490601051314
+numeric_plus_qa_tfidf,qa_tfidf::market share,0.1062704121473962,-0.013110686674690184
+numeric_plus_qa_tfidf,qa_tfidf::marketing,0.09198844220833319,0.013391205279127374
+numeric_plus_qa_tfidf,qa_tfidf::marketplace,0.1926777418490087,0.003770576531121167
+numeric_plus_qa_tfidf,qa_tfidf::martin,-0.0690384745589323,-0.00024015770872107205
+numeric_plus_qa_tfidf,qa_tfidf::massive,0.08680700248161098,0.005938975381746692
+numeric_plus_qa_tfidf,qa_tfidf::mastantuono,0.25066496990844417,0.004888258681173795
+numeric_plus_qa_tfidf,qa_tfidf::material,-0.13910300334359751,-0.016642525569915433
+numeric_plus_qa_tfidf,qa_tfidf::materne,0.29769278806938193,0.0170696992509447
+numeric_plus_qa_tfidf,qa_tfidf::matt,-0.16852783152875764,-0.021108785930788142
+numeric_plus_qa_tfidf,qa_tfidf::matter,0.10034647621189026,0.016619756731477434
+numeric_plus_qa_tfidf,qa_tfidf::mature,0.06616720916573461,0.01119738338364969
+numeric_plus_qa_tfidf,qa_tfidf::maybe just,-0.06834225372154824,-0.014947170618935962
+numeric_plus_qa_tfidf,qa_tfidf::meaningful,0.06554803115378359,0.015831360293723028
+numeric_plus_qa_tfidf,qa_tfidf::medium,-0.06294703249680494,-0.0027607374279831607
+numeric_plus_qa_tfidf,qa_tfidf::meet,-0.12408589530235067,0.0015424019180605628
+numeric_plus_qa_tfidf,qa_tfidf::member,0.0752264618336573,0.00966048784579446
+numeric_plus_qa_tfidf,qa_tfidf::memory,0.18015817359406686,0.019800520223181062
+numeric_plus_qa_tfidf,qa_tfidf::merchant,-0.04406123371454512,0.0026307868107403585
+numeric_plus_qa_tfidf,qa_tfidf::message,0.04029437386676685,0.004428809557828037
+numeric_plus_qa_tfidf,qa_tfidf::metric,0.019177690732718366,0.0018332923821787895
+numeric_plus_qa_tfidf,qa_tfidf::mi300,-0.12646623004460497,-0.011014233362670912
+numeric_plus_qa_tfidf,qa_tfidf::michael,-0.1929277629391262,-0.025457859522403262
+numeric_plus_qa_tfidf,qa_tfidf::michelle,-0.08167335034160803,-0.009593331523132496
+numeric_plus_qa_tfidf,qa_tfidf::micro,-0.049160460749407865,-0.004609963582657622
+numeric_plus_qa_tfidf,qa_tfidf::micro device,-0.08788926897747419,-0.007950672039415359
+numeric_plus_qa_tfidf,qa_tfidf::mid,-0.13373872673769444,-0.005370854570591409
+numeric_plus_qa_tfidf,qa_tfidf::migration,0.19922023842456352,0.0016608952110621668
+numeric_plus_qa_tfidf,qa_tfidf::mike,0.06631377521409246,0.017836589750753896
+numeric_plus_qa_tfidf,qa_tfidf::mike scarpelli,-0.21321975803177945,-0.014958329460492218
+numeric_plus_qa_tfidf,qa_tfidf::million,0.07045785831305022,0.019452707385091278
+numeric_plus_qa_tfidf,qa_tfidf::mind,0.010628572187986742,0.009927596649807864
+numeric_plus_qa_tfidf,qa_tfidf::mix,-0.09860318219479118,0.015344433515465066
+numeric_plus_qa_tfidf,qa_tfidf::mobile,-0.0717018339114251,-0.008495567204480811
+numeric_plus_qa_tfidf,qa_tfidf::mobility,0.3016014625664335,0.038720784006591666
+numeric_plus_qa_tfidf,qa_tfidf::moment,0.1604612881109709,0.010926509629295521
+numeric_plus_qa_tfidf,qa_tfidf::moment come,0.1751289364567935,0.0264149312821656
+numeric_plus_qa_tfidf,qa_tfidf::momentum,0.03920502745645335,0.014994762390303036
+numeric_plus_qa_tfidf,qa_tfidf::monetization,0.010337180295095486,-0.009984891703899153
+numeric_plus_qa_tfidf,qa_tfidf::monetize,0.06267122805699749,0.011926924268291714
+numeric_plus_qa_tfidf,qa_tfidf::money,-0.17880477313314214,-0.017583818333997286
+numeric_plus_qa_tfidf,qa_tfidf::month,0.019561985079130567,-0.02102257322511451
+numeric_plus_qa_tfidf,qa_tfidf::moore,-0.11892238109694347,0.0035681115028343823
+numeric_plus_qa_tfidf,qa_tfidf::morgan,0.016793442246430687,-0.0005924131900342113
+numeric_plus_qa_tfidf,qa_tfidf::morgan stanley,0.0032276867723232934,-0.000173814808043778
+numeric_plus_qa_tfidf,qa_tfidf::motion,-0.023382339153232744,0.0039651779415580575
+numeric_plus_qa_tfidf,qa_tfidf::multi,0.027635514511261054,0.025592050589820895
+numeric_plus_qa_tfidf,qa_tfidf::multiple,-0.010432933543339077,-0.001410507924282999
+numeric_plus_qa_tfidf,qa_tfidf::murphy,-0.19628137747014257,-0.03460485898621922
+numeric_plus_qa_tfidf,qa_tfidf::muse,0.14097391956991306,0.034006278091982006
+numeric_plus_qa_tfidf,qa_tfidf::nand,-0.25855151826734196,-0.0275651327165356
+numeric_plus_qa_tfidf,qa_tfidf::nanometer,0.009681570564762832,0.005094127769401584
+numeric_plus_qa_tfidf,qa_tfidf::near,-0.12932771353122158,-0.0192509549713492
+numeric_plus_qa_tfidf,qa_tfidf::near term,-0.17397879177825837,-0.04215704624255521
+numeric_plus_qa_tfidf,qa_tfidf::net,-0.01731335348018713,-0.0001236778921829017
+numeric_plus_qa_tfidf,qa_tfidf::net new,0.06252948494655457,-0.010263885212644439
+numeric_plus_qa_tfidf,qa_tfidf::network,0.29502243472740264,0.025194147648713784
+numeric_plus_qa_tfidf,qa_tfidf::network seek,-0.1546992225867121,-0.020682011702690004
+numeric_plus_qa_tfidf,qa_tfidf::networking,0.2679199327028478,0.028224390705980967
+numeric_plus_qa_tfidf,qa_tfidf::new customer,-0.3148151110928774,-0.0502732035506128
+numeric_plus_qa_tfidf,qa_tfidf::new product,-0.23430647350011227,-0.024340388870788852
+numeric_plus_qa_tfidf,qa_tfidf::news,-0.16193301709254357,0.0014888469902322257
+numeric_plus_qa_tfidf,qa_tfidf::nice,0.20798232776042666,0.023660811591854184
+numeric_plus_qa_tfidf,qa_tfidf::node,-0.11215863534142792,-4.453354988860708e-05
+numeric_plus_qa_tfidf,qa_tfidf::non,-0.006175705652155222,0.02445418529909907
+numeric_plus_qa_tfidf,qa_tfidf::normal,-0.08081407692351958,-0.013343065519959833
+numeric_plus_qa_tfidf,qa_tfidf::north,-0.27515229682546316,-0.04847668803547848
+numeric_plus_qa_tfidf,qa_tfidf::note,0.11619366719299207,0.022401794957246084
+numeric_plus_qa_tfidf,qa_tfidf::offer,0.12158637450733088,-0.014209282652468938
+numeric_plus_qa_tfidf,qa_tfidf::offering,0.24024759367746693,0.01972391485434651
+numeric_plus_qa_tfidf,qa_tfidf::office,0.12625211915416032,0.0034709949049567834
+numeric_plus_qa_tfidf,qa_tfidf::offset,-0.012751403295436644,0.020504936549565284
+numeric_plus_qa_tfidf,qa_tfidf::olivier,-0.026294839361698557,-0.0029285976865323165
+numeric_plus_qa_tfidf,qa_tfidf::olivier pomel,-0.026921731807810788,-0.004345887845446897
+numeric_plus_qa_tfidf,qa_tfidf::ongoing,-0.18758653610063028,-0.02456432059766726
+numeric_plus_qa_tfidf,qa_tfidf::online,0.18132583927958704,-0.016848359142104283
+numeric_plus_qa_tfidf,qa_tfidf::open,0.08663030778405668,0.017362351854626156
+numeric_plus_qa_tfidf,qa_tfidf::operate,0.1625537778877812,0.027476220526328
+numeric_plus_qa_tfidf,qa_tfidf::operating,0.053444644340900016,0.017087985763327953
+numeric_plus_qa_tfidf,qa_tfidf::operation,0.18088015003270952,0.019041614845210112
+numeric_plus_qa_tfidf,qa_tfidf::opex,-0.058802934777582694,0.009452675859191533
+numeric_plus_qa_tfidf,qa_tfidf::optimistic,-0.13638659836121123,-0.014766414050668844
+numeric_plus_qa_tfidf,qa_tfidf::optimization,0.04523760428931327,0.01792127933077216
+numeric_plus_qa_tfidf,qa_tfidf::optimize,-0.2775985063987475,-0.032155429069141754
+numeric_plus_qa_tfidf,qa_tfidf::order,0.26100536217274023,0.016001948572659245
+numeric_plus_qa_tfidf,qa_tfidf::organization,0.151108877279976,0.0005538777468663814
+numeric_plus_qa_tfidf,qa_tfidf::outcome,0.1652265766635203,0.01278592885198244
+numeric_plus_qa_tfidf,qa_tfidf::outlook,0.1504674356461192,0.02207781778822424
+numeric_plus_qa_tfidf,qa_tfidf::outside,0.006479384394162823,-0.02189991547870323
+numeric_plus_qa_tfidf,qa_tfidf::overall,-0.19378957576241473,-0.006198756723718462
+numeric_plus_qa_tfidf,qa_tfidf::pace,-0.20771783176184308,-0.023098409124025228
+numeric_plus_qa_tfidf,qa_tfidf::packaging,0.005095428997370064,0.010240938901216473
+numeric_plus_qa_tfidf,qa_tfidf::participate,0.15054951583347193,0.018169312557930358
+numeric_plus_qa_tfidf,qa_tfidf::participation,-0.17903093355600808,-0.01779917797117865
+numeric_plus_qa_tfidf,qa_tfidf::particular,-0.17968597599510108,-0.010841358146093228
+numeric_plus_qa_tfidf,qa_tfidf::particularly,0.1415013559571068,0.01151863151918674
+numeric_plus_qa_tfidf,qa_tfidf::partner,0.09970546566773208,0.025595400716492727
+numeric_plus_qa_tfidf,qa_tfidf::partnership,-0.05532303084224222,-0.00357758024958366
+numeric_plus_qa_tfidf,qa_tfidf::party,0.16264269582491078,0.03637120191627256
+numeric_plus_qa_tfidf,qa_tfidf::past,0.02812119534706688,-0.010122180885750747
+numeric_plus_qa_tfidf,qa_tfidf::pat,0.007399046405473851,-0.006209509563474543
+numeric_plus_qa_tfidf,qa_tfidf::path,-0.10014313640217704,0.002805536515596699
+numeric_plus_qa_tfidf,qa_tfidf::patrick,-0.31260711694956067,-0.04277796729504696
+numeric_plus_qa_tfidf,qa_tfidf::pattern,-0.0926244665759831,-0.01865799506138283
+numeric_plus_qa_tfidf,qa_tfidf::pay,0.1855728008409794,0.020779054648817828
+numeric_plus_qa_tfidf,qa_tfidf::payment,-0.06955228117458662,-0.004383289351386143
+numeric_plus_qa_tfidf,qa_tfidf::percentage,-0.19774577837783816,-0.02574218735432798
+numeric_plus_qa_tfidf,qa_tfidf::perfect,0.012015390556256203,-0.0005232739410085801
+numeric_plus_qa_tfidf,qa_tfidf::perform,0.12985881766889065,0.0017112435051869486
+numeric_plus_qa_tfidf,qa_tfidf::performance,-0.2552564785245984,-0.02900601657097694
+numeric_plus_qa_tfidf,qa_tfidf::period,-0.23319735738160238,-0.030778125552092337
+numeric_plus_qa_tfidf,qa_tfidf::perspective,-0.1337519281315715,-0.01029138650545222
+numeric_plus_qa_tfidf,qa_tfidf::peter,0.03407067771583292,0.01831040964317788
+numeric_plus_qa_tfidf,qa_tfidf::phase,-0.06526421882009613,-0.007372098128552853
+numeric_plus_qa_tfidf,qa_tfidf::pick,0.04046401467734812,-0.0008334129504119892
+numeric_plus_qa_tfidf,qa_tfidf::piece,-0.11595735383870785,0.0044398867431524585
+numeric_plus_qa_tfidf,qa_tfidf::pipeline,-0.03988561955241469,-0.007208386670302541
+numeric_plus_qa_tfidf,qa_tfidf::pitzer,-0.31579834816874425,-0.03964792263705265
+numeric_plus_qa_tfidf,qa_tfidf::place,0.19161070383234582,0.03004427443852136
+numeric_plus_qa_tfidf,qa_tfidf::plan,0.11154056950766597,-0.010304408521477265
+numeric_plus_qa_tfidf,qa_tfidf::platform,0.11863778223488283,-0.005587697619832572
+numeric_plus_qa_tfidf,qa_tfidf::platform seek,0.3076472180810356,0.05354543157125868
+numeric_plus_qa_tfidf,qa_tfidf::play,-0.01931709266211586,-0.0027743797507154395
+numeric_plus_qa_tfidf,qa_tfidf::player,0.04632748074367704,0.016835581763176857
+numeric_plus_qa_tfidf,qa_tfidf::pleased,-0.20458815327645535,-0.005131873993404372
+numeric_plus_qa_tfidf,qa_tfidf::plus,-0.15672797071229688,0.0009023346431783747
+numeric_plus_qa_tfidf,qa_tfidf::pomel,-0.026921731807810788,-0.004345887845446897
+numeric_plus_qa_tfidf,qa_tfidf::portfolio,-0.10231973525494216,-0.005157468772612765
+numeric_plus_qa_tfidf,qa_tfidf::position,-0.16868261309085059,-0.012756017732232457
+numeric_plus_qa_tfidf,qa_tfidf::positive,0.062020405613793364,0.017997442160226095
+numeric_plus_qa_tfidf,qa_tfidf::possible,-0.006943954368075891,0.008868118011558086
+numeric_plus_qa_tfidf,qa_tfidf::post,0.20345791065866853,0.018417124964867346
+numeric_plus_qa_tfidf,qa_tfidf::potential,0.18848062691754092,0.017447417895093395
+numeric_plus_qa_tfidf,qa_tfidf::potentially,0.044493290130743345,0.008479059749928408
+numeric_plus_qa_tfidf,qa_tfidf::power,0.1791598123627851,0.004034709372287906
+numeric_plus_qa_tfidf,qa_tfidf::pre,0.00048428807960679407,-0.012649399485629379
+numeric_plus_qa_tfidf,qa_tfidf::premium,-0.2658435575894687,-0.012620200095348273
+numeric_plus_qa_tfidf,qa_tfidf::prepared,-0.08817526693473886,0.004022088876737853
+numeric_plus_qa_tfidf,qa_tfidf::prepared remark,-0.15438097316875046,-0.00581588867064499
+numeric_plus_qa_tfidf,qa_tfidf::pressure,-0.3917608125439139,-0.04578686274821971
+numeric_plus_qa_tfidf,qa_tfidf::previous,-0.27623741768454196,-0.039038295760396975
+numeric_plus_qa_tfidf,qa_tfidf::previously,0.05022809355921892,0.012791785608499296
+numeric_plus_qa_tfidf,qa_tfidf::price,-0.24810040099876007,-0.029781502110778693
+numeric_plus_qa_tfidf,qa_tfidf::pricing,-0.19396061264278885,-0.031075440560297873
+numeric_plus_qa_tfidf,qa_tfidf::primarily,-0.04844319786087096,0.0027251243502701677
+numeric_plus_qa_tfidf,qa_tfidf::primary,0.15479527979874705,0.015707346477795932
+numeric_plus_qa_tfidf,qa_tfidf::prior,-0.06814238276496512,-0.005472109081271784
+numeric_plus_qa_tfidf,qa_tfidf::priority,0.03321609420072976,-0.008967414649798926
+numeric_plus_qa_tfidf,qa_tfidf::pro,0.15688880864330765,0.015990247516289798
+numeric_plus_qa_tfidf,qa_tfidf::probably,0.15065095167628687,0.01156163097844623
+numeric_plus_qa_tfidf,qa_tfidf::problem,0.36890860195841163,0.04061250545935888
+numeric_plus_qa_tfidf,qa_tfidf::proceed,-0.19281714602778613,-0.019673934296977943
+numeric_plus_qa_tfidf,qa_tfidf::process,-0.0136378161959632,-0.009074112480893426
+numeric_plus_qa_tfidf,qa_tfidf::produce,0.10956972055385066,0.032785724947183
+numeric_plus_qa_tfidf,qa_tfidf::production,0.29835305185105937,0.022380358307616307
+numeric_plus_qa_tfidf,qa_tfidf::productivity,-0.019879918132093163,-0.003181179077857529
+numeric_plus_qa_tfidf,qa_tfidf::profile,-0.11146989223120239,0.011493536506965794
+numeric_plus_qa_tfidf,qa_tfidf::profit,-0.05504129663184559,0.0063381575780232435
+numeric_plus_qa_tfidf,qa_tfidf::profitability,0.005240855893714857,0.02119825802234196
+numeric_plus_qa_tfidf,qa_tfidf::program,0.0935459873148185,0.009209544983060591
+numeric_plus_qa_tfidf,qa_tfidf::progress,0.08776966739974633,0.013294753698657253
+numeric_plus_qa_tfidf,qa_tfidf::project,0.0446194540610883,-0.011784898567638973
+numeric_plus_qa_tfidf,qa_tfidf::provide,-0.11362586355145128,-0.016168880176200152
+numeric_plus_qa_tfidf,qa_tfidf::provider,-0.03448343942205803,0.02209490248482044
+numeric_plus_qa_tfidf,qa_tfidf::public,0.2831680313415264,0.006189464602828509
+numeric_plus_qa_tfidf,qa_tfidf::pull,-0.16043990578208916,-0.014015656125214849
+numeric_plus_qa_tfidf,qa_tfidf::push,0.07323376212610697,-0.0008917074609656171
+numeric_plus_qa_tfidf,qa_tfidf::quality,0.008460548150281575,0.0015235657979416515
+numeric_plus_qa_tfidf,qa_tfidf::query,0.05284095799129613,0.001849986875657471
+numeric_plus_qa_tfidf,qa_tfidf::quick,-0.03578411911791344,-0.0002947133618424553
+numeric_plus_qa_tfidf,qa_tfidf::quick follow,-0.1583118335881549,-0.012580130144261186
+numeric_plus_qa_tfidf,qa_tfidf::quickly,0.07635070594394992,0.015180468224916756
+numeric_plus_qa_tfidf,qa_tfidf::quite,-0.03962755864449773,-0.005496658684279939
+numeric_plus_qa_tfidf,qa_tfidf::raimo,0.338415146499691,0.015332007803562715
+numeric_plus_qa_tfidf,qa_tfidf::raimo lenschow,0.29895418297170023,0.012074113587592101
+numeric_plus_qa_tfidf,qa_tfidf::rakers,-0.04846801136791644,0.009641437296612914
+numeric_plus_qa_tfidf,qa_tfidf::ramp,-0.2434010867022796,-0.03407353936788396
+numeric_plus_qa_tfidf,qa_tfidf::rangan,-0.1390132426324649,-0.014200475155427756
+numeric_plus_qa_tfidf,qa_tfidf::range,-0.05417159755607825,0.005971946080686916
+numeric_plus_qa_tfidf,qa_tfidf::rasgon,-0.17222121895189826,0.005348597986485747
+numeric_plus_qa_tfidf,qa_tfidf::rate,-0.12584218261588775,-0.010031576184463075
+numeric_plus_qa_tfidf,qa_tfidf::reach,-0.03490921331936805,-0.0038253067952887464
+numeric_plus_qa_tfidf,qa_tfidf::read,0.2114725350108373,0.024868613969315966
+numeric_plus_qa_tfidf,qa_tfidf::ready,0.02440704739089879,-0.006557529915539666
+numeric_plus_qa_tfidf,qa_tfidf::real,0.18482545176480047,0.029818372096179904
+numeric_plus_qa_tfidf,qa_tfidf::reality,0.04192809843878254,0.011877925787571538
+numeric_plus_qa_tfidf,qa_tfidf::realize,0.08264447636237665,-0.009440153359563715
+numeric_plus_qa_tfidf,qa_tfidf::reason,0.16137089840857768,0.00795796255984334
+numeric_plus_qa_tfidf,qa_tfidf::recent,0.09120876454277062,0.001960464138071387
+numeric_plus_qa_tfidf,qa_tfidf::recently,-0.029782195595745842,-0.011073845078238368
+numeric_plus_qa_tfidf,qa_tfidf::recognize,0.07749005109898661,0.01238496378301089
+numeric_plus_qa_tfidf,qa_tfidf::record,0.027252032465619424,0.01510179663743092
+numeric_plus_qa_tfidf,qa_tfidf::recovery,-0.12615396363940973,-0.008774720016271631
+numeric_plus_qa_tfidf,qa_tfidf::red,0.14478499855729512,0.010966050903631867
+numeric_plus_qa_tfidf,qa_tfidf::red hat,0.08770479159325421,0.011247685928960062
+numeric_plus_qa_tfidf,qa_tfidf::reduce,-0.21154068862257472,-0.0010893703552172103
+numeric_plus_qa_tfidf,qa_tfidf::reduction,-0.1551036712164966,0.004005997782493947
+numeric_plus_qa_tfidf,qa_tfidf::reflect,-0.22487156928765448,-0.01728646652471167
+numeric_plus_qa_tfidf,qa_tfidf::regard,-0.026806637390648952,-0.02382476979727572
+numeric_plus_qa_tfidf,qa_tfidf::region,-0.24145857485479305,-0.027727397713501873
+numeric_plus_qa_tfidf,qa_tfidf::reitzes,-0.002021558868624399,0.002473088886001376
+numeric_plus_qa_tfidf,qa_tfidf::relate,-0.23455222506550177,-0.03790580082160506
+numeric_plus_qa_tfidf,qa_tfidf::relationship,0.1676573363737036,0.003292101614367363
+numeric_plus_qa_tfidf,qa_tfidf::relative,-0.18198442753288488,-0.033608595911329746
+numeric_plus_qa_tfidf,qa_tfidf::relatively,-0.0012342471168286901,0.004132510707337898
+numeric_plus_qa_tfidf,qa_tfidf::release,-0.002279280604706504,-0.005967616348122245
+numeric_plus_qa_tfidf,qa_tfidf::remain,-0.029312969188656997,-0.026362393570853012
+numeric_plus_qa_tfidf,qa_tfidf::remark,-0.06118157789421239,-0.008127316953072967
+numeric_plus_qa_tfidf,qa_tfidf::remember,-0.24480062005632158,-0.024839013338483318
+numeric_plus_qa_tfidf,qa_tfidf::renewal,0.02125808698538765,-0.008019029991190906
+numeric_plus_qa_tfidf,qa_tfidf::report,0.015334272064808339,-0.0016885317762590584
+numeric_plus_qa_tfidf,qa_tfidf::require,-0.08141355795388172,-0.011095096555648862
+numeric_plus_qa_tfidf,qa_tfidf::research,-0.03337272559785011,-0.0046925907497152725
+numeric_plus_qa_tfidf,qa_tfidf::respect,-0.15252004083401316,-0.001771724519183573
+numeric_plus_qa_tfidf,qa_tfidf::rest,0.07683241560475092,0.023901529668348725
+numeric_plus_qa_tfidf,qa_tfidf::result,0.2716348290224627,0.05752977986710615
+numeric_plus_qa_tfidf,qa_tfidf::retail,-0.02195558037463096,-0.018353340514956143
+numeric_plus_qa_tfidf,qa_tfidf::retention,-0.2757927595009833,-0.024360755091686663
+numeric_plus_qa_tfidf,qa_tfidf::return,0.02271470419338189,0.005189105191857248
+numeric_plus_qa_tfidf,qa_tfidf::revenue growth,-0.15119241963262872,-0.01719737381756301
+numeric_plus_qa_tfidf,qa_tfidf::risk,0.1445497276518573,-0.01581754638541049
+numeric_plus_qa_tfidf,qa_tfidf::road,0.1447677743051601,0.018411560197711535
+numeric_plus_qa_tfidf,qa_tfidf::road map,0.08806814551817553,0.02977744483532823
+numeric_plus_qa_tfidf,qa_tfidf::roadmap,-0.052945808227728895,-0.01217670081277867
+numeric_plus_qa_tfidf,qa_tfidf::robbins,0.22707111645626213,0.008868155174223041
+numeric_plus_qa_tfidf,qa_tfidf::roger,0.07387946862060324,-0.006454791924151194
+numeric_plus_qa_tfidf,qa_tfidf::roger dassen,-0.0296883016098512,0.004246463058883569
+numeric_plus_qa_tfidf,qa_tfidf::role,-0.1420473335430201,-0.00738028311876028
+numeric_plus_qa_tfidf,qa_tfidf::roll,-0.34017519794818124,-0.05308180725412476
+numeric_plus_qa_tfidf,qa_tfidf::ross,0.015688262826630595,-0.004051511902718354
+numeric_plus_qa_tfidf,qa_tfidf::roughly,-0.3114836598131845,-0.038041751461460764
+numeric_plus_qa_tfidf,qa_tfidf::rpo,0.10827404929370556,0.025822760753880295
+numeric_plus_qa_tfidf,qa_tfidf::run,0.20653509466849937,0.019051910590637735
+numeric_plus_qa_tfidf,qa_tfidf::run rate,0.07397994613807042,0.02748605093744666
+numeric_plus_qa_tfidf,qa_tfidf::sachs,-0.08929249481615127,0.0010511014277917294
+numeric_plus_qa_tfidf,qa_tfidf::saket,-0.14492422560714677,-0.023518813010780217
+numeric_plus_qa_tfidf,qa_tfidf::sale,-0.17464772021043223,-0.031259295647200896
+numeric_plus_qa_tfidf,qa_tfidf::samik,-0.005540391475354807,0.010627032956369475
+numeric_plus_qa_tfidf,qa_tfidf::sandeep,0.11056789002474769,0.007492862197345172
+numeric_plus_qa_tfidf,qa_tfidf::sandler,0.2566568263426352,0.015382896989425451
+numeric_plus_qa_tfidf,qa_tfidf::sanjay,-0.058243860162582865,0.0022912885040223363
+numeric_plus_qa_tfidf,qa_tfidf::sankar,0.0008060080430476882,0.02113427653432304
+numeric_plus_qa_tfidf,qa_tfidf::sasan,0.11096995190809578,-0.004340158589325369
+numeric_plus_qa_tfidf,qa_tfidf::sasan goodarzi,0.09954762191179377,-0.004479865164793863
+numeric_plus_qa_tfidf,qa_tfidf::sase,-0.023422698573335766,-0.009193506749191952
+numeric_plus_qa_tfidf,qa_tfidf::save,-0.13811607181658972,-0.015973707613502277
+numeric_plus_qa_tfidf,qa_tfidf::saw,-0.1670732303534757,-0.012096559849560368
+numeric_plus_qa_tfidf,qa_tfidf::scale,0.10787123623314308,0.012061133591984248
+numeric_plus_qa_tfidf,qa_tfidf::scarpelli,-0.20927250345731851,-0.014271490024479106
+numeric_plus_qa_tfidf,qa_tfidf::scott,0.3439945549346976,0.018553059663016586
+numeric_plus_qa_tfidf,qa_tfidf::search,-0.1756812584151784,-0.014755961749684982
+numeric_plus_qa_tfidf,qa_tfidf::season,-0.06984863861931205,-0.0011341360613595875
+numeric_plus_qa_tfidf,qa_tfidf::seasonality,-0.2327793017045403,-0.01766336836002355
+numeric_plus_qa_tfidf,qa_tfidf::second half,-0.33318102068574085,-0.05251344070709275
+numeric_plus_qa_tfidf,qa_tfidf::security,0.027926702094183773,0.003933093592221576
+numeric_plus_qa_tfidf,qa_tfidf::segment,-0.06940241583367653,-0.008527125786130615
+numeric_plus_qa_tfidf,qa_tfidf::sell,-0.2618375328097497,-0.028477115259569714
+numeric_plus_qa_tfidf,qa_tfidf::sense,-0.13257147102012481,-0.01907217714442699
+numeric_plus_qa_tfidf,qa_tfidf::september,-0.002668344189414588,-0.015907561159353135
+numeric_plus_qa_tfidf,qa_tfidf::sequential,-0.09613532965272803,-0.0014686442825695093
+numeric_plus_qa_tfidf,qa_tfidf::sequentially,-0.25724417513538383,-0.021090431523573514
+numeric_plus_qa_tfidf,qa_tfidf::serve,-0.0514927023596917,-0.006143903804880324
+numeric_plus_qa_tfidf,qa_tfidf::server,-0.15038512796537648,-0.03539386008040056
+numeric_plus_qa_tfidf,qa_tfidf::service,-0.02762338496544007,-0.0038923104029773316
+numeric_plus_qa_tfidf,qa_tfidf::set,-0.0032318579371052635,0.010780019301392598
+numeric_plus_qa_tfidf,qa_tfidf::shape,0.38373656606711987,0.01917446925104773
+numeric_plus_qa_tfidf,qa_tfidf::shareholder,0.029331600277628277,-0.017129991934187953
+numeric_plus_qa_tfidf,qa_tfidf::shift,-0.0907959893542481,-0.0025077206984736138
+numeric_plus_qa_tfidf,qa_tfidf::ship,0.063438100192529,0.014206494695213958
+numeric_plus_qa_tfidf,qa_tfidf::shipment,0.07524488530851639,0.024734477739727888
+numeric_plus_qa_tfidf,qa_tfidf::short,-0.13008986706954173,-0.006812597660670895
+numeric_plus_qa_tfidf,qa_tfidf::short term,-0.09852984959105571,-0.020302237861128867
+numeric_plus_qa_tfidf,qa_tfidf::sign,-0.042325511102582085,-0.011967613004751614
+numeric_plus_qa_tfidf,qa_tfidf::signal,0.003873141240349504,-0.0012898496645751488
+numeric_plus_qa_tfidf,qa_tfidf::significant,-0.1802905308805023,-0.015207905075727234
+numeric_plus_qa_tfidf,qa_tfidf::significantly,0.15121580916200913,0.015460804516326013
+numeric_plus_qa_tfidf,qa_tfidf::silicon,0.10385025573617593,-0.002193870609679521
+numeric_plus_qa_tfidf,qa_tfidf::similar,0.0652382724577517,0.009083086917797007
+numeric_plus_qa_tfidf,qa_tfidf::single,0.27386428892802156,0.03098989511113708
+numeric_plus_qa_tfidf,qa_tfidf::single digit,0.03544744227894333,0.028631406730435092
+numeric_plus_qa_tfidf,qa_tfidf::sit,0.13162264967500886,0.01991550153666611
+numeric_plus_qa_tfidf,qa_tfidf::situation,-0.0362351380813997,0.009299525373195788
+numeric_plus_qa_tfidf,qa_tfidf::size,0.047088004132301124,0.0028068340773218917
+numeric_plus_qa_tfidf,qa_tfidf::slightly,-0.04108470205894516,-0.012449899350108623
+numeric_plus_qa_tfidf,qa_tfidf::slow,-0.2754703593058658,-0.03291532976473748
+numeric_plus_qa_tfidf,qa_tfidf::small,-0.00499796026196205,0.01963467928137717
+numeric_plus_qa_tfidf,qa_tfidf::small business,0.04490904876078102,-0.009941867768057394
+numeric_plus_qa_tfidf,qa_tfidf::software,0.20327732040135627,0.02508610406910178
+numeric_plus_qa_tfidf,qa_tfidf::solid,0.02946725485987906,0.013339518864275918
+numeric_plus_qa_tfidf,qa_tfidf::solution,0.07841978883333725,0.0007577261194245277
+numeric_plus_qa_tfidf,qa_tfidf::solve,0.4341826292351206,0.04270426265623197
+numeric_plus_qa_tfidf,qa_tfidf::somewhat,0.21390898596684577,0.028912567360823493
+numeric_plus_qa_tfidf,qa_tfidf::soon,-0.09409825958326916,-0.021298883160464663
+numeric_plus_qa_tfidf,qa_tfidf::sorry,-0.13450434457061197,-0.022181904260291783
+numeric_plus_qa_tfidf,qa_tfidf::sound,0.2597764448760702,0.013335131203234206
+numeric_plus_qa_tfidf,qa_tfidf::sound like,0.07205038150586522,-0.013397066897532324
+numeric_plus_qa_tfidf,qa_tfidf::source,0.234291510005386,0.02956306207576157
+numeric_plus_qa_tfidf,qa_tfidf::space,0.038517690810715974,-0.0035499679185302044
+numeric_plus_qa_tfidf,qa_tfidf::speak,0.09499563714034598,0.001752341097273234
+numeric_plus_qa_tfidf,qa_tfidf::specific,-0.10901262181426487,-0.011071178647094228
+numeric_plus_qa_tfidf,qa_tfidf::specifically,0.08733051083881445,-0.0036461073899816047
+numeric_plus_qa_tfidf,qa_tfidf::speed,-0.18888757924075644,-0.03045327626010309
+numeric_plus_qa_tfidf,qa_tfidf::spence,0.047860698562244765,0.010227098986671505
+numeric_plus_qa_tfidf,qa_tfidf::spencer,0.0043896390724948164,-0.005418020357696325
+numeric_plus_qa_tfidf,qa_tfidf::spencer wang,0.11594923912543932,0.014789746079471233
+numeric_plus_qa_tfidf,qa_tfidf::spend,0.012149960056310196,-0.004723043422268523
+numeric_plus_qa_tfidf,qa_tfidf::spending,0.13702133171528874,-0.012660324073122953
+numeric_plus_qa_tfidf,qa_tfidf::splunk,-0.05130855058177614,-0.007873287084394191
+numeric_plus_qa_tfidf,qa_tfidf::stable,0.12172475718480923,0.025310975535935698
+numeric_plus_qa_tfidf,qa_tfidf::stack,-0.06426764975737011,-0.006868383551665721
+numeric_plus_qa_tfidf,qa_tfidf::stacy,-0.2292834676872481,0.0010289547035656193
+numeric_plus_qa_tfidf,qa_tfidf::stacy rasgon,-0.12258517320596224,0.010678525670157982
+numeric_plus_qa_tfidf,qa_tfidf::stage,0.06381922744603583,0.010545369602806472
+numeric_plus_qa_tfidf,qa_tfidf::stand,0.011533042902116635,0.0017387469149404635
+numeric_plus_qa_tfidf,qa_tfidf::standard,-0.08676966761091102,-0.003429755852135626
+numeric_plus_qa_tfidf,qa_tfidf::standpoint,-0.2372697422604472,-0.026195416582719542
+numeric_plus_qa_tfidf,qa_tfidf::stanley,0.0032276867723232934,-0.000173814808043778
+numeric_plus_qa_tfidf,qa_tfidf::state,0.26090685287981275,0.00815203131971823
+numeric_plus_qa_tfidf,qa_tfidf::stay,0.23303679211463488,0.01673864376538514
+numeric_plus_qa_tfidf,qa_tfidf::step,0.1305836673840731,0.003561369034098563
+numeric_plus_qa_tfidf,qa_tfidf::storage,-0.25976439425268105,-0.03929323317573996
+numeric_plus_qa_tfidf,qa_tfidf::store,0.021829216282151398,0.00900908648827578
+numeric_plus_qa_tfidf,qa_tfidf::story,0.0208233850495072,0.008098951682077601
+numeric_plus_qa_tfidf,qa_tfidf::strategic,0.1796498911933033,0.012177472506486165
+numeric_plus_qa_tfidf,qa_tfidf::strategy,-0.011775401234859931,-0.016640175714843223
+numeric_plus_qa_tfidf,qa_tfidf::stream,-0.17763209696963192,-0.00455377745468605
+numeric_plus_qa_tfidf,qa_tfidf::strength,0.010184297880671343,0.016300226256230833
+numeric_plus_qa_tfidf,qa_tfidf::structure,-0.042786201173686325,-0.0005226912222320547
+numeric_plus_qa_tfidf,qa_tfidf::stuff,0.16929995224219022,0.026302721274878507
+numeric_plus_qa_tfidf,qa_tfidf::subscription,-0.24429397292090227,-0.03420473150719722
+numeric_plus_qa_tfidf,qa_tfidf::success,0.07631610972842723,0.01380419633132216
+numeric_plus_qa_tfidf,qa_tfidf::successful,-0.0880287136841661,-0.01931689058100858
+numeric_plus_qa_tfidf,qa_tfidf::suite,0.11467686872249926,0.026418417006006143
+numeric_plus_qa_tfidf,qa_tfidf::super,0.2887699969954024,0.01843558847919377
+numeric_plus_qa_tfidf,qa_tfidf::supply,0.2555893664111238,0.008869549163114743
+numeric_plus_qa_tfidf,qa_tfidf::supply chain,0.07728190986520213,0.00018253714244560387
+numeric_plus_qa_tfidf,qa_tfidf::support,0.07815986344923108,-0.005501452546964445
+numeric_plus_qa_tfidf,qa_tfidf::surprise,0.2299550187429172,0.011584381832191569
+numeric_plus_qa_tfidf,qa_tfidf::switch,0.26107565185406595,0.01193869377363326
+numeric_plus_qa_tfidf,qa_tfidf::tailwind,-0.2593541195616952,-0.023961590553582823
+numeric_plus_qa_tfidf,qa_tfidf::tal,-0.20582993531816468,-0.01034880083197169
+numeric_plus_qa_tfidf,qa_tfidf::talk little,0.070149173896163,0.009182322329046439
+numeric_plus_qa_tfidf,qa_tfidf::tam,0.08219321711609152,0.020032618183663347
+numeric_plus_qa_tfidf,qa_tfidf::target,0.06295660086677034,-0.01568420890929955
+numeric_plus_qa_tfidf,qa_tfidf::tariff,-0.20314322419918873,-0.008597794812065858
+numeric_plus_qa_tfidf,qa_tfidf::tax,0.15043057948187094,0.007598987343695048
+numeric_plus_qa_tfidf,qa_tfidf::team,0.31040161929525784,0.03905504543859214
+numeric_plus_qa_tfidf,qa_tfidf::tech,-0.13423046965130653,0.02032620113420349
+numeric_plus_qa_tfidf,qa_tfidf::technical,0.1473295230952207,0.01818303503002267
+numeric_plus_qa_tfidf,qa_tfidf::technology,0.2529384710709837,0.02581697308193749
+numeric_plus_qa_tfidf,qa_tfidf::tell,0.15182097315623375,0.016705618316147378
+numeric_plus_qa_tfidf,qa_tfidf::tend,0.1556781468215222,0.020308133331957676
+numeric_plus_qa_tfidf,qa_tfidf::test,0.08732663621610719,-0.0062426826130225635
+numeric_plus_qa_tfidf,qa_tfidf::thill,-0.20129166486054342,-0.004806418448374081
+numeric_plus_qa_tfidf,qa_tfidf::think important,0.25896356533344145,0.020390230804194144
+numeric_plus_qa_tfidf,qa_tfidf::think just,-0.004812728147551185,0.010164100197695246
+numeric_plus_qa_tfidf,qa_tfidf::think say,-0.34809802679406976,-0.04287205684314579
+numeric_plus_qa_tfidf,qa_tfidf::think think,-0.18182619584181864,-0.025610143640483127
+numeric_plus_qa_tfidf,qa_tfidf::thought,0.007681906705685833,0.0026623245649112265
+numeric_plus_qa_tfidf,qa_tfidf::tier,-0.31441240214016364,-0.01239317079666635
+numeric_plus_qa_tfidf,qa_tfidf::timing,-0.33003743505023275,-0.02660790810784121
+numeric_plus_qa_tfidf,qa_tfidf::timothy,0.01847502734890065,-0.007000180643397659
+numeric_plus_qa_tfidf,qa_tfidf::timothy arcuri,0.00769112689972346,-0.005441305957054776
+numeric_plus_qa_tfidf,qa_tfidf::tool,-0.2898793796389097,-0.017374002102618254
+numeric_plus_qa_tfidf,qa_tfidf::toshiya,0.027679850328202218,0.02003234954670276
+numeric_plus_qa_tfidf,qa_tfidf::total,-0.04826277210223146,-0.00039764279821316486
+numeric_plus_qa_tfidf,qa_tfidf::touch,0.011334436875993325,-0.003912784889350016
+numeric_plus_qa_tfidf,qa_tfidf::tough,0.007920221061942624,-0.0031718942189031033
+numeric_plus_qa_tfidf,qa_tfidf::track,-0.1568365748323424,-0.03269568058931944
+numeric_plus_qa_tfidf,qa_tfidf::traction,0.1686753405691954,-0.0037612512198407434
+numeric_plus_qa_tfidf,qa_tfidf::traditional,0.061128414427350466,0.0015536067962791877
+numeric_plus_qa_tfidf,qa_tfidf::train,0.4277061887486452,0.04223564048349582
+numeric_plus_qa_tfidf,qa_tfidf::training,0.10875057878059836,0.0011909101374875026
+numeric_plus_qa_tfidf,qa_tfidf::trajectory,-0.09203421956825995,-0.01049626305537899
+numeric_plus_qa_tfidf,qa_tfidf::transaction,-0.012978959666476744,-0.00016346143762316866
+numeric_plus_qa_tfidf,qa_tfidf::transformation,0.06749627838944938,0.021286691859669537
+numeric_plus_qa_tfidf,qa_tfidf::transition,-0.2592276222763255,-0.014437508822794981
+numeric_plus_qa_tfidf,qa_tfidf::translate,-0.0875676082827022,-0.013176683171956412
+numeric_plus_qa_tfidf,qa_tfidf::tremendous,0.021409561202936682,-0.012270321966248242
+numeric_plus_qa_tfidf,qa_tfidf::trend,0.058421584770644186,0.018514962011911208
+numeric_plus_qa_tfidf,qa_tfidf::true,0.0735855686484269,0.025230933586743783
+numeric_plus_qa_tfidf,qa_tfidf::trust,0.006530936335394371,0.007991752662018356
+numeric_plus_qa_tfidf,qa_tfidf::tsmc,-0.017339405590513692,0.009552590966130188
+numeric_plus_qa_tfidf,qa_tfidf::turn,0.027345605754456367,-0.00426729827202502
+numeric_plus_qa_tfidf,qa_tfidf::type,-0.06105622383481059,0.004340630086191004
+numeric_plus_qa_tfidf,qa_tfidf::typically,-0.0037520766085887354,-0.011662645700849619
+numeric_plus_qa_tfidf,qa_tfidf::ubs,0.02663428190133596,-0.0019310109475106953
+numeric_plus_qa_tfidf,qa_tfidf::ultimately,-0.25647819195639127,-0.027123313088941677
+numeric_plus_qa_tfidf,qa_tfidf::uncertainty,-0.02749366428563156,0.011486016544886958
+numeric_plus_qa_tfidf,qa_tfidf::understand,0.004404203192911034,-0.012849106078112089
+numeric_plus_qa_tfidf,qa_tfidf::unique,0.06448563498903145,0.008328234780461479
+numeric_plus_qa_tfidf,qa_tfidf::unit,0.1554150612644398,0.017485665279299588
+numeric_plus_qa_tfidf,qa_tfidf::update,0.10788198388864807,-0.0024471307464364947
+numeric_plus_qa_tfidf,qa_tfidf::upgrade,-0.012622105753222044,7.453120813060137e-05
+numeric_plus_qa_tfidf,qa_tfidf::upside,-0.008421103222333345,0.014552933648927723
+numeric_plus_qa_tfidf,qa_tfidf::usage,-0.18361943357453395,-0.028944659834293413
+numeric_plus_qa_tfidf,qa_tfidf::use case,-0.08994491910291463,-0.009334205853236792
+numeric_plus_qa_tfidf,qa_tfidf::user,0.09685360905453053,-0.0009431709330742066
+numeric_plus_qa_tfidf,qa_tfidf::utilization,0.1761321500478418,0.016819882339563448
+numeric_plus_qa_tfidf,qa_tfidf::value,-0.0887890267829296,0.007594317942022363
+numeric_plus_qa_tfidf,qa_tfidf::various,-0.06663780407471112,-0.0007020404329647918
+numeric_plus_qa_tfidf,qa_tfidf::vehicle,0.09995930103019944,0.01603756756485504
+numeric_plus_qa_tfidf,qa_tfidf::vendor,-0.03840255889656872,-0.01199284836753514
+numeric_plus_qa_tfidf,qa_tfidf::version,-0.005158443585976929,-0.01423425852817603
+numeric_plus_qa_tfidf,qa_tfidf::vertical,0.3329450416500938,0.018111967378039308
+numeric_plus_qa_tfidf,qa_tfidf::video,0.13912159362959092,0.023482198373875503
+numeric_plus_qa_tfidf,qa_tfidf::view,-0.026973101908414104,0.00832321582563889
+numeric_plus_qa_tfidf,qa_tfidf::visibility,-0.1738154264237585,-0.005564416126662743
+numeric_plus_qa_tfidf,qa_tfidf::vision,-0.13720741946570447,-0.009837366104361322
+numeric_plus_qa_tfidf,qa_tfidf::vivek,-0.20819653082280923,-0.029671797016320646
+numeric_plus_qa_tfidf,qa_tfidf::vivek arya,-0.12935811584024728,-0.016833358293630342
+numeric_plus_qa_tfidf,qa_tfidf::volume,-0.058542042263848744,0.0063902426801555985
+numeric_plus_qa_tfidf,qa_tfidf::wafer,-0.10353678582068049,0.012945357764930974
+numeric_plus_qa_tfidf,qa_tfidf::wait,-0.1214448026673548,-0.01106959522664961
+numeric_plus_qa_tfidf,qa_tfidf::walk,-0.16063610159326203,-0.026096045771052474
+numeric_plus_qa_tfidf,qa_tfidf::walter,-0.05721074739014068,-0.027608214383370917
+numeric_plus_qa_tfidf,qa_tfidf::wang,0.18181340769570378,0.015659378442321396
+numeric_plus_qa_tfidf,qa_tfidf::want ask,0.03503084316747524,0.004507273735766046
+numeric_plus_qa_tfidf,qa_tfidf::want make,0.13447160467645122,0.005819343277160674
+numeric_plus_qa_tfidf,qa_tfidf::watch,0.057260865583557106,-0.009631487441368927
+numeric_plus_qa_tfidf,qa_tfidf::way think,-0.0652714547886297,-0.008158096283089203
+numeric_plus_qa_tfidf,qa_tfidf::week,-0.12440294026509828,-0.026404727698037412
+numeric_plus_qa_tfidf,qa_tfidf::weiss,-0.21202605771337035,-0.017974837276517556
+numeric_plus_qa_tfidf,qa_tfidf::welcome,0.18728091357008908,0.012396768254022956
+numeric_plus_qa_tfidf,qa_tfidf::william,0.24839144081825326,0.02120744768015921
+numeric_plus_qa_tfidf,qa_tfidf::win,0.24727765719183575,0.014596945516762239
+numeric_plus_qa_tfidf,qa_tfidf::wonder,0.11920537677561575,0.009633397617815145
+numeric_plus_qa_tfidf,qa_tfidf::word,-0.1350451808360723,-0.012451736484462508
+numeric_plus_qa_tfidf,qa_tfidf::workflow,-0.11331083324707107,-0.021781175599768176
+numeric_plus_qa_tfidf,qa_tfidf::workload,-0.07752307855391677,-0.008485272268710228
+numeric_plus_qa_tfidf,qa_tfidf::world,0.16234979732210886,0.029001947563635645
+numeric_plus_qa_tfidf,qa_tfidf::wouldn,0.30450875734104804,0.014767029177510826
+numeric_plus_qa_tfidf,qa_tfidf::write,-0.022624292989007602,-0.012987784190268317
+numeric_plus_qa_tfidf,qa_tfidf::yes think,-0.14521474559772862,-0.005795217294971067
+numeric_plus_qa_tfidf,qa_tfidf::yield,-0.03178177806542201,0.020659507695333156
+numeric_plus_qa_tfidf,qa_tfidf::zelnick,0.007696913888983158,-0.0008968069729343355
+numeric_plus_qa_tfidf,qa_tfidf::zukin,0.07848827776330121,0.011613614658852061
+numeric_plus_qa_tfidf_plus_qa_structure,Pre Return 1D,0.9436005244391565,0.042226410902484045
+numeric_plus_qa_tfidf_plus_qa_structure,Pre Return 3D,-0.29146122286930004,-0.013131998875372896
+numeric_plus_qa_tfidf_plus_qa_structure,Pre Return 5D,-0.08943145025977844,-0.0002520759891862854
+numeric_plus_qa_tfidf_plus_qa_structure,EPS Surprise %,-0.1422999431401531,-0.002308776899663595
+numeric_plus_qa_tfidf_plus_qa_structure,Revenue Surprise %,0.39640464814606124,0.009240350028000081
+numeric_plus_qa_tfidf_plus_qa_structure,prepared_compound,-0.17822129864681202,-0.010806809920871224
+numeric_plus_qa_tfidf_plus_qa_structure,qa_compound,0.1481692770523522,0.00672742414349615
+numeric_plus_qa_tfidf_plus_qa_structure,qa_minus_prepared_compound,0.28577169282107234,0.015728225402801107
+numeric_plus_qa_tfidf_plus_qa_structure,prepared_compound_delta,0.26087675332980303,0.015526372146076035
+numeric_plus_qa_tfidf_plus_qa_structure,qa_compound_delta,0.005554391302682841,0.0019984363653241617
+numeric_plus_qa_tfidf_plus_qa_structure,qa_minus_prepared_compound_delta,-0.1941999203571471,-0.010272755916536697
+numeric_plus_qa_tfidf_plus_qa_structure,qa_share_of_words,-0.1265315796316909,0.00046145568553419397
+numeric_plus_qa_tfidf_plus_qa_structure,log_total_word_count,0.1487559901291567,0.014695009684286598
+numeric_plus_qa_tfidf_plus_qa_structure,has_prior_call,-0.4264925482504079,-0.013494283342068007
+numeric_plus_qa_tfidf_plus_qa_structure,qa_unique_analyst_count,-0.027652665440436354,0.001989034354366844
+numeric_plus_qa_tfidf_plus_qa_structure,qa_operator_prompt_count,0.27952587535975587,0.00429669820855501
+numeric_plus_qa_tfidf_plus_qa_structure,qa_analyst_block_count,-0.2032769505726795,-0.02858060005318057
+numeric_plus_qa_tfidf_plus_qa_structure,qa_management_block_count,0.17607122839914793,0.0038527109074114646
+numeric_plus_qa_tfidf_plus_qa_structure,qa_analyst_total_words,0.35674762235962304,0.028621106911274112
+numeric_plus_qa_tfidf_plus_qa_structure,qa_management_total_words,0.15785265475031376,-0.012312427632765665
+numeric_plus_qa_tfidf_plus_qa_structure,qa_avg_question_words,0.14755104163634433,0.004701583129257938
+numeric_plus_qa_tfidf_plus_qa_structure,qa_median_question_words,-0.19414975967058337,-0.019095212891362647
+numeric_plus_qa_tfidf_plus_qa_structure,qa_max_question_words,-0.030870283491755864,0.010357378362470984
+numeric_plus_qa_tfidf_plus_qa_structure,qa_avg_answer_words,-0.6346269975257808,-0.029873180901745903
+numeric_plus_qa_tfidf_plus_qa_structure,qa_median_answer_words,0.41508162204174537,0.01989848713915083
+numeric_plus_qa_tfidf_plus_qa_structure,qa_max_answer_words,0.0947769913451131,0.0024271297778614962
+numeric_plus_qa_tfidf_plus_qa_structure,qa_avg_question_marks_per_question,0.18927159959872752,0.0073871533995153015
+numeric_plus_qa_tfidf_plus_qa_structure,qa_total_question_marks_in_questions,-0.5936710540881306,-0.015573994644945199
+numeric_plus_qa_tfidf_plus_qa_structure,qa_analyst_to_management_word_ratio,-0.4115446294483515,0.0007791424501627323
+numeric_plus_qa_tfidf_plus_qa_structure,qa_management_to_analyst_word_ratio,-0.15624775278467598,-0.018624576396763022
+numeric_plus_qa_tfidf_plus_qa_structure,qa_analyst_share_of_dialogue_words,-0.15641716963216948,-0.022326507251409815
+numeric_plus_qa_tfidf_plus_qa_structure,qa_management_share_of_dialogue_words,0.15641716963217078,0.02232650725140979
+numeric_plus_qa_tfidf_plus_qa_structure,qa_analyst_concentration_hhi,0.06207424010238071,0.014936075443093829
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::aaron,-0.02676484023122083,0.010172698425856195
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ability,-0.01538952542562438,0.007675077699491976
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::absolutely,0.014947127986927869,0.008588874877681216
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::accelerate,-0.06126182109737661,-0.012726133460080162
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::acceleration,-0.022037882187507192,0.019727401115262198
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::accelerator,-0.1264803507130066,-0.005114169352177245
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::access,0.04797147416094193,0.04204159464649478
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::account,0.038544167311254776,0.0010930589112809642
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::achieve,0.027782845523269272,0.0060175278712104865
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::acquisition,0.12986111150361304,0.01164833861726404
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::action,-0.09273935752652436,-0.0020204861911427255
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::activity,0.027051775333612606,0.009179775338495415
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::addition,0.16047406356286192,0.03577776734628017
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::additional,0.3010835105360377,0.030367372146204795
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::address,-0.13154815786918966,-0.030940276219181585
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::adopt,0.07506006887023456,0.024355998578308807
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::adoption,-0.08232329437706139,0.019752963403072935
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advance,0.16033868587556585,0.007169728624483204
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advance micro,0.005994310829631006,-0.0010756052998816574
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advanced,-0.128777546691741,-0.008948021892819817
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advantage,0.17416690130745444,-0.023740819842500274
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advertiser,0.07217203178792604,0.003994025035670055
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::advertising,0.1251020853061762,-0.003008845788690502
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::agent,-0.19568914046779562,-0.01052825988844694
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::agentic,-0.29695024549804083,-0.04356703439087052
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ago,0.07050831766311316,0.01345188157138432
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ahead,0.22892174264246684,0.009786507432763446
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alex,0.2772236972119568,0.06729738159355719
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alex zukin,0.11136306635730042,0.018665711313222352
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::allow,0.03788465927951148,0.008104747675880632
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alpha come,-0.06985646057409531,-0.012022731320195426
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alpha comment,0.02604388146756613,-0.0023160422837357297
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alpha remove,0.0702468223731851,0.01690857329614427
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alpha think,-0.11581027909869598,0.0016534857798517048
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alpha yes,0.1500270182294298,-0.015974272009156545
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alto,0.011824822918556176,-0.010134727770715422
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::alto network,0.03047280562086183,-0.00979911913092408
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::amazing,0.07434459963793003,-0.00701784862924059
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::america,-0.08615173409556649,-0.008120681538858494
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::amit,0.24771536944290318,0.02235052795840112
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::analyst,0.1526791501541978,0.03402638844880152
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::andrew,0.08207825064128962,-9.206290834954147e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::announce,-0.0427531309126004,-7.723377349050832e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::announcement,0.06242810788745459,-0.025051303427146284
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::anticipate,0.07345002628532213,-0.00486800248289398
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::app,0.04361855720078182,0.0006033789457034817
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::application,0.12415577465447353,0.008319674335806257
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::appreciate,0.18048314616271163,0.01322216696448707
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::approach,0.2109236768223528,0.02046164777470128
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::apps,-0.07898965467383359,-0.009128111978830513
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::architecture,0.23634884740108686,0.05137533766918286
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::arcuri,-0.06985822272894206,-0.009549746938185652
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::area,0.1621369103229909,0.00919985936144541
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::arm,-0.002734250744659483,0.01850406630180443
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::arr,-0.20867899560492267,-0.010163989112120037
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::arvind,0.014870083232853893,0.0019363311613019814
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::arya,-0.12518235048737592,-0.014694477427793095
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::asp,0.04235458618343971,0.02703782579744649
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::asset,0.0856504432520778,-0.007545978916505709
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::assist,0.13798054277178087,-0.011716344140285908
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::associate,-0.036711387076843634,-0.009392849089367364
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::assume,-0.005726986112504259,0.016324445662217177
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::assumption,-0.23652167941760227,-0.033918783529917895
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::audience,0.031850798568124845,0.004874798198047489
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::automation,0.04047295170951406,0.02322470041996589
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::autonomous,0.14556759580832163,0.012778957786999076
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::available,-0.12032539070218388,0.0013010860249860006
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::average,-0.02579764674243178,-0.014445658196981608
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::away,-0.13840323073779479,-0.032194309759593816
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::aws,0.022035814939100153,0.018038276050782467
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::azure,-0.01791837835423897,0.025601068812812416
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::backlog,-0.023335638752524358,0.011075384444361071
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bad,-0.14357029204684044,-0.008839019595045586
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::balance,0.09347105474025377,0.0224909923769299
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bank,-0.033492542294909125,0.00017629579561767285
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bank america,-0.006464407380358016,0.012191746694428638
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::barclays,0.002070210630349755,-0.007960756200726726
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::basically,-0.06864546307885766,-0.004089886146945194
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::basis,-0.1160052231154587,-0.02823149038294758
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::basis point,-0.044728045932215965,-0.02520326668499769
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::begin,0.07918251178664912,0.012786611783117371
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::beginning,0.017059565675114192,-0.003923640636572263
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::behavior,0.3149837481292784,0.015712931576258922
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::believe,0.005968453377604666,-0.004677323008670439
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ben,-0.10490634448618451,0.003825590013542753
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::benefit,-0.24652788323545768,-0.028685183499879995
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bernstein,-0.053080793904885175,0.00011716433450302876
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::best,0.15536385759112137,-0.0055343148608034696
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::billing,-0.13082808063276305,-0.01632215076174276
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::billion,0.19794937425510806,0.019082486231923594
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::billion billion,0.19011744236341654,0.006356590298052579
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::board,0.24986477412534017,0.029119126230275353
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::book,-0.23148528446021377,-0.0207755984834862
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::booking,-0.04345076488740107,-0.013238959863798127
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brad,0.19337735318349752,0.0164882073798862
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brad zelnick,-0.015938651577383688,-0.0041651975809699196
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brand,0.13243570146858927,0.011068467022319044
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::break,0.09264592902897993,-0.00459172833884721
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brent,-0.23534721621702664,-0.005289545313609418
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brent thill,-0.1847441386398458,-0.003035365984049299
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brice,-0.2345844393962482,-0.009296071859435782
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::brice hill,-0.20146741491286232,-0.008916616565429707
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bring,-0.02877884745303844,0.01078271968413758
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::broad,0.06881027976478023,0.015119803230835257
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::broadly,-0.06878529862723091,-0.015316301194469549
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::budget,0.17108546053260215,0.012506883809336941
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::building,0.10639872313269104,0.012682910581876925
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::bunch,0.3645088540828961,0.030569468400160664
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::burt,0.008361109414547428,0.0080285339985217
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::business machine,0.06367416598039372,0.01109634434759465
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::business model,-0.10012385435046327,-0.032530163833249165
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::business think,0.11319840796774774,0.019934885946536113
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::buy,0.12486931669472219,-0.010974717007686602
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::calendar,0.132057837964176,0.009642549527460055
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::capability,-0.2705380607045358,-0.0423659237061812
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::capacity,0.019158564183006786,-0.007909368692421863
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::capex,0.24539471460815981,0.03578556963925034
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::capital,0.009818846471907993,-0.020621348711642923
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::capture,-0.2803334705463742,-0.02735890406979035
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::car,0.017440700223104857,-0.007102350868985222
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::care,0.0075848580641926615,0.001913243728721173
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::carrie,-0.070583739230077,0.012940516386464542
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::case,0.05416347636467175,0.008600188159278377
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cash,-0.10162315787178884,-0.02276014379088982
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cash flow,-0.025523842816648802,-0.03007270762443779
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::category,0.08962061627982924,0.013026453374068053
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::center,0.04546781405876053,0.0017417623258195228
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ceo,0.046254795346620324,-0.003964257797613146
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::certain,0.14041478049859582,0.005226346415269324
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::certainly,0.14242155738346018,0.014189879027412502
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cetera,0.03656670473229908,-0.012428880616053283
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::chain,0.11311536954055246,0.015127050142778438
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::challenge,0.12401699503400136,0.006502415352368685
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::channel,-0.1679369885042914,-0.010341802034700628
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::china,-0.010179109510132463,0.020697706208247728
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::chip,0.07187896898159962,0.016615413841832617
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::choice,0.16557310260329441,0.01282755485437053
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::chris,-0.23956043071136987,-0.010501406832517577
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::chuck,0.3027644738860709,0.01279119732223261
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::chuck robbins,0.3030165652504804,0.01108996254111667
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::clarify,-0.09959777516091588,-0.02999322038091588
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::clear,0.04378402249446246,0.018447307624806463
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::clearly,-0.05990319402978301,-0.02269405358775202
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::click,-0.24128934516067155,-0.0060573463537943765
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::client,0.1241395204238176,0.013444030978936743
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::close,-0.02506784414958355,0.005631389398564264
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cloud,0.09647922154097056,-0.004431171271521776
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::code,0.14520045151548408,-0.005283889408932333
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::color,0.029636784255036644,0.007612030395983598
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::com,0.03650776357716055,-0.009962822179515
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::com seek,0.07098513269579411,0.013077864097249868
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::combination,-0.12640844231970177,-0.007195914704673109
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::combine,0.026176273464818548,-0.0014564183779089707
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::come line,0.06833549454095707,-0.004829753660934924
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::comment remove,-0.052638589305955365,-0.014289667347613071
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::commentary,-0.047575603812468156,-0.001352944415482425
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::commerce,-0.04588338307208681,-0.004458387771724443
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::commercial,0.038003126184487424,0.026131133892843744
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::commit,-0.24494049952931282,-0.04558778080098278
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::commitment,0.007949739915056443,0.01238217571330929
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::compare,0.05194200927626911,-0.0024591211806486548
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::competition,-0.13530180409876255,-0.01102261683889733
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::competitive,0.1310953506586666,0.016188363412044455
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::competitor,0.29584453851782844,0.022555481641209196
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::completely,0.06241224768824303,0.018769512161319526
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::component,0.16589788760063934,0.03701023938806318
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::compute,-0.20519325964849863,-0.017545515841001145
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::computer,0.18053659096288413,0.014702121239685118
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::concern,0.1164164254331027,0.01133535388507452
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::confidence,-0.03737691938266533,-0.026190213960466762
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::confident,-0.052741568070563315,-0.02814954362297454
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::congrats,0.7054145340803298,0.07830495187210088
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::congratulation,0.3033853620671172,0.053749770490999695
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::connect,-0.16581589846903352,0.031133979301219833
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::consider,-0.2399692733942314,-0.03942758738613868
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::consistent,-0.09101237206272061,-0.007383875970619945
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::consult,0.10154459338441105,0.01059944478378723
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::consumer,-0.16803906132348742,-0.01825327653171591
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::consumption,-0.20795033569036042,-8.576051266018074e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::content,-0.16994780909457524,-0.013476545658325106
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::context,0.16279971113906477,0.01550817765646521
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::continue grow,-0.021763603337220546,0.0007810454532407921
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::continue invest,0.21427144011050692,0.024917526134491
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::continued,0.039528719981728605,0.018345000003995974
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::contract,-0.3026748487676473,-0.06865931259663138
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::contribute,0.060813361095091216,0.020375332020106458
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::contribution,-0.03272462742274446,0.013441743736660402
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::control,-0.2113714989739961,-0.01750689897660604
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::conversation,0.146179796834204,0.028373926237570724
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::conversion,-0.03228876066127404,0.0009626093607457959
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::copilot,-0.3495391443877821,-0.035358205107287335
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::core,0.012821582666117035,-0.0028310382528069496
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::corporation,-0.2864125601929254,-0.04793299076363775
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::corporation seek,-0.2871539429871873,-0.0443619329021122
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::correct,0.026649186926028988,0.007574104904738585
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::count,0.15144196515632874,0.004094923556861722
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::country,0.24276497235792968,-0.007981792695081367
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::couple,0.014499654997357243,0.009336773481784721
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::course,-0.15306585987861407,-0.03099004872216127
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cover,-0.09448742567111097,-0.002597222904958001
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cpu,-0.09060627604555482,-0.010380178599128466
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::create,-0.005768414856554246,0.02292875729452436
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::creative,-0.30683741890477956,-0.0191140448502603
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::creator,-0.27454836819901635,-0.02634882913139465
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::credit,-0.0855267956555225,-0.009057191811719578
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cristiano,-0.23200094260737072,0.0011713739124407702
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::critical,-0.06886312666410146,-0.009266890680947553
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cross,0.28889767720188486,0.01500032843529775
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::curious,0.12454802819396692,0.02391311176358038
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::currency,0.013285145532477958,-0.004022221605493882
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::current,0.028973112144784548,0.008863159022449
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::currently,-0.024209341181537752,-0.005661470167285461
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::curve,-0.5402823123817259,-0.050486140955431885
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::custom,-0.14131968247273696,-0.017789793492530816
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::customer base,-0.03602271880970714,0.006410577860360414
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::customer think,-0.0687590744967457,0.001660296873758375
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::customer use,-0.027091565386056806,-0.0047414920384941
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::customer want,0.09330880296132328,-0.004214780012165316
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cut,-0.036640917852228484,-0.005242688314632787
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::cycle,0.0456156508432384,0.005011663021681566
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dan,-0.3283009278575845,-0.031738790549175326
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dassen,-0.032358008143097326,0.007256481426932733
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::data center,0.052291978127337206,0.0004810761200490191
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::data cloud,0.009125971199706387,-0.015872015459702498
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::database,0.018526000543799624,-0.006877054967008249
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dave,-0.17551147189870642,0.016822877107687272
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::david,-0.2918187639855963,-0.020270430483519404
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deal,-0.03283975194906674,-0.0027448662965404084
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::decade,-0.11190940148126495,-0.003241299912504918
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::december,-0.29500386609760443,-0.0233006534180598
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::decision,-0.16940344595688922,-0.02464179338700509
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::decline,0.12572198746505392,0.02857240660926709
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deep,0.15338665861902676,0.023447561819360738
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::definitely,0.06441765400410424,0.00462012443969706
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deliver,0.07971036873671844,0.0032853257923138386
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::delivery,0.1592508726061248,0.012693113389890334
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::demand,-0.17719267151543433,-0.028565202204968047
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::depend,-0.06597112675127029,-0.002512260534101926
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deploy,0.02280820273651517,0.010361391680265305
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deployment,0.058210473007965384,-0.004987012898923124
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::design,-0.21888998052607853,-0.018377874893566428
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deutsche,0.016664182585149616,-0.00915232626151968
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::deutsche bank,0.016664182585149616,-0.00915232626151968
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::develop,-0.1623678832677599,-0.026554860659964086
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::developer,0.037332248031702216,0.005596508515679256
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::development,0.08345513981707291,0.0015358490583979427
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::device,0.0037024580646335225,0.019650210594726897
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::device seek,0.003515872894566986,-0.001818830822243593
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::didn,0.13214943211584265,0.0230561079954099
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::difference,0.16632098032270687,0.0304899543572911
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::difficult,0.033591363121233765,-0.010897172488379285
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::digit,0.0039062016276696933,0.014526055334244987
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::digital,0.18305318718117145,0.00648785629810455
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::direct,-0.20635490036471527,-0.024579543806634907
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::directly,-0.06205857611838182,0.017256272193747646
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::discipline,0.1281994723058831,0.009554940907904543
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::disconnect,0.04106820632978686,0.005443470998369754
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::discuss,-0.04662852488830604,-0.013415148538568912
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::discussion,-0.017589687395840173,0.0036453516574083957
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::doesn,-0.10861354446337942,-0.02100594438552187
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dollar,0.18788959837713096,0.032561602541464826
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::don know,0.20565582039762087,0.02644209729146537
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::don think,-0.062250669467702004,0.024093120556741596
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::don want,0.13566287046523406,0.008735584157515047
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::double,-0.10922066150259307,-0.02538465399701181
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::double digit,-0.027797350832066612,-0.007496231614824847
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::doug,0.11580936520208465,0.018644183044071814
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dram,-0.17419125304319008,-0.004013421783090638
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::driver,0.1610431024305428,0.026652075522320694
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::dynamic,0.04356985187468703,0.013412778580166993
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::earlier,-0.10846300868114536,0.0026582438400454614
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::easy,0.21125733042010789,0.025214613133177664
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::economy,-0.24705948263284644,-0.03406581021046407
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ecosystem,-0.3555371451060777,-0.04560303498101999
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::edge,-0.06665264688391814,-0.0037103810790580184
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::effect,-0.1361897942560634,-0.012620062723517792
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::effectively,-0.09290918411563877,0.0048088694022781295
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::efficiency,0.005374093852385077,0.0212126644385065
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::efficient,-0.16236353990353922,-0.0017945650994105505
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::effort,-0.10194201623704445,-0.02811867693217062
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::element,-0.018983400591020792,-0.007412512804825405
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::embed,0.2221151972711413,0.02562819845402531
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::emerge,0.1874272449125186,0.021609394982029014
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::employee,0.28608077577769936,0.02220307534506285
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::enable,-0.04814545528112747,0.001485255858169861
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::end market,0.007085859411463932,0.01754438551767874
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::energy,-0.10358526308368365,-0.006799564746504275
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::engage,0.05531651566393782,0.010962410450788277
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::engagement,-0.102524691392119,0.007076863875409165
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::engine,0.07047817391956661,0.005103711784571928
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::engineering,0.26653259582178535,0.03616129491755345
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ensure,-0.02016368779557013,-0.019082387844228058
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::enter,0.16636068804812634,-0.0011152438739028768
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::enterprise,-0.10934618098798153,-0.044604137814821455
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::entire,-0.053180132826039755,-0.011433727344687662
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::environment,0.22125007080826492,0.027935122904807434
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::equipment,-0.1439534642287551,-0.02090526180553814
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::eric,0.022014151526584883,0.010864952402063375
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::especially,0.30732901263701995,0.04532117288199602
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::essentially,0.02833912067354305,-0.005761856421291431
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ethernet,0.18892443776570542,0.010792079494719133
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::europe,-0.041562988014390345,0.010827736648125122
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::euv,0.008315375022051708,0.011408071830300275
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::event,-0.09606872537368921,0.011460768668984003
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::evercore,0.18786403884995234,0.016484904724385494
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::everybody,-0.08536520236969022,-0.004077356005618301
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::evolve,0.051167042054607426,0.02364478467597139
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::exactly,-0.05685501296753347,0.004683497552349178
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::example,-0.09611368750022325,-0.01716939635035996
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::excellent,0.13169929485528123,0.0012999738986408714
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::excite,-0.01776050413659595,0.0006694016114334279
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::excited,-0.1342397545520817,0.0027410075579969097
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::excitement,0.2263770395523451,0.029228066743511548
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::exciting,-0.1337922035829079,-0.012886869116872124
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::execute,0.03135531252975222,0.004345941169371262
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::execution,0.2487764459239523,0.017301498066499273
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::exist,-0.08374133432652317,-0.026491329558115298
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::exit,-0.341122780149937,-0.03905843766076652
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::expand,-0.0509566643229059,0.002090456218623349
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::expansion,0.2741262200335782,0.028163305982782612
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::expectation,-0.06182827040333506,-0.010549785490997554
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::expense,-0.2256046062646759,-0.0243014852837482
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::experience,-0.011305605113973174,-0.0007354328809663349
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::express,-0.2340663046547793,-0.019716267351240706
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::extend,-0.013820167018655329,-0.001485158107914601
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::extent,-0.055085416393970354,0.03529601535247989
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::extremely,0.010143535372267292,-0.004309977455784914
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fact,0.011325179544180764,0.008091427543116876
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::factor,-0.0905323021826835,-0.030840247348912213
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::factory,-0.19007443283600187,-0.03647382190694068
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fair,0.06870264999039193,0.01422193166684151
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fairly,0.09522725300675447,-0.008409525204573541
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::far,0.08888755445889061,0.015547197346685734
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fargo,-0.019560092499971714,-0.01412711461131522
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fast,0.025941976112473383,-0.0061382838291578045
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::faster,0.27806474819744126,0.028967764380177445
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::feature,-0.16278456271367653,0.0030421491416328427
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::federal,0.14768662162253354,0.015357371978883887
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::feedback,-0.047968883861836044,-0.002364539430333033
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::feel,0.10136357825610133,0.01572165793271696
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::feel like,0.13482598114027106,0.003497117661950223
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::figure,0.12961071929090998,0.018873867217501807
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::film,0.017264129647437974,-0.007440288873835629
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::final,0.017214906023791984,-0.008440328416711329
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::financial,-0.0019335589862229312,-0.008040073981207995
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::firewall,0.07644386234408528,0.005722931428696162
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fit,0.059528048004361234,0.007498955503281364
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::flat,-0.08058064815626702,-0.0077344428455534825
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::flex,-0.36687454150753823,-0.05041801000068583
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::flexibility,0.007563533219931193,-0.007028774607002431
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::flow,0.050269003858598976,0.0032991357604889005
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::folk,0.0066934821142015325,0.002486603113953023
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::follow,-0.10098851034820339,-0.008585420119148165
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::forecast,-0.12100321777117574,-0.019680768487712854
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::form,0.1394606119991679,0.025253044639738077
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::foundation,0.21938360609832955,0.00923612755215212
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::foundry,-0.36195961443584235,-0.03313352028185151
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fourth,-0.35142418542887566,-0.03953591871911222
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::frame,-0.16309976924819314,-0.029020773367477798
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::framework,-0.07144017544410095,-0.001211415262508631
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::frankly,0.04271043258577521,-0.015389921502992088
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::free,0.016417580727176435,-0.01201358203603864
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::free cash,0.020206119486722886,-0.01873595189884327
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::frequency,0.2585600960472909,0.027467724605883013
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fully,-0.10163505392795148,-0.011503433533790651
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::function,-0.02231753853783181,0.0022592451345508765
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::fundamental,-0.20715363790756047,-0.023567300884756573
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::future,-0.010165626776907072,-0.006787016447463706
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gain,-0.02247123060480032,-0.015150718901619982
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::game,0.08454868176593676,-0.00163940420431686
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gary,-0.26589641231731126,-0.010872598644334769
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gate,-0.28470851319837515,-0.013601528234645789
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gen,0.041809428749397394,-0.028654117882060064
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::genai,0.14456970768043045,0.02606332566536576
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::general,0.21750966668769786,0.031889693203111955
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::generally,-0.027293010360331188,-0.006448971234338615
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::generate,0.0015439581957698012,0.017525382266230353
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::generation,0.020100299629312854,-0.007163720761185868
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::generative,0.06374673433970285,0.004259200714826931
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gina,0.36551215560462097,0.015258085645955557
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gina mastantuono,0.3061759727850426,0.013838293667427636
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::global,-0.2225312087051407,-0.03271168711412882
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goal,-0.25317991315763416,-0.002071175162942565
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goldman,-0.06950750902730952,-0.00033733657373981345
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goldman sachs,-0.0749729727680405,0.0017760904656338125
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goodarzi,0.09954173591263674,0.0013584906554729053
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goog,-0.15829318853219546,-0.02486360391812918
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::goog seek,-0.15829318853219546,-0.02486360391812918
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::government,0.2621257995214958,0.04316556494562663
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gpu,-0.07332389209435598,-0.004487698063690873
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gpus,-0.25805198152932146,-0.036888315058070234
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::greg,0.011075978261044363,-0.01257569270973356
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::grocery,0.1467476410013131,0.0014976305757437459
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gross,-0.18677602316510286,-0.017238749768751466
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::gross margin,-0.24068823601944855,-0.024372397376065592
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::group,-0.08687190969271426,-0.012545699341735312
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::growth rate,-0.23894292619201948,-0.02269896181926903
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::guidance,-0.18815065381710858,-0.023024237889280735
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::guide,-0.22473539772125006,-0.011111440280399692
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::guy,0.014695737424490393,0.010413140605535401
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::half,0.02435156805703378,-0.013698716886755337
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hand,-0.023832063128486323,-0.010542649419481513
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::happy,0.1616147282666016,0.017439580155067604
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hard,0.20123596569626606,0.015482102460304018
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hardware,0.06394849978041793,0.011246050040903025
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::harlan,-0.17083762119957946,-0.013899410394636715
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::harley,-0.05381585311493755,-0.005965520115750886
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hat,0.006802929974316989,0.005036098032149818
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::haven,0.01830071128895831,-0.019896130896288073
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hbm,-0.01345393973511736,-0.0010649996933913444
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::head,0.22715448482913045,0.02892144035098136
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::headcount,0.2667479213818373,0.03041807729205738
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::headwind,-0.13334279646254596,-0.008449830270776107
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::health,0.06277691991825059,0.014562203504816656
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::healthy,0.24407704419862178,0.020945414322821734
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hear,0.046989780124765373,0.025561006959183594
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::helpful,0.03086015812515601,-9.213845511488086e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hey,0.14217883474746695,0.005696015632724449
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::high level,0.07448916546474336,-0.012911496900922708
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::highlight,0.13816283457648929,-0.0018364180475057973
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::highly,0.09593542995624556,0.0032522734992090417
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hill,-0.15449819966352393,-0.006121422542917527
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hire,0.19640400901805838,0.02734472063125392
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::historically,0.07765168740549186,0.0020976081283778443
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::history,0.20409557169793388,0.02842834162457362
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hit,0.04946263034811578,0.007874315397567463
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hold,-0.10232900544560825,0.00927260682278534
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hold seek,-0.14326692423095463,0.007737491667145195
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::holding,0.0944682398026101,0.010549022012379092
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::holding seek,0.0944682398026101,0.010549022012379092
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hop,0.07246471383703577,0.019871512407113236
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hope,0.09477251757996938,0.0017395277076460932
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hopefully,-0.18458128772830612,-0.006588734798427007
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hour,0.07235097764641997,-0.014942925858065904
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::huge,-0.11972569680638048,-0.014208431440499294
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::human,-0.147415952752796,-0.020886898879994717
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::hyperscalers,0.058696494651731004,-0.027155664905737148
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::icaps,-0.22039492382889053,-0.00647470303751473
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::idea,0.07967910683230801,0.007409195000142644
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::image,-0.15672131433329334,0.0007899920861960649
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::imagine,-0.1151675550270401,0.0006921982697938463
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::importantly,-0.06496527626826934,0.007596928546105116
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::improve,0.10755950367126758,0.00434882079223107
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::improvement,-0.1632352210123973,-0.017630639621476027
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::include,0.009327282466565103,-0.001172311498376692
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::incorporate,-0.25340194991718146,-0.0037232259295273025
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::incorporate seek,-0.23816377764474772,0.001009448371124681
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::incredible,-0.08339739888591706,-0.020798358413492514
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::incredibly,-0.02369616630379554,0.003931984078493699
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::incremental,0.07175706215317045,0.021501488550801407
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::indiscernible,0.15206697619005047,0.05409441366113124
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::industry,0.21981016971285453,0.007105882342213959
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::inference,0.09530151601830357,0.0022566586955511826
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::inflection,-0.08144249938375091,0.013364425659773756
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::information,-0.09887097873241416,-0.008504220303952925
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::infrastructure,0.17134412068495547,-0.0019698150048785995
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::initiative,0.03126972714857446,0.005452378709687693
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::innovation,0.118449214287109,0.009677178986484692
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::inside,-0.22432871116035827,-0.02600458081775282
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::installed,0.03750400056972041,-0.006927396807744913
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::insurance,-0.013163558219043666,-0.003953239605214703
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::integrate,0.1531507427317292,0.0007510635994118321
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::integration,0.3285378824709049,0.04048973700234375
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::intelligence,0.07524167836399316,0.0037460386184746206
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::intensity,-0.061103634302910256,0.004858039856991761
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::interesting,0.09543399737583437,0.011240424022086236
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::internal,-0.11057447881822315,-0.003171659626207483
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::internally,-0.008318551462683808,-0.012438819234303856
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::international,0.17940966279130574,0.014165961903850935
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::international business,-0.03020526766204248,0.005269132681692967
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::introduce,-0.01051522816569895,0.0007192567834405788
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::inventory,-0.19561870307517062,-0.0032783446275436883
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::invest,0.1080399439341199,0.012054553044922409
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::investment,-0.30247200799383056,-0.03509934938830395
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::investor,-0.21380945197024012,-0.02011312046399961
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::iphone,0.0589142470898137,0.017679424620624103
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::issue,0.28966476430516097,0.02612916363523852
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::item,0.08112199296862356,0.007769504810691977
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::jeff,0.12061967387498017,0.01043900063659599
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::jessica,-0.01817476972663875,-0.01694585370881674
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::jim,0.1720795572206766,0.011491472213285938
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::job,0.1301415714142992,0.006479834982270049
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::joe,-0.3463611030815662,-0.015230981835620572
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::john,-0.21803849109832904,-0.009563960091302531
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::john pitzer,-0.2583485125380703,-0.030461413628413057
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::join,0.04058242332992674,0.00976142126183954
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::jonathan,-0.2035243829431972,-0.027961739958371847
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::journey,-0.0376636048261088,-0.002255071764037614
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::jpmorgan,-0.11469053553769248,-0.008286003145489055
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::june,0.11636875336858936,-0.005516758604622857
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just add,-0.07437399476869812,0.0040147160254446245
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just curious,0.10533876809833995,0.023665544620368694
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just like,0.03728889196665902,0.02045796331175291
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just say,0.1813628694171602,0.006873133444619609
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just talk,-0.16962933569639776,-0.014917462139001953
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just think,0.07538597567113,0.016492083081485004
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just want,-0.10589274801343501,-0.01739953089802256
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::just wonder,0.050627093106464675,0.0012625788502463907
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::justin,0.05857037690382324,0.013487774448286314
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::karl,0.01977574453434405,-0.031003085581972407
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::karma,0.12304441388068342,0.0030676067583310213
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::kash,-0.22358389167524526,-0.01906937003985163
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::kash rangan,-0.12587433062416645,-0.011826626203986022
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::keith,-0.10487049747786968,0.0009913802679187569
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::keith weiss,-0.1638656976048766,-0.013164955076323212
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::key,0.14309989441227272,0.01057970622826395
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::kirk,0.3721420853413238,0.021904026510554262
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::kirk materne,0.29689395987492967,0.018682202093495425
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::krish,-0.096614183116654,0.0043265837192847665
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::krish sankar,-0.044715998095047005,0.007344895073549403
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lake,-0.11406746720197519,-0.015132097506779001
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::land,-0.018849203215219223,0.0009158988363703229
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::language,0.1512902364906856,0.024313396875655247
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::language model,0.1357549016414336,0.022919715935703116
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::large customer,-0.28780201348185386,-0.03393243935770929
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::large language,0.2699836943181055,0.03462098597392073
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::largely,0.031545551476338966,0.00913147042009112
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::larry,0.18693449166691417,-5.829712908729648e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::late,0.10213982598448276,0.025871386829769263
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::later,0.07092221542983491,0.01687259523140012
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::launch,0.08527230551125058,0.01811286512237494
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::layer,-0.18163358647931394,-0.006779043219718895
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lead,0.2168278196636906,0.029451140408695977
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lead edge,-0.10294247175166131,0.0005238293109601732
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lead time,0.12362565015245544,0.005362977694633447
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::leader,0.07691189613795699,0.014127624142939244
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::leadership,0.07789125796927503,-0.01109485254938071
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lean,0.28710597513487657,0.04392617094712576
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::learn,0.1244261014286426,0.00542198644393384
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::learning,0.11013895321086019,0.002668684923609667
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::leave,0.03847625601374736,-0.0059061942188100855
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::legacy,0.1120866753587822,-0.004478945468543193
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::lenschow,0.3126814917909069,0.018840379366545073
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::let say,-0.10317841157565809,-0.0016460892454320537
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::let start,0.1557368374368218,-0.0036347797621055157
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::leverage,0.13704310456548682,0.0052668390303112576
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::life,0.16797654646865273,0.007871283919760693
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::like say,0.02529809454071685,-0.012893752685411876
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::likely,0.11572800356889239,0.007311231868706629
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::limit,0.3438568999002102,0.03661120201900926
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::line open,-0.16613525602473245,-0.022703320102508213
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::listen,0.025977992317616033,0.007667673673228617
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::live,0.18653575550634666,-0.00012806772886897873
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::llm,-0.35951433269545885,-0.03387979284271986
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::logic,-0.2848156174775033,-0.02806306584771888
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::long term,-0.16865639119528078,-0.021420907940130202
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::long time,0.23405771436327474,0.038810038233580715
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::love,-0.14567193212082516,-0.018196536713753285
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::low,-0.043891648982561975,-0.0009816376488598704
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::machine,0.04472093502475577,-0.0009622695076975621
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::machine corporation,0.06367416598039372,0.01109634434759465
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::macro,-0.0036278615624496034,0.00449084370054476
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::maintain,-0.06075369107793112,-0.0025807791051205603
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::major,-0.037962678221841406,-0.0051309982388260044
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::majority,-0.07659229884389185,0.0038751350534494584
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::make sense,-0.12651500220420997,-0.02281816781441635
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::make sure,0.07645408217393304,0.01229065824989995
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::manage,0.07157767193098935,0.0009746527123150352
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::management,0.13079588023127361,-0.006482829066324887
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::manufacture,0.11543679176883115,0.00786680723656176
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::manufacturing,0.04955700604936252,0.003698553937445371
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::map,0.019052720241068598,0.03609927350348589
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::march,-0.06773646945519474,0.011830579100624935
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::margin,-0.2800936739811348,-0.04368523258780417
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::market share,0.1303494147351025,-0.007241856577417612
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::marketing,0.09973795400779029,0.014642556907409118
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::marketplace,0.18705988033159626,0.0014509843478198714
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::martin,-0.15893282011892398,-0.006418235996254986
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::massive,0.03987865630547073,-0.0019387936879134082
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mastantuono,0.3054392021913158,0.013824992919410176
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::material,-0.1276876731427265,-0.01504408361620693
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::materne,0.30289006934117146,0.01944474788647382
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::matt,-0.10368810349977685,-0.01553495565665358
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::matter,0.0906714095991025,0.01686827706107782
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mature,0.06832470678227788,0.01155745439364851
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::maybe just,-0.06853097908543454,-0.007478480524348892
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::meaningful,0.041803851966908605,0.018392550996005272
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::medium,-0.06951221004241301,-0.008411437596177703
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::meet,-0.14880293757297589,-0.006146178114170061
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::member,0.11406622210320161,0.006933112413069455
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::memory,0.12674972331945145,0.021127035515650826
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::merchant,-0.007739549799720402,0.004311993503895889
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::message,-0.020473179463142158,0.0004978775969450631
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::metric,0.02661889423448374,0.0034317181566309546
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mi300,-0.03895011785436441,-0.0038611958032258253
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::michael,-0.22668079379384434,-0.027343796017561966
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::michelle,-0.06579410376765563,-0.013736910221319629
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::micro,0.0491967500630352,0.0024588910963387403
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::micro device,0.003515872894566986,-0.001818830822243593
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mid,-0.10427273419277887,-0.001753324195362744
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::migration,0.20497917875098662,-0.002411797337991756
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mike,0.16968514026040393,0.03192853053271269
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mike scarpelli,-0.01845747713803233,0.010440310652077763
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::million,0.057619677004637194,0.02018480457950071
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mind,0.00569530097932031,0.0017836413416409162
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mix,-0.06387246843148815,0.02071065996116846
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mobile,-0.07997446625724967,-0.015090767022288133
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::mobility,0.2723931459420891,0.029264071405892676
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::moment,0.09052514120478691,0.005931758642730197
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::moment come,0.09222439284524998,0.019742406304959506
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::momentum,0.06301862018086832,0.014919264359336824
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::monetization,-0.022915185895592334,-0.005504460738811377
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::monetize,0.038834356095995,0.013937423761232214
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::money,-0.23951136374108792,-0.025758927163637316
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::month,0.05415603503997412,-0.012719168855559881
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::moore,-0.10867035178718368,0.0056052593320370814
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::morgan,0.02530532954385781,0.0032264428603152305
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::morgan stanley,0.013817707551485784,0.0029680083900207963
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::motion,-0.06467815205316482,-0.0035418410088828714
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::multi,0.0556151902211396,0.0275399106757602
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::multiple,-0.024132433044159147,-0.0077703966780697424
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::murphy,-0.17493041691462677,-0.028096280176820792
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::muse,0.09666093607664575,0.02896246584978724
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::nand,-0.2569755034994604,-0.027254083827950613
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::nanometer,-0.006279243715013351,0.00893494053601137
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::near,-0.16795200689149162,-0.026019099542051755
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::near term,-0.1704730234726756,-0.03867562377083389
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::net,-0.070503681145766,0.0019817196891398687
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::net new,0.0715863744068205,-0.0010027103851772703
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::network,0.35480882912611755,0.025441312627241794
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::network seek,-0.04739818089431544,-0.01627593985058267
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::networking,0.24878298678009825,0.020612919832647316
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::new customer,-0.2718289030732464,-0.039261169015764395
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::new product,-0.2287358746828752,-0.017707314213027302
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::news,-0.20678977362199036,-0.00551866737657328
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::nice,0.1908534543238296,0.021822898702080366
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::node,-0.11299012875728101,0.0042202104868796445
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::non,-0.05956448923130116,0.011120662991694064
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::normal,-0.05770633167347691,-0.012133104827435872
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::north,-0.2874675642861292,-0.04714271341929185
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::note,0.04447475367413413,0.0092365858016929
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::offer,0.1157030664752252,-0.012605339309120544
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::offering,0.2120824878503031,0.01708136911448987
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::office,0.13901636874499476,0.00500156617391711
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::offset,-0.032241685132371016,0.017992259515998137
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::olivier,-0.08636130717581489,-0.002364111325508211
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::olivier pomel,-0.08513843674235091,-0.003643462653434579
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ongoing,-0.15746393562593142,-0.014845840198438591
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::online,0.17092731998302815,-0.0166703307572231
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::open,0.030035092588241503,0.009963406013320878
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::operate,0.12705387241437166,0.025659349117026713
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::operating,0.0526906208476461,0.014821862917967945
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::operation,0.14869681174833385,0.014285268099161431
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::opex,-0.04537754874318001,0.01237679849825607
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::optimistic,-0.11371701837934521,-0.014395822418028056
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::optimization,0.05080134015285345,0.01690611081923277
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::optimize,-0.28540207797677764,-0.028958752260099974
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::order,0.2403648417503602,0.015272384686069151
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::organization,0.1955541498267526,0.00788837567167474
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::outcome,0.1953803166564011,0.01402153994700693
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::outlook,0.16157665302629995,0.024057366048615452
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::outside,0.0003601932821668184,-0.02030157403008501
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::overall,-0.188196336857574,-0.005791469107456794
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pace,-0.19023645815129098,-0.02098528030262375
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::packaging,-0.027827729012894178,0.0070236514682791885
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::participate,0.13992823057639325,0.0194070419683087
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::participation,-0.16781412491745765,-0.0165669326358229
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::particular,-0.15911114318684338,-0.007674482390315573
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::particularly,0.12091309608289756,0.00622379067691367
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::partner,0.09762158985950388,0.019724627331511736
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::partnership,-0.03736769091846719,-0.005001638710000063
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::party,0.12140716655250441,0.03021089441720987
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::past,0.05865404566676133,-0.005984436210904634
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pat,-0.026698095891449263,-0.009284773572432944
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::path,-0.11535892831199719,-0.0006815019503367537
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::patrick,-0.24736316742096576,-0.02465803326913527
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pattern,-0.026585624938886894,-0.008366340492860301
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pay,0.20233716846807867,0.01890506910440558
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::payment,-0.027316964696179648,-0.0003950731160560155
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::percentage,-0.17457359004775858,-0.02576778028688286
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::perfect,-0.05723508648924975,-0.0035843257821704484
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::perform,0.11194167512384925,-0.0004295375459489921
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::performance,-0.23917632199635244,-0.022437177579064316
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::period,-0.23019361036832228,-0.027289160933506567
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::perspective,-0.07582998921235047,-0.00526601800889555
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::peter,0.03467079372831921,0.005364688814758747
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::phase,-0.10808886793405632,-0.015369611247613551
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pick,0.013203625652560292,-0.005238059614441419
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::piece,-0.11882339920576829,-0.0007219300744890423
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pipeline,-0.04532370425205258,-0.005268025841028589
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pitzer,-0.3548024524857704,-0.04050068964457582
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::place,0.15287280075139711,0.020659118768524044
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::plan,0.09744738662701734,-0.01109470830479757
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::platform,0.12024295579501644,-0.0031910087714350954
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::platform seek,0.2577897407383595,0.05126258075208457
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::play,0.03009659103246092,-0.0017676289784525185
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::player,0.10113882180283662,0.016585109730468086
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pleased,-0.1493786498098245,-0.002934075310035119
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::plus,-0.1283207504490202,0.00554768628822209
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pomel,-0.08513843674235091,-0.003643462653434579
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::portfolio,-0.1017472363606529,-0.004950088715821987
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::position,-0.1428157675803635,-0.009632850000964442
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::positive,0.06283866555718567,0.009730388799862485
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::possible,-0.014663142937777198,0.004152334164951636
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::post,0.18352487211960664,0.018794209504848388
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::potential,0.1924454554612196,0.02001588430456642
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::potentially,0.017564229938860455,0.006915221900117804
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::power,0.13544096346880985,5.623539959279539e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pre,0.013602615315475342,-0.010322714715086567
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::premium,-0.18907578595652505,-0.012388669005307738
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::prepared,-0.04260288457168706,0.007833349612980269
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::prepared remark,-0.10959576825166932,0.0004930766398779708
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pressure,-0.4240274339749601,-0.05306965193578212
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::previous,-0.2696463325312163,-0.030550757188281225
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::previously,0.02007747662629586,0.010377165244621008
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::price,-0.21464812227043023,-0.028806858786484788
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pricing,-0.13569224371949856,-0.02135932133583479
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::primarily,-0.03097450643174359,0.0013371081888323762
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::primary,0.14923133226995772,0.013823823568540146
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::prior,-0.05213854219230173,-0.0004120377079197879
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::priority,0.026898840907083853,-0.015271206828975597
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pro,0.24019687289298866,0.02980748817608028
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::probably,0.11326108600751184,0.00618141146845661
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::problem,0.2890114148498417,0.03053006433523488
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::proceed,-0.09439556769350162,-0.006064884079080134
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::process,-0.016882595438299872,-0.00421616000223478
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::produce,0.06857975635784841,0.027428423903398738
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::production,0.2308963197138018,0.01395614174741926
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::productivity,0.007413072712845546,-0.0014992954604510608
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::profile,-0.07762197273218326,0.017674471885526757
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::profit,-0.05008655466979877,0.006095465595729776
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::profitability,-0.0068879510532020806,0.016889545557112636
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::program,0.024361513498257874,0.0017175672135769885
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::progress,0.08572332110126783,0.011735285786697462
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::project,0.025099461223213507,-0.0038416412837977876
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::provide,-0.07975913983152984,-0.011811091373593024
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::provider,-0.017327314222234012,0.021663471549324083
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::public,0.2928724529663016,0.01572375781763193
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::pull,-0.1895886213223392,-0.014503122260860117
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::push,0.04006633556917072,-0.00340206922937837
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::quality,-0.010321105328300308,-0.003953991032193102
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::query,0.07244586734394373,0.008121877438643213
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::quick,0.04485352574873483,0.00792867641774803
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::quick follow,-0.07739870392150211,-0.0014452078327832287
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::quickly,0.055429348956660185,0.014775210118241544
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::quite,-0.0704272989240278,-0.008623741294858102
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::raimo,0.3443085746447607,0.020128815884202143
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::raimo lenschow,0.30511356771801645,0.017877940522516015
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rakers,-0.00028876079741182753,0.012255771887410496
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ramp,-0.2797214334345503,-0.03970639012446297
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rangan,-0.11611449757948941,-0.007053590301843247
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::range,-0.013997543539168485,0.012464809532789079
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rasgon,-0.15610139716601454,0.006633580691507992
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rate,-0.1092760793832541,-0.006603739626584014
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reach,-0.011858052982319126,-0.00044715894437110943
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::read,0.21553786847349066,0.026407913687514637
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ready,0.026587185231449956,-0.0072721324897199215
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::real,0.16131276585898582,0.026109451517884564
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reality,0.01844678419076966,0.012093070022670824
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::realize,0.04100691771373418,-0.016656494331038132
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reason,0.16466937226007597,0.008738074497690148
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::recent,0.08255277929812391,-0.0001283600415306972
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::recently,-0.03179160839156089,-0.008838042255215712
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::recognize,0.05653842979589065,0.012681030302781858
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::record,0.014468552790276765,0.011740379630251405
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::recovery,-0.10651202544176987,-0.004016516114803405
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::red,0.09315540977439729,0.011556947790903167
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::red hat,0.03679600672018874,0.009248807941604086
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reduce,-0.22390496409361543,-0.005586107874317648
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reduction,-0.19280660709494785,0.001505760825763382
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reflect,-0.16957870453579565,-0.006512667399443085
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::regard,-0.016755004184067033,-0.0187796961484064
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::region,-0.261372597201522,-0.02809881432048906
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::reitzes,0.025259087575019813,0.0043906322586434
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::relate,-0.23784247154947752,-0.04544549116410221
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::relationship,0.2332261249598224,0.009175549148838148
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::relative,-0.18130626723239224,-0.029979902952952966
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::relatively,-0.01627424872845841,-0.0006114615136043207
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::release,-0.055911903361470894,-0.0012590847096659117
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::remain,-0.06726214077512878,-0.02861264274224325
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::remark,-0.055405625735011274,-0.004266774667232486
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::remember,-0.23730477856596477,-0.024710326029434047
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::renewal,0.005912055358619896,-0.00588156335511329
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::report,-0.03599482569775314,0.00015575996449031395
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::require,-0.06967925004499713,-0.013965384101951783
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::research,-0.034000313186870676,-0.003759551159773578
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::respect,-0.1906732160627122,-0.008555609966247582
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rest,0.042926991006126146,0.02095957515843538
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::result,0.24888261865388095,0.05451359143945752
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::retail,0.05019602007900239,-0.006104525425548961
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::retention,-0.2684472950240359,-0.02286365550702395
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::return,0.01242129397398968,0.0005074026523606334
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::revenue growth,-0.17456158833531996,-0.026562269711639417
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::risk,0.13718898861132606,-0.010243216760178128
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::road,0.08240924007623494,0.01764887243481163
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::road map,0.0716401769746778,0.026123181659753046
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::roadmap,-0.05782951603847182,-0.008894966088389026
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::robbins,0.3030165652504804,0.01108996254111667
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::roger,0.07234445464476208,-0.0042430906044985525
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::roger dassen,-0.032358008143097326,0.007256481426932733
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::role,-0.13236505122468142,-0.012245735566560815
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::roll,-0.33665377300014143,-0.05484292562031244
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ross,0.02263234953775194,-0.005208220376531509
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::roughly,-0.3261838836920538,-0.04308227905430797
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::rpo,0.09781995376281527,0.026673004502754248
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::run,0.21274969689201537,0.020285251242896613
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::run rate,0.05823053447258922,0.02521251048049222
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sachs,-0.0749729727680405,0.0017760904656338125
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::saket,-0.13252533688297663,-0.020200881762725897
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sale,-0.1432895067936968,-0.017512995200682165
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::samik,0.10148988465455322,0.02005192924968951
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sandeep,0.1159143465599943,0.017341663849161023
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sandler,0.2670591979585075,0.013226304928852772
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sanjay,-0.04050915476006081,-0.002286626059588279
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sankar,0.003669955846949856,0.02299299351804716
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sasan,0.11241790402705672,0.002195963989303576
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sasan goodarzi,0.10110745233595635,0.0015844910093239773
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sase,0.061067381646859334,-0.005645517937588357
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::save,-0.14662564018185426,-0.014023121881104246
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::saw,-0.1504280063134535,-0.015199933307889926
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::scale,0.09120137952989064,0.006138857741785614
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::scarpelli,-0.013855965584592582,0.011217678558480468
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::scott,0.40614179543568074,0.024041149593302336
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::search,-0.15169741407720258,-0.015652435877121704
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::season,-0.050799364819515344,-0.0009341650829245724
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::seasonality,-0.16634903702173326,-0.013896340614631533
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::second half,-0.3216995698638794,-0.05197954110385931
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::security,0.05046010015392213,0.006943354816646011
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::segment,-0.031915775480491126,-0.002176387552709117
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sell,-0.24036989949719959,-0.025418383069335783
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sense,-0.108737273242262,-0.013919648160381479
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::september,0.07515112285764858,-0.0038298294357459167
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sequential,-0.050682135985472304,-3.3641159259972718e-06
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sequentially,-0.20801323692196205,-0.023357462479466844
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::serve,0.03129236081012016,0.0034763914980198976
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::server,-0.1520784662605035,-0.028096143064738045
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::service,-0.013372264416070586,-0.007292921290599768
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::set,0.012315775949181767,0.010908417517458103
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::shape,0.3962280304919462,0.022099797796135554
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::shareholder,-0.00025169098360839964,-0.014535776671089712
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::shift,-0.05004289201376747,0.0015093971421064403
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ship,0.09732323297654913,0.009450506514957487
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::shipment,0.06558006108517227,0.021251905152781893
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::short,-0.10806379841867184,0.0018167352594150755
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::short term,-0.06919956925587835,-0.010716180792637467
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sign,-0.011752975560990881,-0.010539891527131869
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::signal,-0.030042956599225314,-0.003309324924822312
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::significant,-0.1873809200345937,-0.017412329436536436
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::significantly,0.12103553051531629,0.008134545394020146
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::silicon,0.10304719384594635,-0.0035323775362528453
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::similar,0.06968674433401682,0.01374982927586507
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::single,0.2359581521289039,0.02848781199360655
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::single digit,0.029300379773340563,0.030249764925442218
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sit,0.14839854464076405,0.014571298539815786
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::situation,-0.01494277736340188,0.011980057973386252
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::size,0.05910214287503309,0.003368412072010726
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::slightly,-0.02570553082707006,-0.00697041625143173
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::slow,-0.2539879374082615,-0.027576941024168054
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::small,-0.05032598280884008,0.01407022869600797
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::small business,0.022969616945897983,-0.010461070668749033
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::software,0.14826627820194085,0.02160348643562199
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::solid,0.0631452988885204,0.018361333015870132
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::solution,0.11373822116345748,0.004440799108354022
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::solve,0.3132036767858624,0.03495322284510666
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::somewhat,0.21977191953699882,0.02889981993881708
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::soon,-0.11747629153485713,-0.02330027832933257
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sorry,-0.11259156890217192,-0.01783675025394419
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sound,0.2652859656784538,0.013937694503776904
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::sound like,0.09134059689423708,-0.007692057798414193
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::source,0.1449230254030902,0.021385677663398887
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::space,0.06581582499972471,0.0039770447485651915
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::speak,0.09849219609695406,0.005437510341558958
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::specific,-0.08319835849635998,-0.00784355686600304
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::specifically,0.06940428453673184,0.0004082145670764774
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::speed,-0.2101899967812694,-0.03679001579858155
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::spence,0.04921851246003546,-0.0030763862822114105
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::spencer,-0.08121444664405628,-0.027350905145602594
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::spencer wang,-0.015443365382308132,-0.008197588458098584
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::spend,0.009495540307022909,-0.003407529633980642
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::spending,0.12471240996858109,-0.008229223214564324
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::splunk,-0.0005251154875452549,-0.0061481575441284415
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stable,0.0805531011375234,0.02092770627541723
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stack,-0.09144027878406374,-0.010484301206661172
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stacy,-0.20927392248738477,0.0020728444626668167
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stacy rasgon,-0.11243241768532602,0.01063626562597785
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stage,0.029067107620979513,0.0022856806234871044
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stand,-0.004243526688576078,0.005312355672685767
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::standard,-0.04402661169227367,-0.0017209256325133539
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::standpoint,-0.19718279760042132,-0.02051300496045606
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stanley,0.013817707551485784,0.0029680083900207963
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::state,0.23659809842556317,0.003221426852695391
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stay,0.22329831048236118,0.015492242218444606
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::step,0.1325360203569931,0.0012343774395489964
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::storage,-0.24088816475672442,-0.031930486082849305
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::store,0.06880498375738561,0.014007655004506642
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::story,-0.009124092138681062,-0.002412441972992881
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::strategic,0.12262628266697098,0.004142896782642236
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::strategy,0.0374530222691946,-0.008692148177487457
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stream,-0.14771634588082244,-0.00798433697772719
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::strength,0.033644475351676674,0.020467248044033878
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::structure,-0.021196948311368084,-0.00031497751274711064
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::stuff,0.15466694792627786,0.024069915643601666
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::subscription,-0.28742505728771595,-0.043345852375129286
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::success,0.07896011461467124,0.00992779054396509
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::successful,-0.02648972177282786,-0.009262654041445188
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::suite,0.08372166091247223,0.019781752891770876
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::super,0.2736129200418626,0.009982139716059105
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::supply,0.3278677496159841,0.018589976484835992
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::supply chain,0.1641284140107337,0.010522083104383583
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::support,0.0973768329941723,-0.003255446784046362
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::surprise,0.21310699385533394,0.013547202181139738
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::switch,0.27267047658392124,0.012062917862794325
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tailwind,-0.24392916687044694,-0.018466502759784936
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tal,-0.16424299235252227,-0.008950788370085427
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::talk little,0.10610658633760657,0.011969561888450244
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tam,0.09644871894031151,0.019324886234184147
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::target,0.061273107520371656,-0.019462380793185057
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tariff,-0.19550870965004935,-0.005399721276628911
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tax,0.06647780106773352,0.0042571426982551345
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::team,0.2814358443432966,0.03638742156553188
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tech,-0.16246052879319436,0.010046026957991871
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::technical,0.1471392398027706,0.014712973207721332
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::technology,0.23779412721382107,0.021484353810268097
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tell,0.14873830551267697,0.014269787659946069
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tend,0.1562744001692975,0.018222877072750037
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::test,0.035776804555651284,-0.01080239287429988
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::thill,-0.1799200449939417,-0.0023734898380909546
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::think important,0.251171075059777,0.013343429948837224
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::think just,-0.019788667187216447,0.009398680331667705
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::think say,-0.3109249565680068,-0.037560448374203574
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::think think,-0.18517944212378132,-0.028445796537031293
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::thought,0.03214589352443459,0.00718989906017323
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tier,-0.2489637115240642,-0.012921210872299953
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::timing,-0.3416829594735802,-0.032036688231042505
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::timothy,0.030261853765055545,-0.007836910075300232
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::timothy arcuri,0.0055088100734375445,-0.0066802151771196165
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tool,-0.32842640903063663,-0.014824643884179858
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::toshiya,0.04687499564240422,0.018235984263629032
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::total,-0.02754710674166083,0.004792572951889917
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::touch,0.030246431194059547,-0.001108872252359267
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tough,-0.04979985248291184,-0.010779029774635256
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::track,-0.16549884523836242,-0.03351562259075159
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::traction,0.16553938984937502,-0.005927090277264294
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::traditional,0.07944980320871728,0.002217835719718626
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::train,0.3480416884549594,0.03601530544058167
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::training,0.024366127100301567,-0.0060685015457165314
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::trajectory,-0.05432408310630346,-0.009726940118014716
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::transaction,-0.04410172437607367,-1.0840495622705389e-05
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::transformation,0.11558737119308557,0.02844475160171731
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::transition,-0.23227820085529638,-0.017881696886500063
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::translate,-0.136944675869842,-0.02142928391861499
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tremendous,-0.016388830514691408,-0.017895970264110005
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::trend,0.09026861421726486,0.02123454569135077
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::true,0.09586946600933781,0.02176133699063728
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::trust,0.021144823764924336,0.006501488186460662
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::tsmc,0.04195235342507204,0.018048959479166935
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::turn,-0.004926294699849423,-0.014325493743946835
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::type,-0.07819507304759393,0.0037461834539836984
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::typically,0.02615444617469457,-0.0020717135109240815
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ubs,0.007410368885318442,-0.003589377590008184
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::ultimately,-0.20846107355079932,-0.01838291095278043
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::uncertainty,-0.003908762311159096,0.01509656574541417
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::understand,-0.0021901292488864044,-0.010285398741865348
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::unique,0.055094002606172074,0.007846947668264641
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::unit,0.13057643728900814,0.012248916266758201
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::update,0.11027660813960252,-0.002606629753926167
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::upgrade,0.007788136037334377,-0.0006352333426137119
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::upside,0.03072347834052153,0.02269535602079732
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::usage,-0.20523522285957677,-0.024482107394206865
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::use case,0.01547867494999588,0.004816928723352174
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::user,0.08345713608949253,-0.0029709865967761477
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::utilization,0.11999882892180203,0.009877385788795136
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::value,-0.1371816336042233,0.0014428988326191936
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::various,-0.08893176945270395,-0.0020499902228781615
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vehicle,-0.030733606922346966,-0.0005598496724103583
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vendor,0.014471558283716013,-0.004179100820095445
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::version,-0.07710783591779226,-0.01734204127381914
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vertical,0.3721158031082502,0.025021477071550842
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::video,0.08721294572377274,0.012894230622855012
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::view,-0.0035546484310880434,0.012772754786814172
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::visibility,-0.0936580090775617,0.004676050091887008
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vision,-0.08390286693448507,-0.00751989487547834
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vivek,-0.20339342127162655,-0.028123329543789953
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::vivek arya,-0.12518235048737592,-0.014694477427793095
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::volume,-0.047450645021400985,0.010470532518908846
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::wafer,-0.11958361192666654,0.01031316856808294
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::wait,-0.12240587240162062,-0.011015228703846358
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::walk,-0.11616970662489236,-0.020940939335209963
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::walter,0.025337266947172594,-0.020765715908024434
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::wang,0.038334526992128706,-0.007776640648299306
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::want ask,0.08912807895251448,0.011410445522443729
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::want make,0.11167565522557776,0.000873352357709632
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::watch,0.07635760004518272,-0.01380211589051399
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::way think,-0.05639119896459998,-0.011927718940330083
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::week,-0.14178908255102773,-0.023778961111313054
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::weiss,-0.1473003447168978,-0.011058282370455037
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::welcome,0.16975501974866883,0.01334180944638421
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::william,0.200715127911441,0.01793792627746593
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::win,0.23814546429254738,0.01467405278149142
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::wonder,0.13074558253260016,0.017903115503485445
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::word,-0.12958218155499707,-0.004286382715340522
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::workflow,-0.09102452955175049,-0.015146529846093373
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::workload,-0.11049207054462575,-0.008978275361690023
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::world,0.1382796672601091,0.022281624948189256
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::wouldn,0.3136420646643654,0.015834628370516527
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::write,-0.04434400712430346,-0.012613924361492064
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::yes think,-0.1761074490061729,-0.010726028043096322
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::yield,-0.027757346092300024,0.017271731269745814
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::zelnick,0.0006062852138251066,-0.0009146079955868799
+numeric_plus_qa_tfidf_plus_qa_structure,qa_tfidf::zukin,0.1222164016901075,0.01971314437837534

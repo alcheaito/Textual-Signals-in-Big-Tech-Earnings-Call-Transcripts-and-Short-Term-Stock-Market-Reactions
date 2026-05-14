@@ -1,0 +1,38 @@
+[
+  {
+    "spec_name": "placebo_numeric_only",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "classification": {
+      "accuracy": 0.5,
+      "roc_auc": 0.49825783972125437,
+      "positive_rate_test": 0.5394736842105263
+    },
+    "regression": {
+      "r2": -0.008235305282588978,
+      "rmse": 0.04827629072527302,
+      "mae": 0.028022666016625713
+    }
+  },
+  {
+    "spec_name": "placebo_numeric_plus_qa_tfidf",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "classification": {
+      "accuracy": 0.5394736842105263,
+      "roc_auc": 0.5219512195121951,
+      "positive_rate_test": 0.5394736842105263
+    },
+    "regression": {
+      "r2": 0.006913035856383032,
+      "rmse": 0.047912251971647134,
+      "mae": 0.02933066967346404
+    }
+  }
+]

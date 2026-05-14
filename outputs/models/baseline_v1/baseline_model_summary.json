@@ -1,0 +1,68 @@
+[
+  {
+    "spec_name": "baseline_text_price_only",
+    "row_count": 390,
+    "train_row_count": 312,
+    "test_row_count": 78,
+    "train_end_date": "2025-07-31",
+    "test_start_date": "2025-07-31",
+    "feature_names": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "classification": {
+      "accuracy": 0.5641025641025641,
+      "roc_auc": 0.6863787375415282,
+      "positive_rate_test": 0.44871794871794873
+    },
+    "regression": {
+      "r2": 0.20061616888168365,
+      "rmse": 0.0781344258771954,
+      "mae": 0.05764561599990754
+    }
+  },
+  {
+    "spec_name": "baseline_text_price_with_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "feature_names": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "classification": {
+      "accuracy": 0.6052631578947368,
+      "roc_auc": 0.6793516560958421,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.18123823755862667,
+      "rmse": 0.08007274504579012,
+      "mae": 0.05895354002875224
+    }
+  }
+]

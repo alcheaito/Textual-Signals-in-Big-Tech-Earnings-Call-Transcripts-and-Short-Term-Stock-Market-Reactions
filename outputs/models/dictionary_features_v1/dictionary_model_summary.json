@@ -1,0 +1,128 @@
+[
+  {
+    "spec_name": "numeric_with_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "feature_names": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call",
+      "EPS Surprise %",
+      "Revenue Surprise %"
+    ],
+    "classification": {
+      "accuracy": 0.6052631578947368,
+      "roc_auc": 0.6793516560958421,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.18123823755862667,
+      "rmse": 0.08007274504579012,
+      "mae": 0.05895354002875226
+    }
+  },
+  {
+    "spec_name": "numeric_plus_dictionary_totals_with_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "feature_names": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "total_uncertainty_share",
+      "total_forward_looking_share",
+      "total_demand_share",
+      "total_supply_share",
+      "total_profitability_share",
+      "total_ai_innovation_share"
+    ],
+    "classification": {
+      "accuracy": 0.5657894736842105,
+      "roc_auc": 0.6673713883016209,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.19468223831793796,
+      "rmse": 0.07941263012983431,
+      "mae": 0.059784671329965254
+    }
+  },
+  {
+    "spec_name": "numeric_plus_dictionary_sections_with_surprise",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "feature_names": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_uncertainty_share",
+      "qa_uncertainty_share",
+      "qa_minus_prepared_uncertainty_share",
+      "prepared_forward_looking_share",
+      "qa_forward_looking_share",
+      "qa_minus_prepared_forward_looking_share",
+      "prepared_demand_share",
+      "qa_demand_share",
+      "qa_minus_prepared_demand_share",
+      "prepared_supply_share",
+      "qa_supply_share",
+      "qa_minus_prepared_supply_share",
+      "prepared_profitability_share",
+      "qa_profitability_share",
+      "qa_minus_prepared_profitability_share",
+      "prepared_ai_innovation_share",
+      "qa_ai_innovation_share",
+      "qa_minus_prepared_ai_innovation_share"
+    ],
+    "classification": {
+      "accuracy": 0.6447368421052632,
+      "roc_auc": 0.6631430584918957,
+      "positive_rate_test": 0.4342105263157895
+    },
+    "regression": {
+      "r2": 0.19892246355580223,
+      "rmse": 0.07920328925439538,
+      "mae": 0.05821066677223525
+    }
+  }
+]

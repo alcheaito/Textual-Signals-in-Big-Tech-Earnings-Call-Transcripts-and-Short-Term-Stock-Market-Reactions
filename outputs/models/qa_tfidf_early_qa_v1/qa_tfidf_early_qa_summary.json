@@ -1,0 +1,95 @@
+[
+  {
+    "spec_name": "numeric_plus_qa_tfidf",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "text_fields": [
+      "qa_text"
+    ],
+    "classification": {
+      "accuracy": 0.6578947368421053,
+      "roc_auc": 0.7216349541930938
+    },
+    "regression": {
+      "r2": 0.18490186652006757,
+      "rmse": 0.07989339755980475,
+      "mae": 0.056574348651652936
+    }
+  },
+  {
+    "spec_name": "numeric_plus_qa_tfidf_plus_early_qa",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call",
+      "early_qa_exchange_count_total",
+      "early_qa_first_exchange_count",
+      "early_qa_first_question_words",
+      "early_qa_first_answer_words",
+      "early_qa_first_question_marks",
+      "early_qa_first_answer_question_marks",
+      "early_qa_first_question_compound",
+      "early_qa_first_answer_compound",
+      "early_qa_first_answer_minus_question_compound",
+      "early_qa_first_analyst_word_share",
+      "early_qa_first_management_word_share",
+      "early_qa_first_three_exchange_count",
+      "early_qa_first_three_question_words",
+      "early_qa_first_three_answer_words",
+      "early_qa_first_three_question_marks",
+      "early_qa_first_three_answer_question_marks",
+      "early_qa_first_three_question_compound",
+      "early_qa_first_three_answer_compound",
+      "early_qa_first_three_answer_minus_question_compound",
+      "early_qa_first_three_analyst_word_share",
+      "early_qa_first_three_management_word_share"
+    ],
+    "text_fields": [
+      "qa_text"
+    ],
+    "classification": {
+      "accuracy": 0.5921052631578947,
+      "roc_auc": 0.6272022551092319
+    },
+    "regression": {
+      "r2": 0.13303622943455595,
+      "rmse": 0.08239605440800511,
+      "mae": 0.06086691084058967
+    }
+  }
+]

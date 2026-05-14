@@ -1,0 +1,93 @@
+[
+  {
+    "spec_name": "numeric_plus_qa_tfidf",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call"
+    ],
+    "text_fields": [
+      "qa_text"
+    ],
+    "classification": {
+      "accuracy": 0.6578947368421053,
+      "roc_auc": 0.7216349541930938
+    },
+    "regression": {
+      "r2": 0.18490186652006757,
+      "rmse": 0.07989339755980475,
+      "mae": 0.056574348651652936
+    }
+  },
+  {
+    "spec_name": "numeric_plus_qa_tfidf_plus_alignment",
+    "row_count": 380,
+    "train_row_count": 304,
+    "test_row_count": 76,
+    "train_end_date": "2025-07-30",
+    "test_start_date": "2025-07-31",
+    "numeric_features": [
+      "Pre Return 1D",
+      "Pre Return 3D",
+      "Pre Return 5D",
+      "EPS Surprise %",
+      "Revenue Surprise %",
+      "prepared_compound",
+      "qa_compound",
+      "qa_minus_prepared_compound",
+      "prepared_compound_delta",
+      "qa_compound_delta",
+      "qa_minus_prepared_compound_delta",
+      "qa_share_of_words",
+      "log_total_word_count",
+      "has_prior_call",
+      "qa_alignment_exchange_count_total",
+      "qa_alignment_first_question_words",
+      "qa_alignment_first_answer_words",
+      "qa_alignment_first_answer_to_question_ratio",
+      "qa_alignment_first_cosine",
+      "qa_alignment_first_divergence",
+      "qa_alignment_first_three_exchange_count",
+      "qa_alignment_first_three_avg_cosine",
+      "qa_alignment_first_three_min_cosine",
+      "qa_alignment_first_three_max_cosine",
+      "qa_alignment_first_three_avg_divergence",
+      "qa_alignment_first_three_avg_answer_to_question_ratio",
+      "qa_alignment_first_three_long_answer_low_alignment_count",
+      "qa_alignment_full_avg_cosine",
+      "qa_alignment_full_min_cosine",
+      "qa_alignment_full_max_cosine",
+      "qa_alignment_full_avg_divergence",
+      "qa_alignment_full_avg_answer_to_question_ratio",
+      "qa_alignment_full_long_answer_low_alignment_count"
+    ],
+    "text_fields": [
+      "qa_text"
+    ],
+    "classification": {
+      "accuracy": 0.6447368421052632,
+      "roc_auc": 0.6652572233967584
+    },
+    "regression": {
+      "r2": 0.17910604235885363,
+      "rmse": 0.08017693879418263,
+      "mae": 0.05894606083068503
+    }
+  }
+]
