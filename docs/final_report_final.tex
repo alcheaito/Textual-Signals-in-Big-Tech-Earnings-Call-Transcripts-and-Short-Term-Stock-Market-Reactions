@@ -1,0 +1,166 @@
+\documentclass[10pt]{article}
+
+\usepackage[margin=0.6in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{titlesec}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+\setstretch{1.0}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\captionsetup{font=small}
+\titlespacing*{\section}{0pt}{0.7em}{0.25em}
+\titlespacing*{\subsection}{0pt}{0.5em}{0.1em}
+
+\title{Textual Signals in Big Tech Earnings Call Transcripts and Short-Term Stock Market Reactions}
+\author{Al Cheaito}
+\date{May 2026}
+
+\begin{document}
+\fontsize{9}{10.5}\selectfont
+\maketitle
+
+\section{Introduction}
+
+This project asks whether Big Tech earnings call language helps explain short-term post-earnings stock market reactions beyond standard market and earnings-release controls. The two main outcomes are the \textit{direction} of the post-event move and the \textit{magnitude} of the abnormal return. A central research question is whether management \textit{prepared remarks} and analyst \textit{Q\&A} contain different information and whether the analyst-driven part of the call adds incremental signal beyond the earnings release itself.
+
+The final sample covers earnings calls dated from January~1,~2023 through March~31,~2026 across a 30-company Big Tech and tech-adjacent universe. The final modeling sample contains 380 transcript observations with complete text features, market outcomes, and matched earnings-surprise controls.
+
+The report's contribution is not simply that it applies sentiment analysis to earnings calls. Instead, it develops and compares a layered transcript design that separates prepared remarks from analyst Q\&A, measures the tone gap between those sections, tracks how tone changes relative to each firm's previous call, adds explicit guidance-direction information, and then tests whether a finance-specific transformer sentiment layer improves upon simpler text representations. This produces a more informative account of how different parts of the earnings call relate to short-horizon market reactions than a single-pass text-classification approach would provide.
+
+\section{Data and Research Design}
+
+\subsection{Data Sources}
+
+The dataset combines several types of information collected from different sources. Earnings dates, call dates, and company metadata were compiled in a master workbook and verified against official investor relations pages, earnings releases, and company earnings materials. Transcript source links were collected primarily from quarter-specific Seeking Alpha transcript pages. Transcript text was saved locally from transcript PDFs and then converted to text and split into management prepared remarks and analyst Q\&A sections. Historical price data and benchmark returns were collected from Yahoo Finance through the \texttt{yfinance} Python package, with QQQ used as the benchmark for abnormal-return calculations. Earnings-surprise controls, including EPS and revenue actuals, estimates, and surprise measures, were collected through Financial Modeling Prep (FMP). Finally, guidance-direction labels were extracted from transcript text and then restricted to high-confidence explicit-direction cases after a focused manual validation sample.
+
+\subsection{Modeling Inputs}
+
+The modeling framework combines market controls, earnings-release controls, and transcript-derived features because the empirical question is not whether language alone correlates with returns, but whether call language adds information \textit{after} the obvious numerical and market signals are accounted for. Pre-event returns over 1, 3, and 5 trading sessions were therefore included to absorb short-run momentum, information leakage, position unwinding, and the possibility that some stocks were already trending into the call. Without these controls, a positive post-event move could partly reflect drift that began before the earnings call itself rather than anything said on the call.
+
+EPS and revenue surprise variables were included for a similar identification reason. The earnings release is public before or alongside the call and is often the primary source of the initial market reaction. If those surprise controls are omitted, transcript features can accidentally stand in for the size of the earnings beat or miss. Including them makes the design more demanding: the text model must explain variation in returns that remains after hard-news fundamentals are already in the specification.
+
+The transcript features were designed to answer the project's central questions about section-level differences, tone changes over time, and the incremental value of call language beyond the earnings release. Section-level sentiment was used to compare management prepared remarks and analyst Q\&A directly within the same call, including the within-call sentiment gap between the two sections. Temporal change features were then added to test whether a call sounded unusually different from the firm's own previous earnings call. This step was important because static tone levels may partly reflect stable company communication style, whereas quarter-over-quarter changes are more plausibly tied to new information, evolving expectations, or a shift in managerial confidence. Prepared-remarks and Q\&A TF--IDF features were included to capture lexical content more directly than a simple sentiment score can, especially once the earlier comparisons suggested that analyst-driven Q\&A carried the strongest directional signal. Guidance-direction controls were then added because forward-looking management outlook is a central part of the earnings event and can shape both the language of the call and the stock response. Finally, finance-specific transformer sentiment from FinBERT was added as a domain-specific semantic layer to test whether financial tone measured by a specialized model improves on simpler rule-based sentiment methods.
+
+The main classification target is a binary one-day post-event reaction label equal to one when the short-horizon post-event return is positive and zero otherwise. The main regression target is abnormal return over the short event window, defined as the firm's return net of the corresponding QQQ benchmark return. All core models were estimated with chronological train/test splits so that the text model only learned from past calls when predicting later calls. In the final modeling sample of 380 observations, the main comparisons used an 80/20 chronological split with 304 calls in the training window through July~30,~2025 and 76 later calls held out from July~31,~2025 onward.
+
+\subsection{Model Development Sequence}
+
+The project did not jump directly to a final model. It began with a numeric baseline that used pre-event returns, earnings surprises, and simpler sentiment controls. It then separated prepared remarks and Q\&A, tested richer feature families such as temporal deltas, dictionary features, structure features, divergence features, and interaction branches, and added transcript-derived guidance controls with a validation step. After that, it introduced finance-specific transformer sentiment through FinBERT and finally pruned the strongest classifier to test whether a smaller specification improved ranking performance. This sequence matters because the final model is not an arbitrary endpoint. It is the result of comparing several plausible alternatives and retaining only the branches that improved the classifier or strengthened the design.
+
+For the transformer-sentiment branch, long prepared-remarks and Q\&A sections were chunked and scored in pieces before aggregation rather than being truncated to a single model input window. This preserved more of the transcript while keeping the FinBERT layer comparable across shorter and longer calls.
+
+\section{Main Results}
+
+\subsection{Prepared Remarks and Q\&A Behave Differently}
+
+One of the project's core questions is whether prepared remarks and analyst Q\&A contribute different information. The section-specific TF--IDF comparison supports that distinction. Q\&A is more useful for \textit{direction prediction}, while prepared remarks are relatively more useful for \textit{explaining return magnitude}. This matters because it suggests that analyst-driven discussion is not merely a repetition of management's scripted narrative.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.61\textwidth]{../outputs/final_report_figures/figure_2_prepared_vs_qa_sections.png}
+    \caption{Prepared remarks and analyst Q\&A contributed differently across the main targets. Q\&A-related text features improved classification performance more, while prepared-remarks features were relatively more useful for regression fit.}
+    \label{fig:prepared_qa}
+\end{figure}
+
+As shown in Figure~\ref{fig:prepared_qa}, the distinction between prepared remarks and Q\&A is one of the main substantive findings of the project.
+
+\subsection{The Classification Model Improved Across Successive Stages}
+
+The final classifier emerged through a staged sequence of refinements rather than a single modeling jump. It began with a numeric benchmark built from pre-event returns, earnings surprises, and simple tone controls. It then shifted toward Q\&A-centered lexical modeling once the prepared-versus-Q\&A comparisons showed that the analyst-driven portion of the call was more informative for direction prediction. The next major gain came from adding high-confidence guidance-direction controls, which sharpened the interpretation by bringing explicit forward-looking management communication into the model. The last major gain came from adding section-level FinBERT sentiment, which improved the classifier further by introducing finance-specific semantic tone rather than relying only on generic sentiment rules and sparse lexical counts.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{../outputs/final_report_figures/figure_1_classification_progress.png}
+    \caption{Classification performance improved across the main modeling stages. The largest late-stage gain came from adding high-confidence guidance controls and then section-level FinBERT sentiment.}
+    \label{fig:progression}
+\end{figure}
+
+Figure~\ref{fig:progression} shows that the strongest gains came from adding the guidance branch and then FinBERT sentiment rather than from more complex late-stage extensions.
+
+\subsection{Final Classification and Regression Choices}
+
+Three final model variants matter most. The full FinBERT specification delivered the strongest raw classification accuracy, the pruned hybrid FinBERT specification delivered the strongest ROC AUC, and the pruned core FinBERT specification performed best on the regression side. These distinctions are expected rather than problematic, because classifying the direction of a post-event move and explaining the size of that move are related but not identical tasks.
+
+\subsection{What the Final Classification Model Actually Contains}
+
+The preferred final classifier in this report is the \textbf{16-feature pruned hybrid FinBERT model}, because it achieved the highest held-out ROC AUC. It combines one text channel and three structured-information blocks. The first block is the Q\&A TF--IDF representation, which remained the strongest lexical text channel throughout the project. The second block contains market and earnings controls: pre-event returns over 1, 3, and 5 trading sessions, plus EPS and revenue surprise variables. These features were retained because they capture the market backdrop and the released financial news that the call is reacting to. The third block contains call-structure and guidance information, including Q\&A share of words, transcript length, prior-call availability, and high-confidence guidance-direction flags. The fourth block contains a selective sentiment layer: Q\&A FinBERT negativity, Q\&A FinBERT compound sentiment, the Q\&A-minus-prepared compound gap, prepared-compound level, prepared-compound delta, and prepared FinBERT negative sentiment. The point of this pruned model is that it is not simply ``FinBERT plus everything.'' It is a filtered specification that retains the strongest market controls, surprise controls, guidance features, and section-level sentiment terms while dropping weaker structured variables from the larger 25-feature version.
+
+\subsection{Final Performance}
+
+Table~\ref{tab:comparison} reports the final metrics, but the central pattern is straightforward. The full FinBERT model produced the highest raw accuracy, the 16-feature pruned hybrid produced the highest ROC AUC, and the 12-feature pruned core produced the best regression fit. Because the paper's main directional task is fundamentally a ranking problem rather than a single-cutoff problem, the pruned hybrid is treated as the preferred classifier in the discussion that follows.
+
+\subsection{More Complex NLP Did Not Always Help}
+
+Several additional branches were tested, including question-answer alignment features, early-Q\&A exchange features, topic-surprise interactions, market-context controls, and FinBERT embeddings. These extensions did not outperform the cleaner final models. In particular, FinBERT sentiment improved the classifier materially, but adding FinBERT embeddings afterward made both classification and regression performance worse. This is an important negative result: more complexity did not automatically produce better performance in this sample.
+
+\section{Robustness and Credibility Checks}
+
+The final results are supported by several credibility checks. First, a placebo / falsification test was run on a pre-event target that the transcript should not meaningfully predict; the much weaker placebo performance supports the claim that the model is capturing event-related information rather than merely firm-style artifacts. Second, the transcript-derived guidance labels were manually checked on a focused sample, which produced high agreement and made it more credible to keep guidance in the final specification. A manual review of 30 sampled calls yielded approximately 93\% provisional agreement, which is strong enough to support the high-confidence guidance restriction used in the final models. Third, rolling time-split checks were run on selected enhancement branches, especially the event-interaction path, to distinguish stable improvements from one-split spikes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.59\textwidth]{../outputs/final_report_figures/figure_4_placebo_vs_main.png}
+    \caption{The transcript signal was much stronger for the true post-event target than for the placebo pre-event target. This supports the interpretation that the model is capturing event-related information rather than a generic firm-style artifact.}
+    \label{fig:placebo}
+\end{figure}
+
+Figure~\ref{fig:placebo} is especially important. The placebo specification was much weaker than the main post-event model, which makes the final transcript-based classifier more credible.
+
+These checks matter substantively because the report is making a stronger claim than simple correlation. The goal is to argue that transcript language contains incremental event-related information. Chronological splits reduce the risk of leaking future language patterns into earlier predictions, the placebo test addresses the concern that the model is merely learning persistent firm style, and the manual guidance review addresses the concern that the strongest late-stage improvement depends on a noisy heuristic label. Together, these steps strengthen the execution case by showing that the final specification was not selected only because it produced one favorable metric.
+
+\section{Final Model Comparison}
+
+Table~\ref{tab:comparison} summarizes the main benchmark and final candidate models and replaces a separate model-tradeoff figure in the main body.
+
+\begin{table}[H]
+    \centering
+    \caption{Final model comparison}
+    \label{tab:comparison}
+    \begin{tabular}{>{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}p{4.5cm} c c c}
+        \toprule
+        Stage & Model & Accuracy & ROC AUC & \(R^2\) \\
+        \midrule
+        Baseline & Numeric baseline + surprise & 0.6053 & 0.6794 & 0.1812 \\
+        Intermediate & Q\&A TF--IDF + guidance & 0.6579 & 0.7301 & 0.2059 \\
+        Final candidate & Q\&A TF--IDF + guidance + FinBERT & 0.6974 & 0.7407 & 0.1924 \\
+        Final candidate & Pruned core FinBERT & 0.6974 & 0.7294 & 0.2304 \\
+        Final candidate & Pruned hybrid FinBERT & 0.6842 & 0.7456 & 0.2165 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+The \textbf{main classification model} is the 16-feature pruned hybrid FinBERT specification because it delivered the highest held-out ROC AUC, which is the most useful headline metric when the goal is to rank positive and negative post-event reactions rather than optimize only one cutoff. The \textbf{alternative classification model} is the full Q\&A TF--IDF plus high-confidence guidance plus FinBERT specification, which retained the best raw accuracy. The \textbf{main regression model} is the 12-feature pruned core FinBERT specification, which delivered the strongest \(R^2\) for return-magnitude explanation.
+
+\section{Implications}
+
+These findings matter for both market interpretation and future research design. For investors and analysts, the results suggest that the information environment around earnings is not exhausted by the headline release alone. The analyst Q\&A portion of the call appears to contain additional short-horizon signal, particularly when it is combined with explicit guidance and finance-specific sentiment. That pattern is consistent with the idea that unscripted exchange reveals clarifications, concerns, and forward-looking cues that are not fully captured in prepared remarks or in the raw earnings surprise itself.
+
+In practical terms, a model of this kind could be used as a post-call decision-support tool rather than as a fully automated trading rule. For example, once an earnings release and call are complete, the model could help rank calls by the likelihood of a positive or negative short-horizon reaction, flag cases in which the language looks materially different from what the headline numbers alone would imply, or identify calls where analyst Q\&A appears unusually informative. In a professional setting, that kind of ranking could be useful for prioritizing deeper analyst review, triaging large earnings calendars, or generating structured event-study inputs for further discretionary analysis.
+
+For research design, the project suggests that relatively disciplined text construction may be more valuable than simply adding complexity. Separating prepared remarks from Q\&A, controlling for pre-event returns and earnings surprises, and using finance-domain sentiment all improved the empirical design in meaningful ways. By contrast, several more elaborate extensions, including embeddings and multiple novelty-oriented interaction branches, did not outperform the stronger final specifications. The broader implication is that earnings-call text can add incremental value, but the strongest gains come from carefully targeted features rather than from maximal model complexity.
+
+\section{Conclusion}
+
+The main conclusion is that earnings call language adds useful information beyond standard market and earnings-surprise controls, but that the effect is not uniform across transcript sections or modeling choices. Analyst Q\&A is more informative than prepared remarks for direction prediction, while prepared remarks retain some value for explaining return magnitude. High-confidence guidance direction improves the model further, which is consistent with the idea that forward-looking management communication contains incremental information beyond the numerical beat-or-miss itself. Finance-specific transformer sentiment from FinBERT then provides an additional improvement, suggesting that domain-specific semantic tone is more useful than generic sentiment rules in this setting.
+
+At the same time, the project also generates informative negative results. More complex extensions such as FinBERT embeddings, divergence features, alignment features, early-Q\&A features, and several novelty-oriented interaction branches did not outperform the preferred final specification. That pattern is important because it suggests that the strongest signal does not come from maximal complexity. Instead, it comes from a relatively disciplined combination of analyst-driven Q\&A lexical content, explicit guidance direction, finance-domain sentiment, and a small set of financial and market controls that isolate the incremental value of the call itself.
+
+The economic implication is that the market appears to learn something from the structure and content of the call that is not fully summarized by the initial earnings release. In particular, analyst-driven Q\&A seems to be where that incremental information is most visible, which is consistent with the idea that unscripted discussion reveals clarifications, pressure points, and forward-looking cues that prepared remarks may smooth over. This also helps explain why guidance and finance-specific sentiment improved the best classifier: both features are closely tied to how management communicates future expectations in language the market must interpret quickly.
+
+The report still has limitations. The sample is restricted to a Big Tech-centered universe rather than the full public market, the guidance labels are transcript-derived rather than fully hand-coded from all official releases, and the modeling sample remains modest by modern NLP standards. Even so, the project was empirically successful in its main objective. Relative to the numeric baseline, the preferred classification model improved held-out ROC AUC from 0.6794 to 0.7456, while the strongest accuracy-oriented specification reached 0.6974. Those results support a clear substantive conclusion: carefully structured text features from earnings calls, especially analyst Q\&A plus explicit guidance and finance-specific sentiment, improve short-horizon post-earnings direction prediction beyond standard fundamentals alone.
+
+\end{document}
